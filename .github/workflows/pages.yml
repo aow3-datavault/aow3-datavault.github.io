@@ -4,18 +4,67 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 8 * * 1'
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
+  sync-ru-videos:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.sync.outputs.commit }}
+    steps:
+      - name: Check fortnightly cadence
+        id: cadence
+        run: |
+          # GitHub cron is weekly; start the two-week cadence on 2026-12-07 UTC.
+          anchor=$(date -u -d 2026-12-07 +%s)
+          now=$(date -u +%s)
+          if (( now >= anchor && ((now - anchor) / 604800) % 2 == 0 )); then
+            echo 'due=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Checkout main
+        if: steps.cadence.outputs.due == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Node.js
+        if: steps.cadence.outputs.due == 'true'
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Sync Russian video playlists
+        if: steps.cadence.outputs.due == 'true'
+        id: sync
+        run: |
+          node scripts/sync-ru-video-playlists.mjs
+          if git diff --quiet -- data/published-content.json; then
+            exit 0
+          fi
+          node --test
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/published-content.json
+          git commit -m 'Sync Russian video playlists from YouTube'
+          git push origin HEAD:main
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
   deploy:
+    needs: sync-ru-videos
+    if: ${{ !cancelled() && (needs.sync-ru-videos.result == 'skipped' || needs.sync-ru-videos.outputs.commit != '') }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -23,6 +72,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.sync-ru-videos.outputs.commit || github.sha }}
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

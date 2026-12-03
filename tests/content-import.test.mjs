@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
+import { createContext, runInContext } from "node:vm";
+import { readPlaylist, syncVideoCatalog } from "../scripts/sync-ru-video-playlists.mjs";
 
 const content = JSON.parse(await readFile(new URL("../data/published-content.json", import.meta.url), "utf8"));
 const lorePage = await readFile(new URL("../lore.html", import.meta.url), "utf8");
@@ -13,20 +15,6 @@ const youtubeId = (value) => {
 };
 
 const requiredRussianVideos = [
-  {
-    id: "video-VXM7N36meCY",
-    title: "Обновление баланса: «Превосходство в воздухе»",
-    language: "ru",
-    category: "Обновления",
-    video: "https://www.youtube.com/watch?v=VXM7N36meCY",
-  },
-  {
-    id: "video-dPXbh_7g1lQ",
-    title: "Военная академия. Подготовка к бою",
-    language: "ru",
-    category: "Обновления",
-    video: "https://www.youtube.com/watch?v=dPXbh_7g1lQ",
-  },
   {
     id: "video-znS8WoiKYCo",
     title: "Как на САМОМ ДЕЛЕ выглядит Gear Games Fest",
@@ -99,18 +87,89 @@ test("renders Heroes as a separate lore category", () => {
   assert.match(i18n, /"Герои": "heroes"/);
 });
 
-test("has unique YouTube IDs and excludes the audited livestreams", () => {
-  const ids = content.video.map((item) => youtubeId(item.video));
-  assert.equal(new Set(ids).size, ids.length);
+test("has unique publication IDs and no duplicates within a video tab and language", () => {
+  assert.equal(new Set(content.video.map(({ id }) => id)).size, content.video.length);
+  const keys = content.video.map((item) => `${item.language || "ru"}:${item.category}:${youtubeId(item.video)}`);
+  assert.equal(new Set(keys).size, keys.length);
+});
+
+test("excludes the Android payment guide and audited livestreams from the manual catalog", () => {
+  const ids = content.video.filter((item) => !item.playlistId).map((item) => youtubeId(item.video));
+  assert.ok(!content.video.some((item) => item.language !== "en" && item.category === "Обучающие" && youtubeId(item.video) === "1fTAc2w6eWI"));
   for (const id of ["_6rQaH4WIJ0", "nhfHMLUSzGQ", "JA-cf4V2Z8w", "H77cRTTNz14", "5gf9opwOKsA", "j57TbFs1Gsg"]) assert.equal(ids.includes(id), false);
 });
 
-test("includes the four required Russian videos with their audited metadata", () => {
+test("preserves the manually curated Gear Games Fest videos", () => {
   const requiredIds = new Set(requiredRussianVideos.map((item) => item.id));
   const importedVideos = content.video
     .filter((item) => requiredIds.has(item.id))
     .map(({ id, title, language, category, video }) => ({ id, title, language, category, video }));
   assert.deepEqual(importedVideos, requiredRussianVideos);
+});
+
+const guidePlaylist = "PLj8zm_UB5g_Cd-vl8dIjjYhqD7Lt91Fs9";
+const updatesPlaylist = "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM";
+const eventsPlaylist = "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy";
+const playlistPage = (list, ids, count = ids.length) => {
+  const contents = ids.map((videoId) => ({ lockupViewModel: {
+    rendererContext: { commandContext: { onTap: { innertubeCommand: { watchEndpoint: { playlistId: list, videoId } } } } },
+    metadata: { lockupMetadataViewModel: { title: { content: `Title ${videoId}` } } },
+  } }));
+  const data = {
+    sidebar: { playlistSidebarRenderer: { items: [{ playlistSidebarPrimaryInfoRenderer: { stats: [{ runs: [{ text: String(count) }] }] } }] } },
+    contents: { twoColumnBrowseResultsRenderer: { tabs: [{ tabRenderer: { selected: true,
+      content: { sectionListRenderer: { contents: [{ itemSectionRenderer: { contents } }] } },
+    } }] } },
+  };
+  return `<script>var ytInitialData = ${JSON.stringify(data)};</script>`;
+};
+
+test("sync mirrors RU updates and events, keeps manual guides and leaves English entries alone", async () => {
+  const keptGuide = { id: "manual-guide", category: "Обучающие", video: "https://youtu.be/ggggggggggg" };
+  const payment = { id: "old-payment", category: "Обучающие", video: "https://youtu.be/1fTAc2w6eWI" };
+  const oldUpdate = { id: "old-update", category: "Обновления", video: "https://youtu.be/ooooooooooo" };
+  const english = { id: "english-trailer", language: "en", category: "Трейлеры", video: "https://youtu.be/eeeeeeeeeee" };
+  const pages = new Map([
+    [guidePlaylist, playlistPage(guidePlaylist, ["1fTAc2w6eWI"])],
+    [updatesPlaylist, playlistPage(updatesPlaylist, ["uuuuuuuuuuu"])],
+    [eventsPlaylist, playlistPage(eventsPlaylist, ["uuuuuuuuuuu", "eeeeeeeeeee"])],
+  ]);
+  const fetchFixture = async (value) => pages.get(new URL(value).searchParams.get("list")) ?? '{"publishDate":"2026-01-02T03:04:05Z"}';
+  const result = await syncVideoCatalog([keptGuide, payment, oldUpdate, english], fetchFixture);
+  assert.deepEqual(result.slice(0, 2), [keptGuide, english]);
+  assert.deepEqual(result.slice(2).map((item) => [youtubeId(item.video), item.language, item.category, item.playlistId]), [
+    ["uuuuuuuuuuu", "ru", "Обновления", updatesPlaylist],
+    ["uuuuuuuuuuu", "ru", "Игровые события", eventsPlaylist],
+    ["eeeeeeeeeee", "ru", "Игровые события", eventsPlaylist],
+  ]);
+  assert.equal(new Set(result.map(({ id }) => id)).size, result.length);
+  assert.deepEqual(await syncVideoCatalog(result, fetchFixture), result);
+});
+
+test("rejects incomplete playlist data instead of treating absent entries as deletions", () => {
+  assert.throws(() => readPlaylist(playlistPage(updatesPlaylist, ["uuuuuuuuuuu"], 2), updatesPlaylist), /incomplete/);
+});
+
+test("Russian video search only exposes playlist members in managed tabs and English still has Trailers", async () => {
+  const source = await readFile(new URL("../scripts/videos.js", import.meta.url), "utf8");
+  for (const language of ["ru", "en"]) {
+    const context = createContext({ URL, Event, localStorage: { getItem: () => language },
+      addEventListener() {}, dispatchEvent() {}, document: { readyState: "loading", addEventListener() {}, querySelector: () => null },
+    });
+    context.window = context;
+    runInContext(i18n, context);
+    context.AOW.getPublishedVideos = () => content.video.filter((item) => (item.language || "ru") === language);
+    await runInContext(source, context);
+    const entries = context.AOW.videoSearchEntries.filter((entry) => entry.url.includes("category=trailers"));
+    assert.ok(entries.length > 0);
+    for (const entry of entries) {
+      const id = new URL(entry.url, "https://example.test").searchParams.get("video");
+      const item = content.video.find((entry) => entry.id === id);
+      if (language === "ru") assert.equal(item.playlistId, eventsPlaylist);
+      else assert.equal(item.category, "Трейлеры");
+    }
+    assert.equal(context.AOW.categoryTitle("trailers"), language === "ru" ? "Игровые события" : "Trailers");
+  }
 });
 
 test("imports the missing official playlist videos as Russian guides", () => {

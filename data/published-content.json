@@ -1387,21 +1387,14 @@
     },
     {
       "typeKey": "video",
-      "id": "video-1fTAc2w6eWI",
-      "title": "Инструкция по оплате для Android",
-      "category": "Обучающие",
-      "date": "2023-04-25",
-      "video": "https://www.youtube.com/watch?v=1fTAc2w6eWI",
-      "publishedAt": "2023-04-25T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
       "id": "video-z_Kpkj-2EJg",
       "title": "Режим зрителя",
       "category": "Обновления",
       "date": "2025-03-12",
       "video": "https://www.youtube.com/watch?v=z_Kpkj-2EJg",
-      "publishedAt": "2025-03-12T00:00:00.000Z"
+      "publishedAt": "2025-03-12T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1410,7 +1403,9 @@
       "category": "Обновления",
       "date": "2024-01-29",
       "video": "https://www.youtube.com/watch?v=mrJUkpk-2pU",
-      "publishedAt": "2024-01-29T00:00:00.000Z"
+      "publishedAt": "2024-01-29T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1419,16 +1414,9 @@
       "category": "Обновления",
       "date": "2025-10-09",
       "video": "https://www.youtube.com/watch?v=MKYHRDpWPVc",
-      "publishedAt": "2025-10-09T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-aNadIlUS7eI",
-      "title": "Первые эпические модификации",
-      "category": "Обновления",
-      "date": "2026-04-21",
-      "video": "https://www.youtube.com/watch?v=aNadIlUS7eI",
-      "publishedAt": "2026-04-21T00:00:00.000Z"
+      "publishedAt": "2025-10-09T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1437,7 +1425,9 @@
       "category": "Обновления",
       "date": "2026-04-06",
       "video": "https://www.youtube.com/watch?v=xm-0JoDPs7Q",
-      "publishedAt": "2026-04-06T00:00:00.000Z"
+      "publishedAt": "2026-04-06T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1446,7 +1436,9 @@
       "category": "Обновления",
       "date": "2026-03-12",
       "video": "https://www.youtube.com/watch?v=VPTbPLLiT0c",
-      "publishedAt": "2026-03-12T00:00:00.000Z"
+      "publishedAt": "2026-03-12T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1455,7 +1447,9 @@
       "category": "Обновления",
       "date": "2025-11-13",
       "video": "https://www.youtube.com/watch?v=VTIU9uXwplA",
-      "publishedAt": "2025-11-13T00:00:00.000Z"
+      "publishedAt": "2025-11-13T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1464,7 +1458,9 @@
       "category": "Обновления",
       "date": "2024-11-20",
       "video": "https://www.youtube.com/watch?v=CNwkCQDBPQI",
-      "publishedAt": "2024-11-20T00:00:00.000Z"
+      "publishedAt": "2024-11-20T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1473,7 +1469,9 @@
       "category": "Обновления",
       "date": "2024-08-13",
       "video": "https://www.youtube.com/watch?v=mmCktQQJdgs",
-      "publishedAt": "2024-08-13T00:00:00.000Z"
+      "publishedAt": "2024-08-13T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1482,7 +1480,9 @@
       "category": "Обновления",
       "date": "2024-06-19",
       "video": "https://www.youtube.com/watch?v=mkwceTtvMEw",
-      "publishedAt": "2024-06-19T00:00:00.000Z"
+      "publishedAt": "2024-06-19T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1491,7 +1491,9 @@
       "category": "Обновления",
       "date": "2024-06-13",
       "video": "https://www.youtube.com/watch?v=5XXT1IDlbao",
-      "publishedAt": "2024-06-13T00:00:00.000Z"
+      "publishedAt": "2024-06-13T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1500,7 +1502,9 @@
       "category": "Обновления",
       "date": "2023-07-13",
       "video": "https://www.youtube.com/watch?v=qQrV-RLUR-M",
-      "publishedAt": "2023-07-13T00:00:00.000Z"
+      "publishedAt": "2023-07-13T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1509,7 +1513,9 @@
       "category": "Обновления",
       "date": "2023-03-16",
       "video": "https://www.youtube.com/watch?v=8T3FFXWLVBI",
-      "publishedAt": "2023-03-16T00:00:00.000Z"
+      "publishedAt": "2023-03-16T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1518,7 +1524,9 @@
       "category": "Обновления",
       "date": "2026-06-25",
       "video": "https://www.youtube.com/watch?v=rL-nkYHsxrM",
-      "publishedAt": "2026-06-25T00:00:00.000Z"
+      "publishedAt": "2026-06-25T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1527,7 +1535,9 @@
       "category": "Обновления",
       "date": "2026-06-24",
       "video": "https://www.youtube.com/watch?v=isr1BybxJAw",
-      "publishedAt": "2026-06-24T00:00:00.000Z"
+      "publishedAt": "2026-06-24T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1536,7 +1546,9 @@
       "category": "Обновления",
       "date": "2025-09-11",
       "video": "https://www.youtube.com/watch?v=B79c8zmtHOc",
-      "publishedAt": "2025-09-11T00:00:00.000Z"
+      "publishedAt": "2025-09-11T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1545,7 +1557,9 @@
       "category": "Обновления",
       "date": "2025-05-15",
       "video": "https://www.youtube.com/watch?v=r3EEGlgq1O0",
-      "publishedAt": "2025-05-15T00:00:00.000Z"
+      "publishedAt": "2025-05-15T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1554,7 +1568,9 @@
       "category": "Обновления",
       "date": "2024-12-12",
       "video": "https://www.youtube.com/watch?v=kPXrmWDMdyA",
-      "publishedAt": "2024-12-12T00:00:00.000Z"
+      "publishedAt": "2024-12-12T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
@@ -1563,277 +1579,229 @@
       "category": "Обновления",
       "date": "2026-03-05",
       "video": "https://www.youtube.com/watch?v=5bUOxNwQjq0",
-      "publishedAt": "2026-03-05T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-FZI2baxNxsY",
-      "title": "Самый эпичный гайд по Атланту",
-      "category": "Трейлеры",
-      "date": "2025-07-21",
-      "video": "https://www.youtube.com/watch?v=FZI2baxNxsY",
-      "publishedAt": "2025-07-21T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-cPjmuN27Y1g",
-      "title": "Десять лет крутых побед! Нам 10 лет!",
-      "category": "Трейлеры",
-      "date": "2026-04-28",
-      "video": "https://www.youtube.com/watch?v=cPjmuN27Y1g",
-      "publishedAt": "2026-04-28T00:00:00.000Z"
+      "publishedAt": "2026-03-05T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
       "id": "video-0yBRaq128fg",
       "title": "День рождения Art of War 3. 10 лет в бою",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2026-04-23",
       "video": "https://www.youtube.com/watch?v=0yBRaq128fg",
-      "publishedAt": "2026-04-23T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-gC2YkBqI1CE",
-      "title": "Равная прокачка в новом режиме 3х3",
-      "category": "Трейлеры",
-      "date": "2026-04-22",
-      "video": "https://www.youtube.com/watch?v=gC2YkBqI1CE",
-      "publishedAt": "2026-04-22T00:00:00.000Z"
+      "publishedAt": "2026-04-23T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-lpqtTWOncg4",
       "title": "Возвращение Джокера: Удар из космоса 2026",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2026-03-23",
       "video": "https://www.youtube.com/watch?v=lpqtTWOncg4",
-      "publishedAt": "2026-03-23T00:00:00.000Z"
+      "publishedAt": "2026-03-23T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-ubPHcN4X7KQ",
       "title": "Событие «День святого Патрика»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2026-03-16",
       "video": "https://www.youtube.com/watch?v=ubPHcN4X7KQ",
-      "publishedAt": "2026-03-16T00:00:00.000Z"
+      "publishedAt": "2026-03-16T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-pA6BEkLcFP0",
       "title": "Событие «Лунный новый год»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2026-02-16",
       "video": "https://www.youtube.com/watch?v=pA6BEkLcFP0",
-      "publishedAt": "2026-02-16T00:00:00.000Z"
+      "publishedAt": "2026-02-16T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-rlT1AFtYogA",
       "title": "Новогоднее событие «Битва за Ёлки»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2025-12-18",
       "video": "https://www.youtube.com/watch?v=rlT1AFtYogA",
-      "publishedAt": "2025-12-18T00:00:00.000Z"
+      "publishedAt": "2025-12-18T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-gWI97CijgE4",
       "title": "Событие «Чёрная Пятница»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2025-11-20",
       "video": "https://www.youtube.com/watch?v=gWI97CijgE4",
-      "publishedAt": "2025-11-20T00:00:00.000Z"
+      "publishedAt": "2025-11-20T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-94M8FOa9bcc",
       "title": "Событие «Хэллоуин 2025»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2025-10-23",
       "video": "https://www.youtube.com/watch?v=94M8FOa9bcc",
-      "publishedAt": "2025-10-23T00:00:00.000Z"
+      "publishedAt": "2025-10-23T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-bOFpMtjL1Qk",
       "title": "День рождения Gear Games. 19 лет",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2025-09-26",
       "video": "https://www.youtube.com/watch?v=bOFpMtjL1Qk",
-      "publishedAt": "2025-09-26T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-VvqaRIDG2lg",
-      "title": "День рождения Art of War. 9 лет в бою",
-      "category": "Трейлеры",
-      "date": "2025-04-24",
-      "video": "https://www.youtube.com/watch?v=VvqaRIDG2lg",
-      "publishedAt": "2025-04-24T00:00:00.000Z"
+      "publishedAt": "2025-09-26T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-o1aLxVQBhJE",
       "title": "Возвращение Джокера: Удар из космоса",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2025-03-27",
       "video": "https://www.youtube.com/watch?v=o1aLxVQBhJE",
-      "publishedAt": "2025-03-27T00:00:00.000Z"
+      "publishedAt": "2025-03-27T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-IfBgdsQjosI",
       "title": "Событие «Лунный новый год»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2025-01-29",
       "video": "https://www.youtube.com/watch?v=IfBgdsQjosI",
-      "publishedAt": "2025-01-29T00:00:00.000Z"
+      "publishedAt": "2025-01-29T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-nN54TJElxFQ",
       "title": "Новогоднее событие «Битва за Ёлки»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2024-12-19",
       "video": "https://www.youtube.com/watch?v=nN54TJElxFQ",
-      "publishedAt": "2024-12-19T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-XnYLXzG9zd4",
-      "title": "Саламандра. Новый герой Сопротивления",
-      "category": "Трейлеры",
-      "date": "2024-10-23",
-      "video": "https://www.youtube.com/watch?v=XnYLXzG9zd4",
-      "publishedAt": "2024-10-23T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-gxFwKcW5i_A",
-      "title": "Псион. Новый герой Конфедерации",
-      "category": "Трейлеры",
-      "date": "2024-10-18",
-      "video": "https://www.youtube.com/watch?v=gxFwKcW5i_A",
-      "publishedAt": "2024-10-18T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-E800vSlfjFg",
-      "title": "Псион и Саламандра. Новые герои",
-      "category": "Трейлеры",
-      "date": "2024-10-04",
-      "video": "https://www.youtube.com/watch?v=E800vSlfjFg",
-      "publishedAt": "2024-10-04T00:00:00.000Z"
+      "publishedAt": "2024-12-19T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-OEm_zDkmiSw",
       "title": "Событие «Летняя жара 2024»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2024-07-02",
       "video": "https://www.youtube.com/watch?v=OEm_zDkmiSw",
-      "publishedAt": "2024-07-02T00:00:00.000Z"
+      "publishedAt": "2024-07-02T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-9eESMzuSWXE",
       "title": "День рождения Art of War 3. 8 лет в бою",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2024-04-24",
       "video": "https://www.youtube.com/watch?v=9eESMzuSWXE",
-      "publishedAt": "2024-04-24T00:00:00.000Z"
+      "publishedAt": "2024-04-24T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-bC85u53mGjQ",
       "title": "Игровое событие «Ловушка Джокера»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2024-03-28",
       "video": "https://www.youtube.com/watch?v=bC85u53mGjQ",
-      "publishedAt": "2024-03-28T00:00:00.000Z"
+      "publishedAt": "2024-03-28T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-AK7QtbtwSm0",
       "title": "Смотритель. Новый Герой Конфедерации",
-      "category": "Трейлеры",
+      "category": "Обновления",
       "date": "2024-03-05",
       "video": "https://www.youtube.com/watch?v=AK7QtbtwSm0",
-      "publishedAt": "2024-03-05T00:00:00.000Z"
+      "publishedAt": "2024-03-05T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
       "id": "video-OjLBaiVRu5o",
       "title": "Росомаха. Новый Герой Сопротивления",
-      "category": "Трейлеры",
+      "category": "Обновления",
       "date": "2024-02-20",
       "video": "https://www.youtube.com/watch?v=OjLBaiVRu5o",
-      "publishedAt": "2024-02-20T00:00:00.000Z"
+      "publishedAt": "2024-02-20T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
       "id": "video-ZQhSW0dZQgc",
       "title": "Трейлер «Новые Герои 2024»",
-      "category": "Трейлеры",
+      "category": "Обновления",
       "date": "2023-12-31",
       "video": "https://www.youtube.com/watch?v=ZQhSW0dZQgc",
-      "publishedAt": "2023-12-31T00:00:00.000Z"
+      "publishedAt": "2023-12-31T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
       "id": "video-u-3no55Ez48",
       "title": "Новогоднее событие «Ёлки»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2023-12-20",
       "video": "https://www.youtube.com/watch?v=u-3no55Ez48",
-      "publishedAt": "2023-12-20T00:00:00.000Z"
+      "publishedAt": "2023-12-20T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-EvrPDgb7a-s",
       "title": "Событие «Хэллоуин»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2023-10-25",
       "video": "https://www.youtube.com/watch?v=EvrPDgb7a-s",
-      "publishedAt": "2023-10-25T00:00:00.000Z"
+      "publishedAt": "2023-10-25T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
       "id": "video-vZYU00ggf1A",
       "title": "Событие «Летняя жара»",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2023-07-26",
       "video": "https://www.youtube.com/watch?v=vZYU00ggf1A",
-      "publishedAt": "2023-07-26T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-pDbxahaxoC4",
-      "title": "Art of War 7 лет",
-      "category": "Трейлеры",
-      "date": "2023-04-28",
-      "video": "https://www.youtube.com/watch?v=pDbxahaxoC4",
-      "publishedAt": "2023-04-28T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-GW_LkFscrPs",
-      "title": "Бизон. Внеплановое отключение электроэнергии",
-      "category": "Трейлеры",
-      "date": "2025-07-19",
-      "video": "https://www.youtube.com/watch?v=GW_LkFscrPs",
-      "publishedAt": "2025-07-19T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "id": "video-bt2Cdra5Ilw",
-      "title": "Тревожные вести от разведки Сопротивления",
-      "category": "Трейлеры",
-      "date": "2024-07-24",
-      "video": "https://www.youtube.com/watch?v=bt2Cdra5Ilw",
-      "publishedAt": "2024-07-24T00:00:00.000Z"
+      "publishedAt": "2023-07-26T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
@@ -3226,17 +3194,19 @@
       "category": "Обновления",
       "date": "2026-08-20",
       "video": "https://www.youtube.com/watch?v=VXM7N36meCY",
-      "publishedAt": "2026-08-20T08:22:14.000Z"
+      "publishedAt": "2026-08-20T08:22:14.000Z",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
     },
     {
       "typeKey": "video",
       "language": "ru",
       "id": "video-dPXbh_7g1lQ",
       "title": "Военная академия. Подготовка к бою",
-      "category": "Обновления",
+      "category": "Игровые события",
       "date": "2026-08-27",
       "video": "https://www.youtube.com/watch?v=dPXbh_7g1lQ",
-      "publishedAt": "2026-08-27T09:00:43.000Z"
+      "publishedAt": "2026-08-27T09:00:43.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     },
     {
       "typeKey": "video",
@@ -3277,6 +3247,193 @@
       "date": "2026-09-03",
       "video": "https://www.youtube.com/watch?v=5ET0oiGml2Y",
       "publishedAt": "2026-09-03T11:55:46.000Z"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-rjoYeOdBWzA",
+      "title": "Borey and Scorpion are coming soon!",
+      "language": "ru",
+      "category": "Обновления",
+      "date": "2026-11-06",
+      "video": "https://www.youtube.com/watch?v=rjoYeOdBWzA",
+      "publishedAt": "2026-11-06T14:57:16.000Z",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-a2tzazkNbu8",
+      "title": "Обновление биома \"Пустыня\"",
+      "language": "ru",
+      "category": "Обновления",
+      "date": "2026-10-15",
+      "video": "https://www.youtube.com/watch?v=a2tzazkNbu8",
+      "publishedAt": "2026-10-15T08:54:47.000Z",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-1QdSPX0VsFc",
+      "title": "Art of War 3 RTS",
+      "language": "ru",
+      "category": "Обновления",
+      "date": "2026-09-15",
+      "video": "https://www.youtube.com/watch?v=1QdSPX0VsFc",
+      "publishedAt": "2026-09-15T08:58:22.000Z",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-k_apwxrWnDA",
+      "title": "Обновление биома “Зима”",
+      "language": "ru",
+      "category": "Обновления",
+      "date": "2026-08-17",
+      "video": "https://www.youtube.com/watch?v=k_apwxrWnDA",
+      "publishedAt": "2026-08-17T11:17:10.000Z",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-DgZvvG8EDj4",
+      "title": "Новый экран выбора фракций",
+      "language": "ru",
+      "category": "Обновления",
+      "date": "2026-06-11",
+      "video": "https://www.youtube.com/watch?v=DgZvvG8EDj4",
+      "publishedAt": "2026-06-11T13:03:59.000Z",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-rWZ6gi2GxlI-ru-updates",
+      "title": "Баланс героев поддержки: Смотритель и Оса",
+      "category": "Обновления",
+      "date": "2025-09-04",
+      "video": "https://www.youtube.com/watch?v=rWZ6gi2GxlI",
+      "publishedAt": "2025-09-04T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-GBBtB9BNgeI",
+      "title": "Новые карты: Крепостной вал и Кленовые рощи!",
+      "language": "ru",
+      "category": "Обновления",
+      "date": "2025-07-15",
+      "video": "https://www.youtube.com/watch?v=GBBtB9BNgeI",
+      "publishedAt": "2025-07-15T09:33:29.000Z",
+      "playlistId": "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-aScGnRvEYC4",
+      "title": "\"Black Friday\" Event",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2026-11-19",
+      "video": "https://www.youtube.com/watch?v=aScGnRvEYC4",
+      "publishedAt": "2026-11-19T08:56:29.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-OVTynvioDr8",
+      "title": "\"Weapons of the Future\" Event!",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2026-11-10",
+      "video": "https://www.youtube.com/watch?v=OVTynvioDr8",
+      "publishedAt": "2026-11-10T08:57:51.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-hqIeJCCwm9o",
+      "title": "Событие “Хэллоуин”",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2026-10-22",
+      "video": "https://www.youtube.com/watch?v=hqIeJCCwm9o",
+      "publishedAt": "2026-10-22T08:55:56.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-lMQDQrtfpDU",
+      "title": "",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2026-09-24",
+      "video": "https://www.youtube.com/watch?v=lMQDQrtfpDU",
+      "publishedAt": "2026-09-24T08:57:01.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-YwCRtSbmd9o",
+      "title": "Летняя жара 2026 — накал растет!",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2026-07-23",
+      "video": "https://www.youtube.com/watch?v=YwCRtSbmd9o",
+      "publishedAt": "2026-07-23T08:56:54.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-4Bix-99zGAw",
+      "title": "Синдикат возвращается! 2026",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2026-06-04",
+      "video": "https://www.youtube.com/watch?v=4Bix-99zGAw",
+      "publishedAt": "2026-06-04T08:58:50.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-qQPu9ZTfxlw",
+      "title": "Синдикат возвращается!",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2025-08-21",
+      "video": "https://www.youtube.com/watch?v=qQPu9ZTfxlw",
+      "publishedAt": "2025-08-21T08:56:07.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-Gy5D1A3jldo",
+      "title": "Летняя жара 2025 — накал растет!",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2025-06-26",
+      "video": "https://www.youtube.com/watch?v=Gy5D1A3jldo",
+      "publishedAt": "2025-06-26T08:55:49.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-4xEh-4-DLbs",
+      "title": "Битва Фракций",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2024-09-04",
+      "video": "https://www.youtube.com/watch?v=4xEh-4-DLbs",
+      "publishedAt": "2024-09-04T10:58:17.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-Z-PJtjmmzaY",
+      "title": "Код Синдиката",
+      "language": "ru",
+      "category": "Игровые события",
+      "date": "2024-09-04",
+      "video": "https://www.youtube.com/watch?v=Z-PJtjmmzaY",
+      "publishedAt": "2024-09-04T09:00:38.000Z",
+      "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
     }
   ]
 }

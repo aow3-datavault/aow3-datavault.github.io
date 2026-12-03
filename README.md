@@ -4,6 +4,8 @@ Static portal prototype for the AOW3 community wiki concept.
 
 Open `index.html` in a browser. Section pages are split into standalone HTML files, and content links are placeholders until real content and routing are added.
 
-## Russian Guide Videos
+## Russian Video Playlists
 
-Run `node scripts/import-ru-guide-playlist.mjs` to add new entries from the [official RU guides playlist](https://www.youtube.com/playlist?list=PLj8zm_UB5g_Cd-vl8dIjjYhqD7Lt91Fs9) to the Russian guide tab. The importer uses YouTube's public feed (a limited window of playlist entries), skips known YouTube IDs, and leaves existing entries and the English catalog untouched. It updates `data/published-content.json` locally; review the diff and run `node --test` before publishing.
+GitHub Actions checks the official RU [Guides](https://www.youtube.com/playlist?list=PLj8zm_UB5g_Cd-vl8dIjjYhqD7Lt91Fs9), [Updates](https://www.youtube.com/playlist?list=PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM) and [Game Events](https://www.youtube.com/playlist?list=PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy) playlists every other Monday at 08:17 UTC, starting on 2026-12-07. Guides are added to the existing selection; Updates and Game Events mirror their playlists. English entries are untouched. Changes are tested and deployed only when the catalog changes. An incomplete playlist response aborts the sync rather than deleting entries.
+
+For a manual refresh, run `node scripts/sync-ru-video-playlists.mjs` with Node.js 24. It updates `data/published-content.json` locally; review the diff and run `node --test` before publishing.

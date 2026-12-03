@@ -47,6 +47,7 @@ const translations = {
   "Обучающие": "Guides",
   "Соревнования": "Competitions",
   "Трейлеры": "Trailers",
+  "Игровые события": "Trailers",
   "Ответы разработчиков": "Developer answers",
   "Интересные Видео": "Interesting videos",
   "Видео от игроков": "Player videos",
@@ -155,7 +156,7 @@ AOW.categoryKey = (value) => ({
   "Рассказы": "stories", "Stories": "stories",
   "Обучающие": "guides", "Guides": "guides",
   "Соревнования": "tournaments", "Competitive": "tournaments",
-  "Трейлеры": "trailers", "Trailers": "trailers",
+  "Трейлеры": "trailers", "Trailers": "trailers", "Игровые события": "trailers",
   "Ответы разработчиков": "developers", "Developer answers": "developers",
   "Интересные Видео": "interesting", "Interesting videos": "interesting",
   "Видео от игроков": "players", "Player videos": "players"
@@ -164,7 +165,7 @@ AOW.categoryKey = (value) => ({
 AOW.categoryTitle = (key) => AOW.t({
   updates: "Обновления", events: "События", tournaments: "Турниры", offline: "Оффлайн",
   dossiers: "Досье персонажей", heroes: "Герои", "world-history": "История мира", stories: "Рассказы",
-  guides: "Обучающие", trailers: "Трейлеры", developers: "Ответы разработчиков", interesting: "Интересные Видео", players: "Видео от игроков"
+  guides: "Обучающие", trailers: AOW.language === "en" ? "Трейлеры" : "Игровые события", developers: "Ответы разработчиков", interesting: "Интересные Видео", players: "Видео от игроков"
 }[key] || key);
 
 AOW.setLanguage = (language) => {

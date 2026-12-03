@@ -1,6 +1,10 @@
 window.AOW = window.AOW || {};
 
 const videoCategoryKeys = ["guides", "tournaments", "updates", "trailers", "developers", "interesting", "players"];
+const russianVideoPlaylists = {
+  updates: "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM",
+  trailers: "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy",
+};
 
 const getYoutubeId = (value) => {
   try {
@@ -16,7 +20,10 @@ const initializeVideoCatalog = () => {
   AOW.getPublishedVideos().forEach((item) => {
     const category = AOW.categoryKey(item.category);
     const youtubeId = getYoutubeId(item.video);
-    if (category && youtubeId) videoData[category].items.push({ ...item, youtubeId, publishedAt: Date.parse(item.publishedAt || item.date) || 0 });
+    if (!videoCategoryKeys.includes(category) || !youtubeId) return;
+    const playlist = russianVideoPlaylists[category];
+    if (AOW.language === "ru" && ((category === "guides" && youtubeId === "1fTAc2w6eWI") || (playlist && item.playlistId !== playlist))) return;
+    videoData[category].items.push({ ...item, youtubeId, publishedAt: Date.parse(item.publishedAt || item.date) || 0 });
   });
   Object.values(videoData).forEach(({ items }) => items.sort((a, b) => b.publishedAt - a.publishedAt));
 
@@ -62,7 +69,7 @@ const initializeVideoCatalog = () => {
         list.querySelectorAll(".video-card").forEach((card) => card.classList.toggle("active", card === button));
       });
       list.append(button);
-      if (AOW.isAuthor()) list.append(...AOW.publicationControls("video", item, () => {
+      if (!item.playlistId && AOW.isAuthor()) list.append(...AOW.publicationControls("video", item, () => {
         data.items = data.items.filter((entry) => entry.id !== item.id);
         renderVideos(category, data.items[0]?.id);
       }));
@@ -70,6 +77,7 @@ const initializeVideoCatalog = () => {
     player.src = `https://www.youtube.com/embed/${data.items[selectedIndex].youtubeId}`;
   };
   videoScope.querySelectorAll("[data-video-category]").forEach((button) => {
+    button.textContent = videoData[button.dataset.videoCategory].title;
     button.addEventListener("click", () => {
       videoScope.querySelectorAll("[data-video-category]").forEach((item) => item.classList.toggle("active", item === button));
       renderVideos(button.dataset.videoCategory);
