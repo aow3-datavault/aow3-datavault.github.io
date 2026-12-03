@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
+import { createContext, runInContext } from "node:vm";
 
 const root = new URL("../", import.meta.url);
 const content = JSON.parse(await readFile(new URL("data/published-content.json", root), "utf8"));
@@ -19,6 +20,51 @@ test("balance article refers to developers rather than an editorial we", () => {
   const article = content.wiki.find((item) => item.id === "wiki-ru-c061");
   assert.doesNotMatch(article.body, /\bМы\b|\bмы\b|\bбалансите\b/);
   assert.match(article.body, /Разработчики/);
+});
+
+test("Wiki basics omits removed copy and renders account protection links", async () => {
+  const article = (id) => content.wiki.find((item) => item.id === `wiki-ru-${id}`);
+  assert.equal(article("c075").lead, "");
+  assert.equal(article("c106"), undefined);
+  assert.ok(content.wiki.filter((item) => item.category === article("c075").category)
+    .every((item) => !item.title.includes("А вы знали?")));
+  assert.match(article("c076").body, /^## Что такое промокод\?/);
+  assert.match(article("c094").body, /^## Секрет успеха прост/);
+  assert.match(article("c110").body, /^Как не попасться/);
+  const context = createContext();
+  context.window = context;
+  runInContext(await readFile(new URL("scripts/markdown.js", root), "utf8"), context);
+  const html = context.AOW.markdown(article("c110").body);
+  assert.match(html, /<a href="https:\/\/vk\.cc\/crlXJ3"[^>]*>Для Android<\/a>/);
+  assert.match(html, /<a href="https:\/\/vk\.cc\/crlXGq"[^>]*>Для iOS<\/a>/);
+});
+
+test("hidden Wiki articles remain in storage but are excluded from public views", async () => {
+  const context = createContext({
+    document: { readyState: "loading", currentScript: { src: "https://example.test/scripts/storage.js" }, addEventListener() {} },
+    localStorage: { getItem: () => null, setItem() {} },
+    fetch: async () => ({ ok: true, json: async () => content }),
+    URL, AbortController, setTimeout, clearTimeout, addEventListener() {},
+  });
+  context.window = context;
+  for (const script of ["i18n", "storage"]) {
+    runInContext(await readFile(new URL(`scripts/${script}.js`, root), "utf8"), context);
+  }
+  await context.AOW.readyPublishedContent;
+  const raw = context.AOW.getPublishedRawList("wiki");
+  const visible = context.AOW.getPublishedWiki();
+  for (const id of ["wiki-ru-d01", "wiki-ru-d04"]) {
+    assert.ok(raw.find((item) => item.id === id)?.body);
+    assert.ok(!visible.some((item) => item.id === id));
+  }
+  const wikiPage = await readFile(new URL("wiki.html", root), "utf8");
+  for (const category of ["modifications", "competitions"]) {
+    const inCategory = (item) => context.AOW.wikiCategoryKey(item.category) === category;
+    assert.ok(raw.some(inCategory));
+    assert.ok(!visible.some(inCategory));
+    assert.doesNotMatch(wikiPage, new RegExp(`data-(tab|panel)="${category}"`));
+  }
+  assert.ok(visible.some((item) => item.id === "wiki-ru-c075"));
 });
 
 for (const renderer of ["wiki", "news", "lore"]) {
