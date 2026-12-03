@@ -182,7 +182,7 @@ test("Russian playlist titles remain useful after removing the YouTube suffix", 
   }
 });
 
-test("Russian video search only exposes playlist members in managed tabs and leaves English categories intact", async () => {
+test("video search uses the same categories in both languages without sharing Russian playlist entries", async () => {
   const source = await readFile(new URL("../scripts/videos.js", import.meta.url), "utf8");
   for (const language of ["ru", "en"]) {
     const context = createContext({ URL, Event, localStorage: { getItem: () => language },
@@ -202,7 +202,7 @@ test("Russian video search only exposes playlist members in managed tabs and lea
     }
     const categories = context.AOW.videoSearchEntries.map((entry) => new URL(entry.url, "https://example.test").searchParams.get("category"));
     const masters = context.AOW.videoSearchEntries.filter((entry) => entry.url.includes("category=masters"));
-    for (const category of ["interesting", "players"]) assert.equal(categories.includes(category), language === "en");
+    for (const category of ["interesting", "players"]) assert.ok(!categories.includes(category));
     if (language === "ru") {
       assert.ok(masters.length > 0);
       for (const entry of masters) {
@@ -210,7 +210,8 @@ test("Russian video search only exposes playlist members in managed tabs and lea
         assert.equal(content.video.find((item) => item.id === id).playlistId, mastersPlaylist);
       }
     } else assert.equal(masters.length, 0);
-    assert.equal(context.AOW.categoryTitle("trailers"), language === "ru" ? "Игровые события" : "Trailers");
+    assert.equal(context.AOW.categoryTitle("trailers"), language === "ru" ? "Игровые события" : "Game Events");
+    assert.equal(context.AOW.categoryTitle("heroes"), language === "ru" ? "Герои" : "Heroes");
   }
 });
 

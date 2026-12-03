@@ -24,7 +24,6 @@ AOW.formatDate = (value) => {
 
 AOW.initTabs = () => {
   document.querySelectorAll("[data-tabs]").forEach((scope) => {
-    if (scope.dataset.tabs === "wiki" && AOW.language === "en") scope.querySelectorAll("[data-wiki-ru-only]").forEach((item) => item.remove());
     const setTab = (tab) => {
       scope.querySelectorAll(".tab-button").forEach((item) => item.classList.toggle("active", item.dataset.tab === tab));
       scope.querySelectorAll(".tab-panel").forEach((panel) => panel.classList.toggle("active", panel.dataset.panel === tab));

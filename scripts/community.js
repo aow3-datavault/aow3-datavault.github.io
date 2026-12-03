@@ -43,23 +43,30 @@ if (socialGrid) {
 }
 
 const englishPartners = [
-  { title: "SONETA AOW3", url: "https://www.youtube.com/@SONETAAOW3/featured", image: "https://yt3.googleusercontent.com/d-otRDP5WtsvGhme9r4M0wQ2DJolQMOMv7SHvXhxlF0YV9YkwM9Uwb6SAHDlf1p_Gj2rUfDAhA=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "HAR art of war 3", url: "https://www.youtube.com/c/HARartofwar3", image: "https://yt3.googleusercontent.com/uP-Jeutjnj3CjbvMbDJgk3SBbQcV6i3j6_vAOi1Qs2GXxqXvh6zAAL6Br6Zh81gyBindRWqjd2w=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "Rip Amor", url: "https://www.youtube.com/user/TheUchay19/videos", image: "https://yt3.googleusercontent.com/ytc/AIdro_lHaH7O7lP8L18Q8GJRyG-w4lW-WI_F9tNrS5JqHXgQQrY=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "IPANG JR", url: "https://youtube.com/channel/UCPRk49ahBR9enGs8rW9sXxg", image: "https://yt3.googleusercontent.com/voE6BH1hSA2PcI02Y5pEwaTORN4cLaU2oxD10YVweUsGkFgDwd86cA2nYaYuGh1IoTkGxMbH=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "GENNADIY Art of War 3", url: "https://www.youtube.com/@gennadiyartofwar3851", image: "https://yt3.googleusercontent.com/ZL_sKawdyw1vrd1HxMe4S6_Zn4AgKSWvYV4RYfa21fRThsNJKGFs6vU0dTHub_UansL2XaN8Ww=s900-c-k-c0x00ffffff-no-rj", language: "ru" },
-  { title: "MOLOT imba?", url: "https://youtube.com/@molotimba6531", image: "https://yt3.googleusercontent.com/mWb9WkRuDsAdbzjsgI1ZaEdUCm6GiK5Inm98K_Yp02oQ5qf7VzEh86Ha-_X3rrax-XG4bl3NDhU=s900-c-k-c0x00ffffff-no-rj", language: "ru" },
-  { title: "STeeL GRiP - Play Studio", url: "https://www.youtube.com/@STeeLGRiPSG/videos", image: "https://yt3.googleusercontent.com/ytc/AIdro_li48xdGNQLtoeSU5fHUFeVDUtQmoM42ddS--ZpVu6qbQ=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "Masterskoy AOW3", url: "https://www.youtube.com/@masterskoy", image: "https://yt3.googleusercontent.com/C-yfuYK5-OkLDK9go8bT96PiiDVVrmftL6-0ZSrif-JUcwjJSDnR6BPjQPjeD07tbESvOlOr=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "Kinezul Art of War 3", url: "https://www.youtube.com/@Kinezul", image: "https://yt3.googleusercontent.com/DiGyzQdYa58sOEb-b4-e_UIt6lhpa3eGi_6Ep9zGuM7uPhHTOMvKKEktBct7-euTnMjcttCbCg=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "Be Friends Art of War 3", url: "https://www.youtube.com/@befriendsaow3/videos", image: "https://yt3.googleusercontent.com/SBe8M_WF6w9b2BNz3L_-gS-0PYNXviurltYZ6F_0BjlXUx4ZHJMKOLvbWUbhPuMAG_u7fv3S=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "Cocoton", url: "https://www.youtube.com/@Cocotonaow", image: "https://yt3.googleusercontent.com/kzO_SPJZ0MqYyPildUsJwtkmJdZrkY-nwcECFSbjt0eEgVKmRcIOhoqCbC8IIbEcdZBPV2gkQQ=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "E N E R G Y AOW3", url: "https://www.youtube.com/@Energy_gamingYT", image: "https://yt3.googleusercontent.com/8Ujf9ooeDj5L3BJUvrYPyPNJOrW_0k50uvB9fznGquVGwj9K6HVH1bCPDFDSblxjUWHfUtMj=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "Nightsoul", url: "https://youtube.com/@nightsoul55", image: "https://yt3.googleusercontent.com/A5QIl-28b_buGVq-MudhC91DZpLRMb0W5njSdAwh51uctUm984tOTFRdh9Nq1DJHfmhJOxlt=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "VHF.Thunder-Clan", url: "https://www.youtube.com/channel/UCY3Jh0RygXicQ-w0q8cl_0A", image: "https://yt3.googleusercontent.com/C2kAqydlo-BJbDL7lpg1W-UYv6r-bq11kTWFLmHmtkMen0Ui94I-KFdE9YbxGQxarSBZKBjBkg=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "GANGSTA Art of War 3", url: "https://www.youtube.com/@GANGSTA_ART_OF_WAR_3", image: "https://yt3.googleusercontent.com/WmnjaF00zRbDfwRSBEtMRzqxNR_slH3-FKrY9NF9bQxsMIFpQArNopTApB3QHJkl4yify_fnRg=s900-c-k-c0x00ffffff-no-rj", language: "ru" },
-  { title: "Aow3.JAGUAR_IR", url: "https://www.youtube.com/@Aow3.JAGUAR_IR/videos", image: "https://yt3.googleusercontent.com/KPUouLUnHqZKZpkWQT3af6zS--WOGwr-aal6m2HJTECQptKfv3vrhmwSXOCJ1Oo6p3gUrreT=s900-c-k-c0x00ffffff-no-rj", language: "other" },
-  { title: "Hero Dominator", url: "https://space.bilibili.com/332728670", image: "source materials/images/partners/hero-dominator.jpg", language: "other" }
+  ["c/HARartofwar3", "HAR art of war 3", "uP-Jeutjnj3CjbvMbDJgk3SBbQcV6i3j6_vAOi1Qs2GXxqXvh6zAAL6Br6Zh81gyBindRWqjd2w"],
+  ["user/TheUchay19/videos", "Rip Amor", "ytc/AIdro_lHaH7O7lP8L18Q8GJRyG-w4lW-WI_F9tNrS5JqHXgQQrY"],
+  ["channel/UCPRk49ahBR9enGs8rW9sXxg", "IPANG JR", "voE6BH1hSA2PcI02Y5pEwaTORN4cLaU2oxD10YVweUsGkFgDwd86cA2nYaYuGh1IoTkGxMbH"],
+  ["@y-the-red-kingdom-05", "Y THE RED KINGDOM", "SsP2tGdjeZ1VhtuoxCFIDy7h9eyFTGr9Xc8cKPk2ETwXCo2pJEMMx-ISG9w8K3P2bnvLbuK4mQ"],
+  ["@Kinezul", "Kinezul Art of War 3", "DiGyzQdYa58sOEb-b4-e_UIt6lhpa3eGi_6Ep9zGuM7uPhHTOMvKKEktBct7-euTnMjcttCbCg"],
+  ["@Cocotonaow", "Cocoton", "kzO_SPJZ0MqYyPildUsJwtkmJdZrkY-nwcECFSbjt0eEgVKmRcIOhoqCbC8IIbEcdZBPV2gkQQ"],
+  ["@Energy_gamingYT", "E N E R G Y AOW3", "8Ujf9ooeDj5L3BJUvrYPyPNJOrW_0k50uvB9fznGquVGwj9K6HVH1bCPDFDSblxjUWHfUtMj"],
+  ["@nightsoul55", "Nightsoul", "A5QIl-28b_buGVq-MudhC91DZpLRMb0W5njSdAwh51uctUm984tOTFRdh9Nq1DJHfmhJOxlt"],
+  ["channel/UCY3Jh0RygXicQ-w0q8cl_0A", "VHF.Thunder-Clan", "C2kAqydlo-BJbDL7lpg1W-UYv6r-bq11kTWFLmHmtkMen0Ui94I-KFdE9YbxGQxarSBZKBjBkg"],
+  ["@Aow3.JAGUAR_IR/videos", "Aow3.JAGUAR_IR", "O7nEIk22N4rNay7DIbkn1GtDeSi7pSCJIl6SJgT4832ZY8X-fQNVPMzv0RYscoklTCca1-Ga"],
+  ["@luna_aow3", "aow3_luna freyah", "jpanQSVLQkx6NXt4PTK6HtnfSH2I2WXzjHLsK8TcJqYdXDKgD7Hb9Bn3HqHkZQ_aXrWNE1-L"],
+  ["@eng.mahmoud.aow3", "Eng. Mahmoud Aow3", "hpv_hDOW5FdnPxL3w9rMEw9OVWrDNdcOu0UhsivFdm0T5tmTdY6_AQyTbk2JZ9tEccb4DgJt"],
+  ["@DragonMasterAow3", "Dragon Master Aow3", "O_Yc_fDxNzWjVOWFigVD5WGJDpaCJfve6xTdNeEko8xaikITUvfoSRNWaqExDyZgvOMTlixe"],
+  ["@beast_armaggedon_aow3", "BEAST ARMAGEDDON (AOW3)", "UVALzvYTESDNFkKp0iUulJOcg-uRpM8S6c2sDrkJw4aPYO85Nmzb6tXJasyVd8AScVsivvmJl2Q"],
+  ["@ZOOMZOOM-ht5nd", "ZOOMZOOM1999 art of war 3", "peMxWuy6v1qOBEs7IcSBjfa3UUa_zTl0osvtu5mQ8doynpZD2ZpFYaTpqMnBrSVN5nhOd7BWcA"],
+  ["@demonmexica", "DemonMexica", "dHhkyKjZwCIxvp2qGrKW4Zstu2hdGJxG3VpqVCFFZBAPT0zaH2KgoEYRdPQ5rnL2My9apRnk"],
+  ["@MY.HEROS.ARENT.MAX.aow3", "MY HEROS ARENT MAX | AOW3", "j_RtayUebQjl2ePW7HIHXObFDqOkt734Rv5z1DPFj6QRqMEKq0NiQIxu2NChPem-HypXwQEMWw"],
+  ["@bangladesharmyaow3", "Bangladesh Army. AoW 3", "0WKiNSy6MeDq68yIdpO-CzC3R3SGt4OkNgAhWIWuZIw3dBrqhjCGIK_SZrgzBLUeFJmTpykh8aA"],
+  ["@taptapboi", "TaptapBoi", "iFA_3BPBdnHDyZAliaQeofyiyomTwetmxJxt64ZnDqyiMzwlx92UGm_MOGuPLvANSGhNHJwV1zs"],
+  ["@SKY_ACE_AOW3", "SKY_ACE AOW 3", "A7JrLnBXH8fx_CYNjQJjXUXYCE_lFiVgUg0_6z5M5rPECpZQQnvJ_qaXcf3jp0bi0mG63pvHmA"],
+  ["@attaurr-aow3", "AttaUrR AOW3 blue and red", "BrvgUEeBVJJbN_6kCSF7zv8J3mAPy73lLSG1JEac07-g63L1dld0W02gKONtckkDdvclXzAH"],
+  ["@RENDI_AOW3", "RENDI_AOW3", "EB19HpXTtt-adTXwKN6jKv8rsmUxrI-B6PWcmYuibYbA5ETADN7jzee8rScgKzFBE67DszwgCaY"],
+  ["@jesusramirez2274", "Art of war 3", "88bVHsjcuFG0f5DnPkQx0DN-yFymOWuc9ngVAls6vuzOeNwdPGBih1JERKB3yc2KhfOJt04S_Q"],
+  ["@expertaow3", "EXPERT AOW3", "qd9vJ3PZQim2850ygxKrjckbeGH1uDOvMCR9XNZY-IH3RvF087d__wiZ3S2C93MPB3v8-4pKnNE"],
 ];
 
 const russianPartners = [
@@ -84,29 +91,25 @@ const russianPartners = [
   ["aminaow3", "AMIN AOW3", "ehcreNjKUahBJXiADB14PcuSeCaH4QzLqkPj5jy8lvyQKwhwVG2M4n1FGVWV4H7LPdwadKi5Jg"],
   ["Erich-AOW3", "Erich-AOW3-YT", "l1ytZlIIWOgM12rfj7nUuyAx_KwIeZNjQJo6-AVgW3ooCF3SH7UyrsLfPQsF5LdjcoYBv6qD-g"],
   ["MarikBigaow3", "Aow3 MarikBig", "22395MDvFB42_iGzNK7rblz2QCojWreIOjRWCq3-VyyISLFjC-pGRlHX8HYmBsZcXNucVj9z"],
-].map(([channel, title, avatar]) => ({
-  title,
-  url: `https://www.youtube.com/@${channel}`,
-  image: `https://yt3.googleusercontent.com/${avatar}=s160-c-k-c0x00ffffff-no-rj`,
-}));
+];
 
 const partnerChannels = document.querySelector("#partner-channels");
 if (partnerChannels) {
-  const partners = AOW.language === "ru" ? russianPartners : englishPartners.slice()
-    .sort((left, right) => Number(right.language === "other") - Number(left.language === "other"));
-  partners.forEach((partner) => {
+  const russian = AOW.language === "ru";
+  const partners = russian ? russianPartners : englishPartners;
+  partners.forEach(([channel, name, avatar]) => {
     const link = document.createElement("a");
     link.className = "partner-card";
-    link.href = partner.url;
+    link.href = `https://www.youtube.com/${russian ? "@" : ""}${channel}`;
     link.target = "_blank";
     link.rel = "noreferrer";
     const image = document.createElement("img");
     image.className = "partner-avatar";
-    image.src = partner.image;
+    image.src = `https://yt3.googleusercontent.com/${avatar}=s160-c-k-c0x00ffffff-no-rj`;
     image.alt = "";
     image.loading = "lazy";
     const title = document.createElement("strong");
-    title.textContent = partner.title;
+    title.textContent = name;
     link.append(image, title);
     partnerChannels.append(link);
   });

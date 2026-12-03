@@ -43,13 +43,15 @@ const translations = {
   "Турниры": "Tournaments",
   "Оффлайн": "Offline",
   "Досье персонажей": "Character dossiers",
+  "Герои": "Heroes",
+  "Досье персонажей, герои, история мира и рассказы.": "Character dossiers, heroes, world history, and stories.",
   "История мира": "World history",
   "Рассказы": "Stories",
   "Все наши видео, удобно разбитые по категориям!": "All our videos, organized by category.",
   "Обучающие": "Guides",
   "Соревнования": "Competitions",
   "Трейлеры": "Trailers",
-  "Игровые события": "Trailers",
+  "Игровые события": "Game Events",
   "Ответы разработчиков": "Developer answers",
   "Интересные Видео": "Interesting videos",
   "Видео от игроков": "Player videos",
@@ -168,7 +170,7 @@ AOW.categoryKey = (value) => ({
 AOW.categoryTitle = (key) => AOW.t({
   updates: "Обновления", events: "События", tournaments: "Турниры", offline: "Оффлайн",
   dossiers: "Досье персонажей", heroes: "Герои", "world-history": "История мира", stories: "Рассказы",
-  guides: "Обучающие", trailers: AOW.language === "en" ? "Трейлеры" : "Игровые события", masters: "Art of War Masters", developers: "Ответы разработчиков", interesting: "Интересные Видео", players: "Видео от игроков"
+  guides: "Обучающие", trailers: "Игровые события", masters: "Art of War Masters", developers: "Ответы разработчиков", interesting: "Интересные Видео", players: "Видео от игроков"
 }[key] || key);
 
 AOW.setLanguage = (language) => {

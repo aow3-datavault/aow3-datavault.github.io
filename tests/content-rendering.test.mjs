@@ -15,8 +15,8 @@ test("Russian Wiki FAQ has separate installation and authorization sections with
   runInContext(await readFile(new URL("scripts/markdown.js", root), "utf8"), context);
   const faq = content.wiki.filter((item) => item.id.startsWith("wiki-ru-faq-"));
   for (const [tab, title, count] of [["installation", "Установка и обновление игры", 9], ["authorization", "Авторизация", 8]]) {
-    assert.match(wikiPage, new RegExp(`data-tab="${tab}" data-wiki-ru-only>${title}<`));
-    assert.match(wikiPage, new RegExp(`data-panel="${tab}" data-wiki-ru-only`));
+    assert.match(wikiPage, new RegExp(`data-tab="${tab}">${title}<`));
+    assert.match(wikiPage, new RegExp(`data-panel="${tab}">`));
     assert.match(tabs, new RegExp(`${tab}: "${title}"`));
     assert.equal(faq.filter((item) => item.category === title && item.language === "ru").length, count);
   }
@@ -32,6 +32,27 @@ test("Russian Wiki FAQ has separate installation and authorization sections with
   for (const item of faq) {
     assert.doesNotMatch(item.body, /facebook|фейсбук/i);
     if (item.body.includes("Telegram")) assert.match(context.AOW.markdown(item.body), /<a href="https:\/\/t\.me\/aow3ru"[^>]*>Telegram<\/a>/);
+  }
+});
+
+test("English Wiki FAQ mirrors the Russian questions and uses official EN downloads and Facebook", async () => {
+  const english = content.wiki.filter((item) => item.id.startsWith("wiki-en-faq-"));
+  const russian = content.wiki.filter((item) => item.id.startsWith("wiki-ru-faq-"));
+  assert.equal(english.length, 17);
+  assert.deepEqual(english.map(({ id, category, language }) => [id, category, language]),
+    russian.map(({ id, category }) => [id.replace("wiki-ru-", "wiki-en-"), category, "en"]));
+  const context = createContext();
+  context.window = context;
+  runInContext(await readFile(new URL("scripts/markdown.js", root), "utf8"), context);
+  const download = english.find((item) => item.id === "wiki-en-faq-download");
+  const html = context.AOW.markdown(download.body);
+  assert.deepEqual([...html.matchAll(/<li><a href="[^" ]+"[^>]*><img src="https:\/\/aow3\.gear-games\.com\/images\/basic\/([^" ]+\.png)"/g)].map(([, badge]) => badge),
+    ["app_store.png", "google_play.png", "apk.png", "apkbeta.png", "app_gallery.png"]);
+  assert.doesNotMatch(english.map(({ title, body }) => `${title}\n${body}`).join("\n"), /Telegram|t\.me\//i);
+  const facebookArticles = english.filter(({ body }) => body.includes("Facebook"));
+  assert.equal(facebookArticles.length, 4);
+  for (const { body } of facebookArticles) {
+    assert.match(context.AOW.markdown(body), /<a href="https:\/\/www\.facebook\.com\/aow3rts\/"[^>]*>Facebook<\/a>/);
   }
 });
 

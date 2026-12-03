@@ -2,6 +2,144 @@
   "wiki": [
     {
       "typeKey": "wiki",
+      "id": "wiki-en-faq-system-requirements",
+      "title": "What are the system requirements for the game?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "lead": "Recommended memory, graphics hardware and internet connection.",
+      "body": "We recommend a device with at least 1 GB of RAM, a Mali-720-class graphics adapter or better, and at least 256 MB of video memory. You may be able to play on other devices by reducing the graphics quality and turning off special effects.\n\nThe game requires a stable internet connection of at least 256 kbps and a ping of no more than 180 ms."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-download",
+      "title": "Where and how can I download the game?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "lead": "Official download links for Art of War 3 on iOS and Android.",
+      "body": "Choose an official download source for your device:\n\n- [![App Store (iOS)](https://aow3.gear-games.com/images/basic/app_store.png)](https://itunes.apple.com/ru/app/art-of-war-3-global-conflict-modern-warfare-rts/id853680597)\n- [![Google Play (Android)](https://aow3.gear-games.com/images/basic/google_play.png)](https://play.google.com/store/apps/details?id=com.geargames.aow&referrer=utm_source%3Dsite)\n- [![APK (Android)](https://aow3.gear-games.com/images/basic/apk.png)](https://redirect.appmetrica.yandex.com/serve/889092294009995110)\n- [![APK Beta (Android)](https://aow3.gear-games.com/images/basic/apkbeta.png)](https://redirect.appmetrica.yandex.com/serve/242297333142878853)\n- [![AppGallery (Android)](https://aow3.gear-games.com/images/basic/app_gallery.png)](https://appgallery.huawei.com/#/app/C106737143)"
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-unsupported-device",
+      "title": "My device is not supported. How can I update the game?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "body": "If Google Play says your device is not supported, Google cannot guarantee that the game will run correctly on your phone or tablet. You can try installing the game using an official link from [Facebook](https://www.facebook.com/aow3rts/) or [VKontakte](https://vk.com/aow3rts). If Android asks for permission to install from an external source, grant it only to install the official APK."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-next-update",
+      "title": "When will the game be updated and what will be new?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "body": "We do not announce release dates or changes in advance. Follow us on [Facebook](https://www.facebook.com/aow3rts/) and [VKontakte](https://vk.com/aow3rts) for the latest game news. To download updates automatically, enable auto-update on the game's Google Play page."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-ios-update",
+      "title": "Why is the Android update available but not the iOS update?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "body": "App Store and Google Play review updates and may roll them out gradually to distribute server load. A new version may not appear on both platforms or for all players at the same time. This can take up to 48 hours."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-game-version",
+      "title": "What version of the game do I have installed?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "body": "Open **Settings > About the Game** to check your version and build number, for example version 1.00.63, build 32137. A single version can have several builds released to fix bugs."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-previous-version",
+      "title": "How can I go back to a previous version or build?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "body": "New versions fix bugs and improve performance. Once a new version is released, you can no longer sign in with an older one. If the new version will not start, describe the issue in detail and contact us on [Facebook](https://www.facebook.com/aow3rts/), [VKontakte](https://vk.com/aow3rts) or by email at info@gear-games.com."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-install-on-pc",
+      "title": "How can I install the game on a PC?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "body": "The game was made for Android and iOS. There are no native versions for Java, Windows Mobile or PC. You can try an Android emulator such as BlueStacks or Nox, but we cannot guarantee the game will work on emulators."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-offline",
+      "title": "Can I play offline?",
+      "category": "Установка и обновление игры",
+      "language": "en",
+      "body": "No. Art of War 3 requires an internet connection. An offline mode is not planned."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-login-password",
+      "title": "How can I create or change my username and password?",
+      "category": "Авторизация",
+      "language": "en",
+      "body": "The game does not use a separate username or password. When you first sign in, your progress is linked to your [Google Play Games](https://play.google.com/store/apps/details?id=com.google.android.play.games) profile on Android or your Game Center profile on iOS. Check the right-hand panel in **Settings** to see which profile is linked."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-save-progress",
+      "title": "How can I save my game progress?",
+      "category": "Авторизация",
+      "language": "en",
+      "body": "Link your progress to a Google Play Games profile on Android or a Game Center profile on iOS. If you have already linked it, your profile will appear in the right-hand panel in **Settings**. Otherwise, you will see the **Log in** button.\n\n## Android\n\n- Install [Google Play Games](https://play.google.com/store/apps/details?id=com.google.android.play.games) and complete its initial setup.\n- Open **Settings** in the game and tap **Log in**.\n- If you cannot sign in to Google Play Games, update [Google Play services](https://play.google.com/store/apps/details?id=com.google.android.gms).\n\n## iOS\n\n- Turn on Game Center in your device settings and sign in to your profile.\n- Open **Settings** in the game and tap **Log in**."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-social-account",
+      "title": "Can I link my game progress to Facebook or VKontakte?",
+      "category": "Авторизация",
+      "language": "en",
+      "body": "No. You can only link your progress to Google Play Games on Android or Game Center on iOS. Linking to a phone number, [Facebook](https://www.facebook.com/aow3rts/), VKontakte or any other social network is not supported."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-restore-account",
+      "title": "How can I restore my previous account?",
+      "category": "Авторизация",
+      "language": "en",
+      "body": "You can restore an account if it was previously linked to Google Play Games or Game Center.\n\n## Android\n\n- Open [Google Play Games](https://play.google.com/store/apps/details?id=com.google.android.play.games).\n- Tap the pencil icon in the top-right corner and enable the option that lets other players find your Gamer ID by name or email.\n- Make sure the correct Google account is selected. Switch accounts if necessary.\n- Reinstall and launch the game.\n\n## iOS\n\n- Open **Settings > Game Center** and turn it on if necessary.\n- Sign in to the Game Center profile you used before and restart the game.\n\nIf these steps do not help, contact us through **Chat > Support** in the game. An account deleted with the **Reset** button cannot be restored."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-switch-accounts",
+      "title": "How can I switch between game accounts on one device?",
+      "category": "Авторизация",
+      "language": "en",
+      "body": "There is no account switcher in the game. Each game account is linked to a Google Play Games or Game Center profile. In Google Play Games settings, turn off automatic sign-in to choose a profile when launching the game. Do not remove the profile linked to your progress, as you may lose access to the game account."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-progress-reset",
+      "title": "Why was my game progress reset?",
+      "category": "Авторизация",
+      "language": "en",
+      "body": "Your progress may be reset in the following cases:\n\n- Formatting the device or reinstalling its firmware.\n- Clearing the game cache.\n- Removing a memory card or using a faulty card.\n- Changing devices.\n- Removing, disabling or switching a Google Play Games or Game Center profile.\n- Resetting your game progress in **Settings**."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-transfer-account",
+      "title": "Can I transfer my game account between iOS and Android?",
+      "category": "Авторизация",
+      "language": "en",
+      "body": "No. Transfers between iOS and Android were offered on a trial basis and are no longer available."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-faq-delete-account",
+      "title": "I want to start again. How can I delete my account?",
+      "category": "Авторизация",
+      "language": "en",
+      "body": "Open **Settings** and scroll to the bottom. Read the terms, tap **Reset** and enter the confirmation code. This permanently deletes the account, all game progress and payments. A deleted account cannot be restored."
+    },
+    {
+      "typeKey": "wiki",
       "id": "wiki-ru-faq-system-requirements",
       "title": "Каковы системные требования для игры?",
       "category": "Установка и обновление игры",

@@ -5,6 +5,7 @@ const russianVideoPlaylists = {
   trailers: "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy",
   masters: "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5",
 };
+const videoCategoryKeys = ["guides", "tournaments", "updates", "trailers", "developers", "masters"];
 
 const getYoutubeId = (value) => {
   try {
@@ -17,7 +18,6 @@ const getYoutubeId = (value) => {
 
 const initializeVideoCatalog = () => {
   const russian = AOW.language === "ru";
-  const videoCategoryKeys = ["guides", "tournaments", "updates", "trailers", "developers", ...(russian ? ["masters"] : ["interesting", "players"])];
   const videoData = Object.fromEntries(videoCategoryKeys.map((key) => [key, { title: AOW.categoryTitle(key), items: [] }]));
   AOW.getPublishedVideos().forEach((item) => {
     const category = AOW.categoryKey(item.category);

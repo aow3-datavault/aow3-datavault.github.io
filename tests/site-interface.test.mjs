@@ -63,7 +63,7 @@ test("language switcher renders SVG flags instead of OS-dependent emoji", async 
   }
 });
 
-test("Russian community renders only the approved partner channels", async () => {
+test("community renders only the approved partner channels for each language", async () => {
   const source = await readFile(new URL("scripts/community.js", root), "utf8");
   const renderPartners = (language) => {
     const createElement = () => ({ children: [], append(...children) { this.children.push(...children); } });
@@ -83,12 +83,17 @@ test("Russian community renders only the approved partner channels", async () =>
     "blackpirat12", "legendsaow3", "ЛЮТИК_К", "psycho_aow3", "aset-kaz", "lust_warrior", "hypuk_aow3", "Mongol1954",
     "iamdynamitez", "analitik95", "miksonchikaow3", "aminaow3", "Erich-AOW3", "MarikBigaow3",
   ]);
-  for (const { children: [avatar, title] } of russian) {
+  const english = renderPartners("en");
+  assert.deepEqual(english.map(({ href }) => new URL(href).pathname), [
+    "/c/HARartofwar3", "/user/TheUchay19/videos", "/channel/UCPRk49ahBR9enGs8rW9sXxg", "/@y-the-red-kingdom-05",
+    "/@Kinezul", "/@Cocotonaow", "/@Energy_gamingYT", "/@nightsoul55", "/channel/UCY3Jh0RygXicQ-w0q8cl_0A",
+    "/@Aow3.JAGUAR_IR/videos", "/@luna_aow3", "/@eng.mahmoud.aow3", "/@DragonMasterAow3", "/@beast_armaggedon_aow3",
+    "/@ZOOMZOOM-ht5nd", "/@demonmexica", "/@MY.HEROS.ARENT.MAX.aow3", "/@bangladesharmyaow3", "/@taptapboi",
+    "/@SKY_ACE_AOW3", "/@attaurr-aow3", "/@RENDI_AOW3", "/@jesusramirez2274", "/@expertaow3",
+  ]);
+  for (const { children: [avatar, title] } of [...russian, ...english]) {
     assert.ok(title.textContent.trim());
     assert.match(avatar.src, /^https:\/\/yt3\.googleusercontent\.com\//);
   }
-  const english = renderPartners("en");
-  assert.equal(english.length, 17);
-  assert.equal(english[0].children[1].textContent, "SONETA AOW3");
-  assert.ok(!english.some(({ href }) => href.endsWith("/@rincks")));
+  assert.equal(english[0].children[1].textContent, "HAR art of war 3");
 });
