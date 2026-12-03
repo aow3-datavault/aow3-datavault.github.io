@@ -42,7 +42,7 @@ if (socialGrid) {
   });
 }
 
-const partners = [
+const englishPartners = [
   { title: "SONETA AOW3", url: "https://www.youtube.com/@SONETAAOW3/featured", image: "https://yt3.googleusercontent.com/d-otRDP5WtsvGhme9r4M0wQ2DJolQMOMv7SHvXhxlF0YV9YkwM9Uwb6SAHDlf1p_Gj2rUfDAhA=s900-c-k-c0x00ffffff-no-rj", language: "other" },
   { title: "HAR art of war 3", url: "https://www.youtube.com/c/HARartofwar3", image: "https://yt3.googleusercontent.com/uP-Jeutjnj3CjbvMbDJgk3SBbQcV6i3j6_vAOi1Qs2GXxqXvh6zAAL6Br6Zh81gyBindRWqjd2w=s900-c-k-c0x00ffffff-no-rj", language: "other" },
   { title: "Rip Amor", url: "https://www.youtube.com/user/TheUchay19/videos", image: "https://yt3.googleusercontent.com/ytc/AIdro_lHaH7O7lP8L18Q8GJRyG-w4lW-WI_F9tNrS5JqHXgQQrY=s900-c-k-c0x00ffffff-no-rj", language: "other" },
@@ -62,10 +62,39 @@ const partners = [
   { title: "Hero Dominator", url: "https://space.bilibili.com/332728670", image: "source materials/images/partners/hero-dominator.jpg", language: "other" }
 ];
 
+const russianPartners = [
+  ["rincks", "РИНКС art of war 3", "9ES3OGB6kbatfuOMV7xxluljfr3IB0tO28ysRx8AnTEcK5XUUcRd-AyvOir706ZTC8igLZOqtg"],
+  ["gennadiyartofwar3851", "GENNADIY Art of War 3", "ZL_sKawdyw1vrd1HxMe4S6_Zn4AgKSWvYV4RYfa21fRThsNJKGFs6vU0dTHub_UansL2XaN8Ww"],
+  ["STeeLGRiPSG/videos", "STeeL GRiP", "ytc/AIdro_li48xdGNQLtoeSU5fHUFeVDUtQmoM42ddS--ZpVu6qbQ"],
+  ["masterskoy", "Masterskoy AOW3", "C-yfuYK5-OkLDK9go8bT96PiiDVVrmftL6-0ZSrif-JUcwjJSDnR6BPjQPjeD07tbESvOlOr"],
+  ["GANGSTA_ART_OF_WAR_3", "GANGSTA Art of War 3", "WmnjaF00zRbDfwRSBEtMRzqxNR_slH3-FKrY9NF9bQxsMIFpQArNopTApB3QHJkl4yify_fnRg"],
+  ["vertekc_top", "vertekc top", "s2EVXCOn9JuHrZ3ITIOIphbDjiXqhTHLB47ngTPa2ofSh-0Ao_uMOi-tzINiHrx7_mi7QWrv"],
+  ["borzaow3", "BORZ AOW3", "njJUYaIXS233BcCY9mEegOs0LLaDA9r1DrTKWMO4bCx6KdAgTWK11jtrAuN7SwVlzVPxYbWjxQ"],
+  ["blackpirat12", "KONTORA AOW", "xVR_3RKatYS_vsRNvb4uZN00WtmWgafjjXKC4lXcNkIHm7XJ2lRZEu9xFyXV8oKq0hqJxHZ4768"],
+  ["legendsaow3", "Exclusive 7 Art of War 3", "So37HcwYAGyM1gtTH5ReX3aa5VFrODnpkd0eFFSzVbTAj6vYnMh62HrZz0_Xd4k3BGDPGgdi"],
+  ["%D0%9B%D0%AE%D0%A2%D0%98%D0%9A_%D0%9A", "ЛЮТИК_АОВ3", "Q5GKr9u4ySjqg9YvWKafJnlLZdq9L9l2SntCyKjK7xILkS5j0EBX9aedI2LX4FVO8UqezsA7"],
+  ["psycho_aow3", "PSYCHO AOW3", "oeA_x6J8KcjbNrvlU22jSsBm4wd3cTx-QlNo4Jcy1R--xF9LnQAF8KgBuNsg_Q2cz6_3eiHYrQ"],
+  ["aset-kaz", "ASET-KAZ 🇰🇿", "uKs7Ddc-PIpAZwUJRT0Pt9jKwZR_o8qlyTIV5CxDGeGjd7SjMrrxlwbly1JCYf0gqsfKzb8WE48"],
+  ["lust_warrior", "_The-Last-Warrior_(AOW-3)", "zA7FSsoZraVXmYt6mY_Hl4hnPydU_nWYW9-Pja4btY1f39xPX1wbqyaB4RxAB7ZiesePal-Pbg"],
+  ["hypuk_aow3", "H y p u k.", "VSbJJKna0YXGnlMNTM5GaUebH1yx8BnMyjKYLdBFQkPYbpzHbOtdp26RavLMZQBlAYV4vDUv"],
+  ["Mongol1954", "Mongol1954 AOW 3", "szAeZaNgR31-mpM-p9i-5-tezAPf3JYeW-RtuM8553KPwgKDCrtDhBzvoyFr7MDllaQ0uJmEYw"],
+  ["iamdynamitez", "Dynam1tezz", "g62gxtcte_P17SoqOZ2ZC3U4mz9kN0D26_-d4ehehcdqqnGyod22kpUZAVYnCwsmFIvGTA78XKQ"],
+  ["analitik95", "NG_AnaLiTik 95", "ymjKPNn54g3yAKC8Gih6dbuKFGmJJNd7TzF9cUhUcb5tbRzl5rcPHKTS95t-kJ03zx1wQdYQ"],
+  ["miksonchikaow3", "Miksonchik AOW3", "XKR5UbfJyi7su2w-R6r3hSWjW0kSRMhnT3x3iVFc7PP9NrTPYK4BGwiaPZetph8elfH64FHQyg"],
+  ["aminaow3", "AMIN AOW3", "ehcreNjKUahBJXiADB14PcuSeCaH4QzLqkPj5jy8lvyQKwhwVG2M4n1FGVWV4H7LPdwadKi5Jg"],
+  ["Erich-AOW3", "Erich-AOW3-YT", "l1ytZlIIWOgM12rfj7nUuyAx_KwIeZNjQJo6-AVgW3ooCF3SH7UyrsLfPQsF5LdjcoYBv6qD-g"],
+  ["MarikBigaow3", "Aow3 MarikBig", "22395MDvFB42_iGzNK7rblz2QCojWreIOjRWCq3-VyyISLFjC-pGRlHX8HYmBsZcXNucVj9z"],
+].map(([channel, title, avatar]) => ({
+  title,
+  url: `https://www.youtube.com/@${channel}`,
+  image: `https://yt3.googleusercontent.com/${avatar}=s160-c-k-c0x00ffffff-no-rj`,
+}));
+
 const partnerChannels = document.querySelector("#partner-channels");
 if (partnerChannels) {
-  const preferredLanguage = AOW.language === "ru" ? "ru" : "other";
-  partners.slice().sort((left, right) => Number(right.language === preferredLanguage) - Number(left.language === preferredLanguage)).forEach((partner) => {
+  const partners = AOW.language === "ru" ? russianPartners : englishPartners.slice()
+    .sort((left, right) => Number(right.language === "other") - Number(left.language === "other"));
+  partners.forEach((partner) => {
     const link = document.createElement("a");
     link.className = "partner-card";
     link.href = partner.url;

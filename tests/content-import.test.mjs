@@ -201,6 +201,16 @@ test("Russian video search only exposes playlist members in managed tabs and lea
   }
 });
 
+test("the video page and home search load matching versioned video scripts", async () => {
+  const pages = await Promise.all(["videos.html", "index.html"].map((path) => readFile(new URL(`../${path}`, import.meta.url), "utf8")));
+  const versions = pages.flatMap((page) => ["i18n", "videos"].map((script) => {
+    const match = page.match(new RegExp(`src="scripts/${script}\\.js\\?v=([\\w-]+)"`));
+    assert.ok(match, `${script}.js should bypass older cached versions`);
+    return match[1];
+  }));
+  assert.equal(new Set(versions).size, 1);
+});
+
 test("imports the missing official playlist videos as Russian guides", () => {
   for (const [id, publishedAt] of [
     ["p6EkAzMrYis", "2026-09-21T12:54:48.000Z"],

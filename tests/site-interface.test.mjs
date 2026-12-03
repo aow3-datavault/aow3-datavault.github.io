@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile, readdir } from "node:fs/promises";
+import { runInNewContext } from "node:vm";
 
 const css = await readFile(new URL("../styles.css", import.meta.url), "utf8");
 const home = await readFile(new URL("../index.html", import.meta.url), "utf8");
@@ -38,4 +39,34 @@ test("mobile buttons and brand text have a bounded inline layout", () => {
 test("home hero matches section hero height on desktop", () => {
   assert.match(css, /\.hero\s*\{(?=[^}]*min-height:\s*340px)[^}]*\}/);
   assert.match(css, /\.page-hero\s*\{(?=[^}]*min-height:\s*340px)[^}]*\}/);
+});
+
+test("Russian community renders only the approved partner channels", async () => {
+  const source = await readFile(new URL("scripts/community.js", root), "utf8");
+  const renderPartners = (language) => {
+    const createElement = () => ({ children: [], append(...children) { this.children.push(...children); } });
+    const partners = createElement();
+    const context = {
+      AOW: { language },
+      document: { createElement, querySelector: (selector) => selector === "#partner-channels" ? partners : null, querySelectorAll: () => [] },
+    };
+    context.window = context;
+    runInNewContext(source, context);
+    return partners.children;
+  };
+  const russian = renderPartners("ru");
+  const handles = russian.map(({ href }) => decodeURIComponent(new URL(href).pathname.split("/")[1].slice(1)));
+  assert.deepEqual(handles, [
+    "rincks", "gennadiyartofwar3851", "STeeLGRiPSG", "masterskoy", "GANGSTA_ART_OF_WAR_3", "vertekc_top", "borzaow3",
+    "blackpirat12", "legendsaow3", "ЛЮТИК_К", "psycho_aow3", "aset-kaz", "lust_warrior", "hypuk_aow3", "Mongol1954",
+    "iamdynamitez", "analitik95", "miksonchikaow3", "aminaow3", "Erich-AOW3", "MarikBigaow3",
+  ]);
+  for (const { children: [avatar, title] } of russian) {
+    assert.ok(title.textContent.trim());
+    assert.match(avatar.src, /^https:\/\/yt3\.googleusercontent\.com\//);
+  }
+  const english = renderPartners("en");
+  assert.equal(english.length, 17);
+  assert.equal(english[0].children[1].textContent, "SONETA AOW3");
+  assert.ok(!english.some(({ href }) => href.endsWith("/@rincks")));
 });
