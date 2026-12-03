@@ -3257,6 +3257,26 @@
       "date": "2026-08-24",
       "video": "https://www.youtube.com/watch?v=LuEBgGW7vvQ",
       "publishedAt": "2026-08-24T09:36:07.000Z"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-p6EkAzMrYis",
+      "title": "Секреты морского боя!",
+      "language": "ru",
+      "category": "Обучающие",
+      "date": "2026-09-21",
+      "video": "https://www.youtube.com/watch?v=p6EkAzMrYis",
+      "publishedAt": "2026-09-21T12:54:48.000Z"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-5ET0oiGml2Y",
+      "title": "Секреты разведки в AoW3!",
+      "language": "ru",
+      "category": "Обучающие",
+      "date": "2026-09-03",
+      "video": "https://www.youtube.com/watch?v=5ET0oiGml2Y",
+      "publishedAt": "2026-09-03T11:55:46.000Z"
     }
   ]
 }

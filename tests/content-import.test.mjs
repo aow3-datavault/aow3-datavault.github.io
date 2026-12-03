@@ -112,3 +112,16 @@ test("includes the four required Russian videos with their audited metadata", ()
     .map(({ id, title, language, category, video }) => ({ id, title, language, category, video }));
   assert.deepEqual(importedVideos, requiredRussianVideos);
 });
+
+test("imports the missing official playlist videos as Russian guides", () => {
+  for (const [id, publishedAt] of [
+    ["p6EkAzMrYis", "2026-09-21T12:54:48.000Z"],
+    ["5ET0oiGml2Y", "2026-09-03T11:55:46.000Z"],
+  ]) {
+    const item = content.video.find((entry) => youtubeId(entry.video) === id);
+    assert.equal(item.language, "ru");
+    assert.equal(item.category, "Обучающие");
+    assert.equal(item.date, publishedAt.slice(0, 10));
+    assert.equal(item.publishedAt, publishedAt);
+  }
+});
