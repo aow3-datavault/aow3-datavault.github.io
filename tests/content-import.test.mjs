@@ -110,6 +110,7 @@ test("preserves the manually curated Gear Games Fest videos", () => {
 const guidePlaylist = "PLj8zm_UB5g_Cd-vl8dIjjYhqD7Lt91Fs9";
 const updatesPlaylist = "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM";
 const eventsPlaylist = "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy";
+const mastersPlaylist = "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5";
 const playlistPage = (list, ids, count = ids.length) => {
   const contents = ids.map((videoId) => ({ lockupViewModel: {
     rendererContext: { commandContext: { onTap: { innertubeCommand: { watchEndpoint: { playlistId: list, videoId } } } } },
@@ -124,23 +125,31 @@ const playlistPage = (list, ids, count = ids.length) => {
   return `<script>var ytInitialData = ${JSON.stringify(data)};</script>`;
 };
 
-test("sync mirrors RU updates and events, keeps manual guides and leaves English entries alone", async () => {
+test("sync mirrors RU updates, events and Masters, keeps manual guides and leaves English entries alone", async () => {
   const keptGuide = { id: "manual-guide", category: "Обучающие", video: "https://youtu.be/ggggggggggg" };
   const payment = { id: "old-payment", category: "Обучающие", video: "https://youtu.be/1fTAc2w6eWI" };
   const oldUpdate = { id: "old-update", category: "Обновления", video: "https://youtu.be/ooooooooooo" };
+  const oldMasters = { id: "old-masters", category: "Art of War Masters", video: "https://youtu.be/mmmmmmmmmmm" };
   const english = { id: "english-trailer", language: "en", category: "Трейлеры", video: "https://youtu.be/eeeeeeeeeee" };
   const pages = new Map([
     [guidePlaylist, playlistPage(guidePlaylist, ["1fTAc2w6eWI"])],
     [updatesPlaylist, playlistPage(updatesPlaylist, ["uuuuuuuuuuu"])],
     [eventsPlaylist, playlistPage(eventsPlaylist, ["uuuuuuuuuuu", "eeeeeeeeeee"])],
+    [mastersPlaylist, playlistPage(mastersPlaylist, ["mmmmmmmmmmn"])],
   ]);
-  const fetchFixture = async (value) => pages.get(new URL(value).searchParams.get("list")) ?? '{"publishDate":"2026-01-02T03:04:05Z"}';
-  const result = await syncVideoCatalog([keptGuide, payment, oldUpdate, english], fetchFixture);
+  const fetchFixture = async (value) => {
+    const params = new URL(value).searchParams;
+    if (!params.has("list")) return '{"publishDate":"2026-01-02T03:04:05Z"}';
+    assert.equal(params.get("hl"), "ru");
+    return pages.get(params.get("list"));
+  };
+  const result = await syncVideoCatalog([keptGuide, payment, oldUpdate, oldMasters, english], fetchFixture);
   assert.deepEqual(result.slice(0, 2), [keptGuide, english]);
   assert.deepEqual(result.slice(2).map((item) => [youtubeId(item.video), item.language, item.category, item.playlistId]), [
     ["uuuuuuuuuuu", "ru", "Обновления", updatesPlaylist],
     ["uuuuuuuuuuu", "ru", "Игровые события", eventsPlaylist],
     ["eeeeeeeeeee", "ru", "Игровые события", eventsPlaylist],
+    ["mmmmmmmmmmn", "ru", "Art of War Masters", mastersPlaylist],
   ]);
   assert.equal(new Set(result.map(({ id }) => id)).size, result.length);
   assert.deepEqual(await syncVideoCatalog(result, fetchFixture), result);
@@ -150,7 +159,17 @@ test("rejects incomplete playlist data instead of treating absent entries as del
   assert.throws(() => readPlaylist(playlistPage(updatesPlaylist, ["uuuuuuuuuuu"], 2), updatesPlaylist), /incomplete/);
 });
 
-test("Russian video search only exposes playlist members in managed tabs and English still has Trailers", async () => {
+test("Russian playlist titles remain useful after removing the YouTube suffix", () => {
+  const page = playlistPage(eventsPlaylist, ["uuuuuuuuuuu"]);
+  assert.throws(() => readPlaylist(page.replace("Title uuuuuuuuuuu", "(Art of War 3 RTS)"), eventsPlaylist), /Missing title/);
+  assert.equal(readPlaylist(page.replace("Title uuuuuuuuuuu", "Событие (Art of War 3 RTS)"), eventsPlaylist)[0].title, "Событие");
+  for (const id of ["aScGnRvEYC4", "OVTynvioDr8", "lMQDQrtfpDU", "rjoYeOdBWzA", "1QdSPX0VsFc"]) {
+    const item = content.video.find((entry) => youtubeId(entry.video) === id && entry.language === "ru");
+    if (item) assert.match(item.title, /\p{Script=Cyrillic}/u);
+  }
+});
+
+test("Russian video search only exposes playlist members in managed tabs and leaves English categories intact", async () => {
   const source = await readFile(new URL("../scripts/videos.js", import.meta.url), "utf8");
   for (const language of ["ru", "en"]) {
     const context = createContext({ URL, Event, localStorage: { getItem: () => language },
@@ -168,6 +187,16 @@ test("Russian video search only exposes playlist members in managed tabs and Eng
       if (language === "ru") assert.equal(item.playlistId, eventsPlaylist);
       else assert.equal(item.category, "Трейлеры");
     }
+    const categories = context.AOW.videoSearchEntries.map((entry) => new URL(entry.url, "https://example.test").searchParams.get("category"));
+    const masters = context.AOW.videoSearchEntries.filter((entry) => entry.url.includes("category=masters"));
+    for (const category of ["interesting", "players"]) assert.equal(categories.includes(category), language === "en");
+    if (language === "ru") {
+      assert.ok(masters.length > 0);
+      for (const entry of masters) {
+        const id = new URL(entry.url, "https://example.test").searchParams.get("video");
+        assert.equal(content.video.find((item) => item.id === id).playlistId, mastersPlaylist);
+      }
+    } else assert.equal(masters.length, 0);
     assert.equal(context.AOW.categoryTitle("trailers"), language === "ru" ? "Игровые события" : "Trailers");
   }
 });

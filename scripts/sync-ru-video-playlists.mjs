@@ -4,6 +4,7 @@ const playlists = [
   { key: "guides", category: "Обучающие", playlistId: "PLj8zm_UB5g_Cd-vl8dIjjYhqD7Lt91Fs9" },
   { key: "updates", category: "Обновления", playlistId: "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM" },
   { key: "events", category: "Игровые события", playlistId: "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy" },
+  { key: "masters", category: "Art of War Masters", playlistId: "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5" },
 ];
 const excludedGuide = "1fTAc2w6eWI";
 const isRussian = (item) => (item.language || "ru") === "ru";
@@ -33,8 +34,9 @@ export const readPlaylist = (html, playlistId) => {
     const legacy = node.playlistVideoRenderer;
     const endpoint = lockup?.rendererContext?.commandContext?.onTap?.innertubeCommand?.watchEndpoint || legacy?.navigationEndpoint?.watchEndpoint;
     if (endpoint?.playlistId === playlistId && /^[\w-]{11}$/.test(endpoint.videoId)) {
-      const title = lockup?.metadata?.lockupMetadataViewModel?.title?.content || legacy?.title?.runs?.map(({ text }) => text).join("");
-      if (!title?.trim()) throw new Error(`Missing title for ${endpoint.videoId}`);
+      const rawTitle = lockup?.metadata?.lockupMetadataViewModel?.title?.content || legacy?.title?.runs?.map(({ text }) => text).join("");
+      const title = rawTitle?.replace(/\s*\(Art of War 3(?: RTS)?\)\s*$/i, "").trim();
+      if (!title || /^Art of War 3(?: RTS)?$/i.test(title)) throw new Error(`Missing title for ${endpoint.videoId}`);
       entries.push({ id: endpoint.videoId, title });
       return;
     }
@@ -49,11 +51,11 @@ export const readPlaylist = (html, playlistId) => {
 
 export const syncVideoCatalog = async (videos, getText = fetchText) => {
   const russian = videos.filter(isRussian);
-  const managed = new Set(["Обновления", "Трейлеры", "Игровые события", "Updates", "Trailers"]);
+  const managed = new Set(["Трейлеры", "Updates", "Trailers", ...playlists.filter(({ key }) => key !== "guides").map(({ category }) => category)]);
   const result = videos.filter((item) => !isRussian(item) || (!managed.has(item.category) && !(item.category === "Обучающие" && youtubeId(item.video) === excludedGuide)));
   const usedIds = new Set(result.map(({ id }) => id));
   for (const { key, category, playlistId } of playlists) {
-    const entries = readPlaylist(await getText(`https://www.youtube.com/playlist?list=${playlistId}&hl=en`), playlistId);
+    const entries = readPlaylist(await getText(`https://www.youtube.com/playlist?list=${playlistId}&hl=ru`), playlistId);
     const matchesCategory = (item) => item.category === category || (key === "events" && item.category === "Трейлеры");
     const existing = new Map(russian.filter(matchesCategory).map((item) => [youtubeId(item.video), item]));
     const newItems = await Promise.all(entries
@@ -66,7 +68,7 @@ export const syncVideoCatalog = async (videos, getText = fetchText) => {
         const timestamp = page.match(/"publishDate":"([^"\s]+)"/)?.[1];
         if (!timestamp || Number.isNaN(Date.parse(timestamp))) throw new Error(`Missing publication date for ${id}`);
         const publishedAt = new Date(timestamp).toISOString();
-        return { typeKey: "video", id: `video-${id}`, title: title.replace(/\s*\(Art of War 3(?: RTS)?\)\s*$/i, ""), language: "ru", category,
+        return { typeKey: "video", id: `video-${id}`, title, language: "ru", category,
           date: publishedAt.slice(0, 10), video, publishedAt, ...(key !== "guides" && { playlistId }) };
       }));
     for (const item of newItems) {

@@ -79,7 +79,9 @@ if (loginPanel && editorPanel) {
       wiki: ["Основы игры", "Интересные статьи", "Соревнования"],
       news: ["Обновления", "События", "Турниры", "Оффлайн"],
       lore: ["Досье персонажей", "История мира", "Рассказы"],
-      video: ["Обучающие", "Соревнования", ...(contentLanguage.value === "en" ? ["Обновления", "Трейлеры"] : []), "Ответы разработчиков", "Интересные Видео", "Видео от игроков"]
+      video: contentLanguage.value === "en"
+        ? ["Обучающие", "Соревнования", "Обновления", "Трейлеры", "Ответы разработчиков", "Интересные Видео", "Видео от игроков"]
+        : ["Обучающие", "Соревнования", "Ответы разработчиков"]
     };
     const articleFields = ["news", "wiki", "lore"].includes(type) ? '<label><span>Краткое описание</span><input id="content-lead" type="text" maxlength="300" placeholder="Короткое описание материала" /></label><label><span>Изображение</span><input id="content-image-current" type="text" readonly /><input id="content-image" type="file" accept="image/png,image/jpeg,image/webp" /><button class="small-button" id="remove-image" type="button">Убрать изображение</button></label>' : "";
     dynamicFields.innerHTML = `<label><span>Заголовок</span><input id="content-title" type="text" maxlength="160" placeholder="Название материала" /></label><label><span>Категория</span><select id="content-category">${categories[type].map((item) => `<option value="${item}">${contentLanguage.value === "en" ? AOW.t(item) : item}</option>`).join("")}</select></label>${articleFields}${type === "video" ? '<label><span>Ссылка YouTube</span><input id="content-video" type="url" placeholder="https://www.youtube.com/watch?v=..." /></label>' : ""}`;

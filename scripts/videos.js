@@ -1,9 +1,9 @@
 window.AOW = window.AOW || {};
 
-const videoCategoryKeys = ["guides", "tournaments", "updates", "trailers", "developers", "interesting", "players"];
 const russianVideoPlaylists = {
   updates: "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM",
   trailers: "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy",
+  masters: "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5",
 };
 
 const getYoutubeId = (value) => {
@@ -16,13 +16,15 @@ const getYoutubeId = (value) => {
 };
 
 const initializeVideoCatalog = () => {
+  const russian = AOW.language === "ru";
+  const videoCategoryKeys = ["guides", "tournaments", "updates", "trailers", "developers", ...(russian ? ["masters"] : ["interesting", "players"])];
   const videoData = Object.fromEntries(videoCategoryKeys.map((key) => [key, { title: AOW.categoryTitle(key), items: [] }]));
   AOW.getPublishedVideos().forEach((item) => {
     const category = AOW.categoryKey(item.category);
     const youtubeId = getYoutubeId(item.video);
     if (!videoCategoryKeys.includes(category) || !youtubeId) return;
     const playlist = russianVideoPlaylists[category];
-    if (AOW.language === "ru" && ((category === "guides" && youtubeId === "1fTAc2w6eWI") || (playlist && item.playlistId !== playlist))) return;
+    if (russian && ((category === "guides" && youtubeId === "1fTAc2w6eWI") || (playlist && item.playlistId !== playlist))) return;
     videoData[category].items.push({ ...item, youtubeId, publishedAt: Date.parse(item.publishedAt || item.date) || 0 });
   });
   Object.values(videoData).forEach(({ items }) => items.sort((a, b) => b.publishedAt - a.publishedAt));
@@ -76,17 +78,23 @@ const initializeVideoCatalog = () => {
     });
     player.src = `https://www.youtube.com/embed/${data.items[selectedIndex].youtubeId}`;
   };
-  videoScope.querySelectorAll("[data-video-category]").forEach((button) => {
-    button.textContent = videoData[button.dataset.videoCategory].title;
+  const buttons = [...videoScope.querySelectorAll("[data-video-category]")];
+  const selectCategory = (category, selectedId) => {
+    buttons.forEach((button) => button.classList.toggle("active", button.dataset.videoCategory === category));
+    renderVideos(category, selectedId);
+  };
+  buttons.forEach((button) => {
+    const category = button.dataset.videoCategory;
+    button.hidden = !videoCategoryKeys.includes(category);
+    if (button.hidden) return;
+    button.textContent = videoData[category].title;
     button.addEventListener("click", () => {
-      videoScope.querySelectorAll("[data-video-category]").forEach((item) => item.classList.toggle("active", item === button));
-      renderVideos(button.dataset.videoCategory);
+      selectCategory(category);
     });
   });
   const params = new URLSearchParams(window.location.search);
-  const category = videoData[params.get("category")] ? params.get("category") : "guides";
-  videoScope.querySelectorAll("[data-video-category]").forEach((button) => button.classList.toggle("active", button.dataset.videoCategory === category));
-  renderVideos(category, params.get("video"));
+  const category = params.get("category");
+  selectCategory(videoCategoryKeys.includes(category) ? category : "guides", params.get("video"));
 };
 
 (AOW.readyPublishedContent || Promise.resolve()).then(initializeVideoCatalog);

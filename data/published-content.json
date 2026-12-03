@@ -3251,7 +3251,7 @@
     {
       "typeKey": "video",
       "id": "video-rjoYeOdBWzA",
-      "title": "Borey and Scorpion are coming soon!",
+      "title": "Борей и Скорпион вот-вот выйдут!",
       "language": "ru",
       "category": "Обновления",
       "date": "2026-11-06",
@@ -3273,7 +3273,7 @@
     {
       "typeKey": "video",
       "id": "video-1QdSPX0VsFc",
-      "title": "Art of War 3 RTS",
+      "title": "Обновление «Карьера» — больше наград за Звёзды!",
       "language": "ru",
       "category": "Обновления",
       "date": "2026-09-15",
@@ -3328,7 +3328,7 @@
     {
       "typeKey": "video",
       "id": "video-aScGnRvEYC4",
-      "title": "\"Black Friday\" Event",
+      "title": "Событие «Черная пятница»",
       "language": "ru",
       "category": "Игровые события",
       "date": "2026-11-19",
@@ -3339,7 +3339,7 @@
     {
       "typeKey": "video",
       "id": "video-OVTynvioDr8",
-      "title": "\"Weapons of the Future\" Event!",
+      "title": "Событие «Оружие будущего»!",
       "language": "ru",
       "category": "Игровые события",
       "date": "2026-11-10",
@@ -3361,7 +3361,7 @@
     {
       "typeKey": "video",
       "id": "video-lMQDQrtfpDU",
-      "title": "",
+      "title": "День рождения Gear Games — 20 лет",
       "language": "ru",
       "category": "Игровые события",
       "date": "2026-09-24",
@@ -3434,6 +3434,204 @@
       "video": "https://www.youtube.com/watch?v=Z-PJtjmmzaY",
       "publishedAt": "2024-09-04T09:00:38.000Z",
       "playlistId": "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-6gCkzIiVu_E",
+      "title": "Art of War Masters '26 FALL. Лучшие моменты!",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-11-17",
+      "video": "https://www.youtube.com/watch?v=6gCkzIiVu_E",
+      "publishedAt": "2026-11-17T15:36:00.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-0Zz4vdoHsXQ",
+      "title": "ART OF WAR MASTERS '26 FALL! ФИНАЛ",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-11-15",
+      "video": "https://www.youtube.com/watch?v=0Zz4vdoHsXQ",
+      "publishedAt": "2026-11-15T17:20:55.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-2_UGYeutRWQ",
+      "title": "ART OF WAR MASTERS '26 FALL! ДЕНЬ 1",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-11-14",
+      "video": "https://www.youtube.com/watch?v=2_UGYeutRWQ",
+      "publishedAt": "2026-11-14T16:39:08.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-Ze9b672NkZ0",
+      "title": "Art of War Masters '26 Summer. Лучшие моменты!",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-09-01",
+      "video": "https://www.youtube.com/watch?v=Ze9b672NkZ0",
+      "publishedAt": "2026-09-01T12:44:27.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-lJECbGSpiOY",
+      "title": "ART OF WAR MASTERS '26 SUMMER! ФИНАЛ",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-08-30",
+      "video": "https://www.youtube.com/watch?v=lJECbGSpiOY",
+      "publishedAt": "2026-08-30T14:04:59.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-WKUsykWk4JQ",
+      "title": "ART OF WAR MASTERS '26 SUMMER! ДЕНЬ 1",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-08-29",
+      "video": "https://www.youtube.com/watch?v=WKUsykWk4JQ",
+      "publishedAt": "2026-08-29T16:49:08.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-refGHzqeYns-ru-masters",
+      "title": "Art of War Masters '26 SPRING. Лучшие моменты",
+      "category": "Art of War Masters",
+      "date": "2026-05-18",
+      "video": "https://www.youtube.com/watch?v=refGHzqeYns",
+      "publishedAt": "2026-05-18T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-VputFAPk5-E",
+      "title": "ART OF WAR MASTERS '26 SPRING! ФИНАЛ",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-05-17",
+      "video": "https://www.youtube.com/watch?v=VputFAPk5-E",
+      "publishedAt": "2026-05-17T14:43:49.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-jtlX33hHLqQ",
+      "title": "ART OF WAR MASTERS '26 SPRING! ДЕНЬ 1",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-05-16",
+      "video": "https://www.youtube.com/watch?v=jtlX33hHLqQ",
+      "publishedAt": "2026-05-16T15:33:21.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-pSvHuMDQY1Y-ru-masters",
+      "title": "Art of War Masters '26 WINTER. Лучшие моменты",
+      "category": "Art of War Masters",
+      "date": "2026-02-10",
+      "video": "https://www.youtube.com/watch?v=pSvHuMDQY1Y",
+      "publishedAt": "2026-02-10T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-KaX1qjLQy1A",
+      "title": "ART OF WAR MASTERS '26 WINTER! ФИНАЛ",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-02-08",
+      "video": "https://www.youtube.com/watch?v=KaX1qjLQy1A",
+      "publishedAt": "2026-02-08T15:00:41.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-Q5Pggfp20hg",
+      "title": "ART OF WAR MASTERS '26 WINTER! ДЕНЬ 1",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2026-02-07",
+      "video": "https://www.youtube.com/watch?v=Q5Pggfp20hg",
+      "publishedAt": "2026-02-07T16:13:54.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-oLq-pfWDszw-ru-masters",
+      "title": "Art of War Masters '25 FALL. Лучшие моменты",
+      "category": "Art of War Masters",
+      "date": "2025-10-07",
+      "video": "https://www.youtube.com/watch?v=oLq-pfWDszw",
+      "publishedAt": "2025-10-07T00:00:00.000Z",
+      "language": "ru",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-IR0EtlaReYc",
+      "title": "ART OF WAR MASTERS '25 FALL! ФИНАЛ",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2025-10-05",
+      "video": "https://www.youtube.com/watch?v=IR0EtlaReYc",
+      "publishedAt": "2025-10-05T14:29:12.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-jtm-lR-6thk",
+      "title": "ART OF WAR MASTERS '25 FALL! ДЕНЬ 1",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2025-10-04",
+      "video": "https://www.youtube.com/watch?v=jtm-lR-6thk",
+      "publishedAt": "2025-10-04T16:10:49.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-OPENbfujKks",
+      "title": "Art of War Masters '25 Spring. Лучшие моменты",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2025-04-28",
+      "video": "https://www.youtube.com/watch?v=OPENbfujKks",
+      "publishedAt": "2025-04-28T17:57:38.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-Xx-8TlVyxnY",
+      "title": "Турнир Art of War Masters! Финал",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2025-04-27",
+      "video": "https://www.youtube.com/watch?v=Xx-8TlVyxnY",
+      "publishedAt": "2025-04-27T16:45:41.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-QfO0w6P_Gs8",
+      "title": "Турнир Art of War Masters! День 1",
+      "language": "ru",
+      "category": "Art of War Masters",
+      "date": "2025-04-26",
+      "video": "https://www.youtube.com/watch?v=QfO0w6P_Gs8",
+      "publishedAt": "2025-04-26T14:12:11.000Z",
+      "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
     }
   ]
 }
