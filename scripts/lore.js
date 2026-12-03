@@ -25,6 +25,17 @@ AOW.renderPublishedLore = () => {
     title.textContent = item.title || AOW.t("Без названия");
     const lead = document.createElement("p");
     lead.textContent = item.lead || AOW.t("Материал сюжета.");
+    if (item.image && AOW.categoryKey(item.category) === "heroes") {
+      const image = document.createElement("img");
+      image.className = "lore-hero-thumbnail";
+      image.src = AOW.safeImageUrl(item.image);
+      image.alt = "";
+      image.width = 120;
+      image.height = 120;
+      image.loading = "lazy";
+      article.classList.add("lore-hero-card");
+      article.append(image);
+    }
     article.append(meta, title, lead);
     article.append(...AOW.publicationControls("lore", item, AOW.renderPublishedLore));
     AOW.makePublicationClickable(article, href);
@@ -37,8 +48,9 @@ AOW.renderPublishedLoreArticle = () => {
   if (!container) return;
   const id = new URLSearchParams(window.location.search).get("id");
   const item = AOW.getPublishedLore().find((entry) => entry.id === id);
+  const isHero = item && AOW.categoryKey(item.category) === "heroes";
   container.innerHTML = item
-    ? `<article class="news-article"><div class="article-meta">${AOW.escapeHtml(AOW.categoryTitle(AOW.categoryKey(item.category)))}</div><h1>${AOW.escapeHtml(item.title)}</h1><p class="article-lead">${AOW.escapeHtml(item.lead)}</p>${item.image ? `<img class="article-hero-image" src="${AOW.escapeHtml(AOW.articleImageUrl(item.image))}" alt="" />` : ""}<section><div>${AOW.markdown(String(item.body || "").replace(/^## (Досье|Рассказ|История мира)\s*\n/, ""))}</div></section></article>`
+    ? `<article class="news-article"><div class="article-meta">${AOW.escapeHtml(AOW.categoryTitle(AOW.categoryKey(item.category)))}</div><h1>${AOW.escapeHtml(item.title)}</h1><p class="article-lead">${AOW.escapeHtml(item.lead)}</p>${item.image ? `<img class="article-hero-image${isHero ? " lore-hero-portrait" : ""}" src="${AOW.escapeHtml(AOW.articleImageUrl(item.image))}" alt="${isHero ? AOW.escapeHtml(item.title) : ""}" />` : ""}<section><div>${AOW.markdown(String(item.body || "").replace(/^## (Досье|Рассказ|История мира)\s*\n/, ""))}</div></section></article>`
     : `<section class="content-section"><h1>${AOW.t("Материал не найден")}</h1><a class="article-back" href="../index.html">${AOW.t("На главную")}</a></section>`;
   AOW.fitArticleTitles?.();
   if (item) {

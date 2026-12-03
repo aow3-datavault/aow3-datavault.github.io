@@ -93,6 +93,19 @@ test("has unique publication IDs and no duplicates within a video tab and langua
   assert.equal(new Set(keys).size, keys.length);
 });
 
+test("lore heroes have individual square WebP portraits", async () => {
+  const expected = ["atlant", "beholder", "leviathan", "salamander", "solaris", "wolverine", "psion", "bison", "cerberus", "mole", "seraphim", "wasp"];
+  for (const name of expected) {
+    const hero = content.lore.find((item) => item.id === `hero-${name}` && item.language === "ru");
+    assert.equal(hero.category, "Герои");
+    assert.equal(hero.image, `source materials/images/lore/heroes/${name}.webp`);
+    const image = await readFile(new URL(`../${hero.image}`, import.meta.url));
+    assert.equal(image.toString("ascii", 8, 16), "WEBPVP8X");
+    assert.equal(image.readUIntLE(24, 3) + 1, 768);
+    assert.equal(image.readUIntLE(27, 3) + 1, 768);
+  }
+});
+
 test("excludes the Android payment guide and audited livestreams from the manual catalog", () => {
   const ids = content.video.filter((item) => !item.playlistId).map((item) => youtubeId(item.video));
   assert.ok(!content.video.some((item) => item.language !== "en" && item.category === "Обучающие" && youtubeId(item.video) === "1fTAc2w6eWI"));

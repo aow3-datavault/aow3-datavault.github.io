@@ -37,7 +37,11 @@ AOW.initTabs = () => {
       });
     });
     const category = new URLSearchParams(window.location.search).get("category");
-    if (category && scope.querySelector(`[data-panel="${category}"]`)) setTab(category);
+    if (scope.dataset.tabs === "wiki") {
+      const buttons = [...scope.querySelectorAll(".tab-button")];
+      const selected = buttons.find((button) => button.dataset.tab === category) || buttons[0];
+      if (selected) setTab(selected.dataset.tab);
+    } else if (category && scope.querySelector(`[data-panel="${category}"]`)) setTab(category);
   });
 };
 

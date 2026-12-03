@@ -8,6 +8,7 @@ const content = JSON.parse(await readFile(new URL("data/published-content.json",
 
 test("Russian Wiki FAQ has separate installation and authorization sections with official download badges", async () => {
   const wikiPage = await readFile(new URL("wiki.html", root), "utf8");
+  assert.deepEqual([...wikiPage.matchAll(/data-tab="([^"]+)"/g)].map(([, tab]) => tab), ["installation", "authorization", "basics", "interesting"]);
   const tabs = await readFile(new URL("scripts/common.js", root), "utf8");
   const context = createContext();
   context.window = context;
