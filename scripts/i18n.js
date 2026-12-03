@@ -30,6 +30,8 @@ const translations = {
   "Поиск по Wiki": "Search Wiki",
   "Категории": "Categories",
   "Основы игры": "Game basics",
+  "Установка и обновление игры": "Install and update the game",
+  "Авторизация": "Account sign-in",
   "Интересные статьи": "Interesting articles",
   "Модификации": "Modifications",
   "Соревнования": "Competitions",
@@ -142,9 +144,9 @@ const translations = {
 };
 
 AOW.t = (value) => AOW.language === "en" ? (translations[value] || value) : value;
-AOW.wikiCategoryToPanel = { "Основы игры": "basics", "Интересные статьи": "interesting", "Модификации": "modifications", "Соревнования": "competitions" };
+AOW.wikiCategoryToPanel = { "Основы игры": "basics", "Интересные статьи": "interesting", "Модификации": "modifications", "Соревнования": "competitions", "Установка и обновление игры": "installation", "Авторизация": "authorization" };
 AOW.wikiCategoryKey = (category) => AOW.wikiCategoryToPanel[category] || "basics";
-AOW.wikiCategoryTitle = (key) => AOW.t({ basics: "Основы игры", interesting: "Интересные статьи", modifications: "Модификации", competitions: "Соревнования" }[key] || key);
+AOW.wikiCategoryTitle = (key) => AOW.t({ basics: "Основы игры", interesting: "Интересные статьи", modifications: "Модификации", competitions: "Соревнования", installation: "Установка и обновление игры", authorization: "Авторизация" }[key] || key);
 AOW.categoryKey = (value) => ({
   "Обновления": "updates", "Updates": "updates",
   "События": "events", "Events": "events",
@@ -223,13 +225,16 @@ const initializeLanguage = () => {
   document.documentElement.lang = AOW.language;
   document.querySelectorAll(".language-switcher").forEach((switcher) => {
     switcher.replaceChildren();
-    [["ru", "🇷🇺", "Русский"], ["en", "🇬🇧", "English"]].forEach(([language, flag, label]) => {
+    [
+      ["ru", "Русский", '<path fill="#fff" d="M0 0h60v30H0z"/><path fill="#0039a6" d="M0 10h60v10H0z"/><path fill="#d52b1e" d="M0 20h60v10H0z"/>'],
+      ["en", "English", '<path fill="#012169" d="M0 0h60v30H0z"/><path stroke="#fff" stroke-width="6" d="M0 0l60 30M60 0 0 30"/><path fill="#c8102e" d="M0 0v2l26 13h4zM60 0h-4L30 13v2zM60 30v-2L34 15h-4zM0 30h4l26-13v-2z"/><path stroke="#fff" stroke-width="10" d="M30 0v30M0 15h60"/><path stroke="#c8102e" stroke-width="6" d="M30 0v30M0 15h60"/>'],
+    ].forEach(([language, label, flag]) => {
       const button = document.createElement("button");
       button.type = "button";
       button.className = language === AOW.language ? "active" : "";
       button.setAttribute("aria-current", language === AOW.language ? "true" : "false");
       button.setAttribute("aria-label", label);
-      button.innerHTML = `<span class="language-flag">${flag}</span><span class="language-label">${label}</span>`;
+      button.innerHTML = `<svg class="language-flag" aria-hidden="true" focusable="false" width="20" height="12" viewBox="0 0 60 30" preserveAspectRatio="none" style="vertical-align:middle">${flag}</svg> <span class="language-label">${label}</span>`;
       button.addEventListener("click", () => AOW.setLanguage(language));
       switcher.append(button);
     });

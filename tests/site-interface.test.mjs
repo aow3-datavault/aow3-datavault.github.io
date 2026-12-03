@@ -41,6 +41,28 @@ test("home hero matches section hero height on desktop", () => {
   assert.match(css, /\.page-hero\s*\{(?=[^}]*min-height:\s*340px)[^}]*\}/);
 });
 
+test("language switcher renders SVG flags instead of OS-dependent emoji", async () => {
+  const source = await readFile(new URL("scripts/i18n.js", root), "utf8");
+  const buttons = [];
+  const switcher = { replaceChildren() { buttons.length = 0; }, append(button) { buttons.push(button); } };
+  const context = {
+    localStorage: { getItem: () => "ru" }, addEventListener() {},
+    document: {
+      readyState: "complete", documentElement: {},
+      querySelectorAll: (selector) => selector === ".language-switcher" ? [switcher] : [],
+      createElement: () => ({ setAttribute(name, value) { this[name] = value; }, addEventListener() {} }),
+    },
+  };
+  context.window = context;
+  runInNewContext(source, context);
+  assert.deepEqual(buttons.map((button) => button["aria-label"]), ["Русский", "English"]);
+  assert.deepEqual(buttons.map((button) => button["aria-current"]), ["true", "false"]);
+  for (const button of buttons) {
+    assert.match(button.innerHTML, /<svg class="language-flag" aria-hidden="true"/);
+    assert.doesNotMatch(button.innerHTML, /\p{Regional_Indicator}/u);
+  }
+});
+
 test("Russian community renders only the approved partner channels", async () => {
   const source = await readFile(new URL("scripts/community.js", root), "utf8");
   const renderPartners = (language) => {

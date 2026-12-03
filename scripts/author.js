@@ -76,7 +76,7 @@ if (loginPanel && editorPanel) {
   const renderFields = () => {
     const type = contentType.value;
     const categories = {
-      wiki: ["Основы игры", "Интересные статьи", "Соревнования"],
+      wiki: ["Основы игры", "Установка и обновление игры", "Авторизация", "Интересные статьи", "Соревнования"],
       news: ["Обновления", "События", "Турниры", "Оффлайн"],
       lore: ["Досье персонажей", "История мира", "Рассказы"],
       video: contentLanguage.value === "en"

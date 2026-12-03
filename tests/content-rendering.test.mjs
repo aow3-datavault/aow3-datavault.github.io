@@ -6,6 +6,34 @@ import { createContext, runInContext } from "node:vm";
 const root = new URL("../", import.meta.url);
 const content = JSON.parse(await readFile(new URL("data/published-content.json", root), "utf8"));
 
+test("Russian Wiki FAQ has separate installation and authorization sections with official download badges", async () => {
+  const wikiPage = await readFile(new URL("wiki.html", root), "utf8");
+  const tabs = await readFile(new URL("scripts/common.js", root), "utf8");
+  const context = createContext();
+  context.window = context;
+  runInContext(await readFile(new URL("scripts/markdown.js", root), "utf8"), context);
+  const faq = content.wiki.filter((item) => item.id.startsWith("wiki-ru-faq-"));
+  for (const [tab, title, count] of [["installation", "Установка и обновление игры", 9], ["authorization", "Авторизация", 8]]) {
+    assert.match(wikiPage, new RegExp(`data-tab="${tab}" data-wiki-ru-only>${title}<`));
+    assert.match(wikiPage, new RegExp(`data-panel="${tab}" data-wiki-ru-only`));
+    assert.match(tabs, new RegExp(`${tab}: "${title}"`));
+    assert.equal(faq.filter((item) => item.category === title && item.language === "ru").length, count);
+  }
+  const download = faq.find((item) => item.id === "wiki-ru-faq-download");
+  const html = context.AOW.markdown(download.body);
+  const badges = [...html.matchAll(/<li><a href="(https:\/\/[^" ]+)"[^>]*><img src="https:\/\/aow3\.gear-games\.com\/images\/basic\/([^" ]+\.png)" alt="[^"]+"/g)];
+  assert.deepEqual(badges.map(([, url, badge]) => [badge, new URL(url).hostname]), [
+    ["app_store.png", "itunes.apple.com"], ["google_play.png", "play.google.com"],
+    ["apk.png", "redirect.appmetrica.yandex.com"], ["apkbeta.png", "redirect.appmetrica.yandex.com"],
+    ["app_gallery.png", "appgallery.huawei.com"], ["rustore.png", "www.rustore.ru"],
+  ]);
+  assert.doesNotMatch(download.body, /ВКонтакте|тестовую сборку/i);
+  for (const item of faq) {
+    assert.doesNotMatch(item.body, /facebook|фейсбук/i);
+    if (item.body.includes("Telegram")) assert.match(context.AOW.markdown(item.body), /<a href="https:\/\/t\.me\/aow3ru"[^>]*>Telegram<\/a>/);
+  }
+});
+
 test("removes the obsolete training-lobby Wiki article", () => {
   assert.equal(content.wiki.some((item) => item.id === "wiki-ru-c059"), false);
 });

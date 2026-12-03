@@ -8,7 +8,7 @@ const socialChannels = {
     { title: "RuTube", label: "rutube.ru/channel/42069629", url: "https://rutube.ru/channel/42069629/", image: "source materials/logos/Icon_RUTUBE_dark_color.svg", className: "social-rt" }
   ],
   en: [
-    { title: "Facebook", label: "facebook.com/aow3rts", url: "https://www.facebook.com/aow3rts", image: "source materials/logos/facebook-network-communication-internet-interaction_128x128.webp" },
+    { title: "Telegram", label: "t.me/aow3ru", url: "https://t.me/aow3ru", image: "source materials/logos/telegram-communication-chat-interaction-network-connection_128x128.webp", className: "social-tg" },
     { title: "Discord", label: "discord.gg/artofwar3", url: "https://discord.gg/artofwar3", image: "source materials/logos/discord-communication-interaction-message-network_128x128.webp" },
     { title: "WhatsApp", label: "Community channel", url: "https://www.whatsapp.com/channel/0029VaZwc6S42DcY3tPcu33h", image: "source materials/logos/whatsapp-communication-message-interaction-network_128x128.webp", className: "social-wa" },
     { title: "YouTube", label: "@AOW3RTS", url: "https://www.youtube.com/@AOW3RTS", image: "source materials/logos/youtube-player-multimedia-video-communication-interaction_128x128.webp", className: "social-yt" },

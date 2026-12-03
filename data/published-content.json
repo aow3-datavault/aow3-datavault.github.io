@@ -2,6 +2,144 @@
   "wiki": [
     {
       "typeKey": "wiki",
+      "id": "wiki-ru-faq-system-requirements",
+      "title": "Каковы системные требования для игры?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "lead": "Рекомендации по памяти, графике и подключению к интернету.",
+      "body": "Для комфортной игры рекомендуются устройства с оперативной памятью от 1 ГБ и видеоадаптером класса Mali-720 или выше с объёмом видеопамяти от 256 МБ. На других устройствах игра может работать при снижении настроек графики и отключении спецэффектов.\n\nТребуется постоянное подключение к интернету со скоростью от 256 Кбит/с и пингом до 180 мс."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-download",
+      "title": "Как и где можно скачать игру?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "lead": "Официальные ссылки для скачивания Art of War 3 на iOS и Android.",
+      "body": "Выберите подходящий источник скачивания:\n\n- [![App Store (iOS)](https://aow3.gear-games.com/images/basic/app_store.png)](https://itunes.apple.com/ru/app/art-of-war-3-global-conflict-modern-warfare-rts/id853680597)\n- [![Google Play (Android)](https://aow3.gear-games.com/images/basic/google_play.png)](https://play.google.com/store/apps/details?id=com.geargames.aow&referrer=utm_source%3Dsite)\n- [![APK (Android)](https://aow3.gear-games.com/images/basic/apk.png)](https://redirect.appmetrica.yandex.com/serve/889092294009995110)\n- [![APK Beta (Android)](https://aow3.gear-games.com/images/basic/apkbeta.png)](https://redirect.appmetrica.yandex.com/serve/242297333142878853)\n- [![AppGallery (Android)](https://aow3.gear-games.com/images/basic/app_gallery.png)](https://appgallery.huawei.com/#/app/C106737143)\n- [![RuStore (Android)](https://aow3.gear-games.com/images/basic/rustore.png)](https://www.rustore.ru/catalog/app/com.geargames.aow)"
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-unsupported-device",
+      "title": "Ошибка «Устройство не поддерживается». Как обновить игру?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "body": "Если в Google Play появляется предупреждение «Устройство не поддерживается», Google не гарантирует работу приложения на вашем телефоне или планшете. В таком случае установите игру по официальной ссылке из [Telegram](https://t.me/aow3ru) или [ВКонтакте](https://vk.com/aow3rts). Если Android запросит разрешение на установку из внешнего источника, предоставьте его только для установки официального APK."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-next-update",
+      "title": "Когда обновление и что в нём нового?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "body": "Даты выхода новых версий и список изменений заранее не публикуются. Следите за новостями в [Telegram](https://t.me/aow3ru) и [ВКонтакте](https://vk.com/aow3rts). Чтобы новые версии загружались автоматически, включите «Автоматическое обновление» на странице игры в Google Play."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-ios-update",
+      "title": "Почему обновление для Android уже доступно, а на iOS ещё нет?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "body": "App Store и Google Play проверяют обновления и могут предоставлять к ним доступ постепенно, чтобы распределить нагрузку на серверы. Поэтому новая версия не всегда одновременно появляется на обеих платформах и у всех игроков. Иногда это занимает несколько суток."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-game-version",
+      "title": "Какая версия игры сейчас установлена?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "body": "Версия игры указана в меню **Настройки → Об игре**. Например: версия 1.00.63, сборка 32137. У одной версии может быть несколько сборок, которые выпускаются по мере исправления ошибок."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-previous-version",
+      "title": "Мне не нравится новая версия или сборка. Как вернуться к предыдущей?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "body": "Новые версии исправляют ошибки и улучшают оптимизацию. После выхода новой версии войти в игру с предыдущей нельзя. Если новая версия не запускается, подробно опишите проблему и свяжитесь с поддержкой через [Telegram](https://t.me/aow3ru), [ВКонтакте](https://vk.com/aow3rts) или по адресу info@gear-games.com."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-install-on-pc",
+      "title": "Как установить игру на ПК?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "body": "Игра создана для Android и iOS. Отдельных версий для Java, Windows Mobile или ПК нет. На ПК можно попробовать запустить игру в эмуляторе, например BlueStacks или Nox, но работа на эмуляторах не гарантируется."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-offline",
+      "title": "Можно ли играть офлайн?",
+      "category": "Установка и обновление игры",
+      "language": "ru",
+      "body": "Нет. Art of War 3 требует подключения к интернету. Офлайн-режим не планируется."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-login-password",
+      "title": "Как создать или изменить логин и пароль?",
+      "category": "Авторизация",
+      "language": "ru",
+      "body": "В игре нет отдельного логина или пароля. При первом входе прогресс привязывается к профилю в приложении [Google Play Игры](https://play.google.com/store/apps/details?id=com.google.android.play.games) на Android или в Game Center на iOS. Текущую привязку можно посмотреть на правой панели в разделе **Настройки**."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-save-progress",
+      "title": "Как сохранить игровой прогресс?",
+      "category": "Авторизация",
+      "language": "ru",
+      "body": "Чтобы не потерять прогресс, привяжите его к профилю в Google Play Играх (Android) или Game Center (iOS). Откройте настройки игры. Если привязка уже есть, на правой панели будет указан профиль. Если её нет, там появится кнопка **Авторизоваться**.\n\n## Android\n\n- Установите [Google Play Игры](https://play.google.com/store/apps/details?id=com.google.android.play.games) и завершите первоначальную настройку приложения.\n- Откройте настройки игры и нажмите **Авторизоваться**.\n- Если авторизация не проходит, обновите [Сервисы Google Play](https://play.google.com/store/apps/details?id=com.google.android.gms).\n\n## iOS\n\n- Активируйте свой профиль в системном меню **Настройки → Game Center**.\n- Откройте настройки игры и нажмите **Авторизоваться**."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-social-account",
+      "title": "Можно ли привязать игровой прогресс к Telegram или ВКонтакте?",
+      "category": "Авторизация",
+      "language": "ru",
+      "body": "Нет. Прогресс привязывается только к Google Play Играм на Android или Game Center на iOS. Привязка к номеру телефона, [Telegram](https://t.me/aow3ru), ВКонтакте или другим соцсетям не предусмотрена."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-restore-account",
+      "title": "Как восстановить прежний аккаунт?",
+      "category": "Авторизация",
+      "language": "ru",
+      "body": "Восстановление возможно, если аккаунт ранее был привязан к профилю в Google Play Играх или Game Center.\n\n## Android\n\n- Откройте [Google Play Игры](https://play.google.com/store/apps/details?id=com.google.android.play.games).\n- Нажмите на карандаш в правом верхнем углу и включите настройку «Находить мой псевдоним по имени или адресу электронной почты».\n- Убедитесь, что выбран нужный Google-аккаунт. Если нет, переключите его через меню выбора аккаунта.\n- Переустановите и запустите игру.\n\n## iOS\n\n- Откройте **Настройки → Game Center** и при необходимости активируйте его.\n- Войдите в прежний профиль Game Center и перезапустите игру.\n\nЕсли это не помогло, напишите в игре через **Чат → Поддержка**. Аккаунт, удалённый кнопкой **Сброс**, восстановить нельзя."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-switch-accounts",
+      "title": "Как переключаться между игровыми аккаунтами на одном устройстве?",
+      "category": "Авторизация",
+      "language": "ru",
+      "body": "В самой игре нет переключателя аккаунтов: каждый игровой аккаунт привязан к профилю в Google Play Играх или Game Center. В настройках Google Play Игр можно отключить автоматическую авторизацию, чтобы при входе игра предлагала выбрать профиль. Не удаляйте профиль, к которому привязан прогресс: это может лишить вас доступа к игровому аккаунту."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-progress-reset",
+      "title": "Почему сбросился игровой прогресс?",
+      "category": "Авторизация",
+      "language": "ru",
+      "body": "Прогресс может сброситься в следующих случаях:\n\n- форматирование или перепрошивка устройства;\n- очистка кэша игры;\n- извлечение или неисправность карты памяти;\n- смена устройства;\n- удаление, отключение или выбор другого профиля в Google Play Играх или Game Center;\n- сброс прогресса в настройках игры."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-transfer-account",
+      "title": "Как перенести игровой аккаунт между iOS и Android?",
+      "category": "Авторизация",
+      "language": "ru",
+      "body": "Перенести аккаунт между iOS и Android нельзя. Эта услуга предоставлялась в тестовом режиме и больше не оказывается."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-ru-faq-delete-account",
+      "title": "Хочу начать заново. Как удалить аккаунт?",
+      "category": "Авторизация",
+      "language": "ru",
+      "body": "Откройте **Настройки** и прокрутите экран до конца. Ознакомьтесь с условиями, нажмите **Сброс** и введите код подтверждения. После этого аккаунт, прогресс и платежи будут безвозвратно удалены. Восстановить сброшенный аккаунт нельзя."
+    },
+    {
+      "typeKey": "wiki",
       "id": "wiki-ru-d03",
       "title": "Бои",
       "category": "Основы игры",

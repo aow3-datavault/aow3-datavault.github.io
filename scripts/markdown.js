@@ -10,6 +10,7 @@ AOW.inlineMarkdown = (text) => text
   .replace(/>/g, "&gt;")
   .replace(/\"/g, "&quot;")
   .replace(/'/g, "&#39;")
+  .replace(/\[!\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$3" target="_blank" rel="noopener noreferrer"><img src="$2" alt="$1" style="max-width:100%;height:auto" loading="lazy" /></a>')
   .replace(/!\[([^\]]*)\]\((https?:\/\/[^\s)]+|source materials\/images\/[^)]+)\)/g, (_match, alt, url) => `<img class="article-inline-image" src="${AOW.markdownImageUrl(url)}" alt="${alt}" loading="lazy" />`)
   .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
   .replace(/\[([^\]]+)\]\(#([a-z][a-z0-9-]*)\)/gi, '<a href="#$2">$1</a>')
