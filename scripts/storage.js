@@ -95,7 +95,7 @@ AOW.savePublishedList = (type, items) => {
 AOW.getPublishedNews = () => AOW.getPublishedList("news");
 // Temporarily keep these Wiki articles out of listings, search and direct views.
 AOW.getPublishedWiki = () => AOW.getPublishedList("wiki").filter((item) =>
-  !["wiki-ru-d01", "wiki-ru-d04"].includes(item.id) &&
+  !/^wiki-(ru|en)-d0[14]$/.test(item.id) &&
   !["modifications", "competitions"].includes(AOW.wikiCategoryKey(item.category))
 );
 AOW.getPublishedLore = () => AOW.getPublishedList("lore");

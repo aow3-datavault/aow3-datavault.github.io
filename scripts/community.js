@@ -47,7 +47,6 @@ const englishPartners = [
   ["user/TheUchay19/videos", "Rip Amor", "ytc/AIdro_lHaH7O7lP8L18Q8GJRyG-w4lW-WI_F9tNrS5JqHXgQQrY"],
   ["channel/UCPRk49ahBR9enGs8rW9sXxg", "IPANG JR", "voE6BH1hSA2PcI02Y5pEwaTORN4cLaU2oxD10YVweUsGkFgDwd86cA2nYaYuGh1IoTkGxMbH"],
   ["@y-the-red-kingdom-05", "Y THE RED KINGDOM", "SsP2tGdjeZ1VhtuoxCFIDy7h9eyFTGr9Xc8cKPk2ETwXCo2pJEMMx-ISG9w8K3P2bnvLbuK4mQ"],
-  ["@Kinezul", "Kinezul Art of War 3", "DiGyzQdYa58sOEb-b4-e_UIt6lhpa3eGi_6Ep9zGuM7uPhHTOMvKKEktBct7-euTnMjcttCbCg"],
   ["@Cocotonaow", "Cocoton", "kzO_SPJZ0MqYyPildUsJwtkmJdZrkY-nwcECFSbjt0eEgVKmRcIOhoqCbC8IIbEcdZBPV2gkQQ"],
   ["@Energy_gamingYT", "E N E R G Y AOW3", "8Ujf9ooeDj5L3BJUvrYPyPNJOrW_0k50uvB9fznGquVGwj9K6HVH1bCPDFDSblxjUWHfUtMj"],
   ["@nightsoul55", "Nightsoul", "A5QIl-28b_buGVq-MudhC91DZpLRMb0W5njSdAwh51uctUm984tOTFRdh9Nq1DJHfmhJOxlt"],
@@ -64,7 +63,6 @@ const englishPartners = [
   ["@taptapboi", "TaptapBoi", "iFA_3BPBdnHDyZAliaQeofyiyomTwetmxJxt64ZnDqyiMzwlx92UGm_MOGuPLvANSGhNHJwV1zs"],
   ["@SKY_ACE_AOW3", "SKY_ACE AOW 3", "A7JrLnBXH8fx_CYNjQJjXUXYCE_lFiVgUg0_6z5M5rPECpZQQnvJ_qaXcf3jp0bi0mG63pvHmA"],
   ["@attaurr-aow3", "AttaUrR AOW3 blue and red", "BrvgUEeBVJJbN_6kCSF7zv8J3mAPy73lLSG1JEac07-g63L1dld0W02gKONtckkDdvclXzAH"],
-  ["@RENDI_AOW3", "RENDI_AOW3", "EB19HpXTtt-adTXwKN6jKv8rsmUxrI-B6PWcmYuibYbA5ETADN7jzee8rScgKzFBE67DszwgCaY"],
   ["@jesusramirez2274", "Art of war 3", "88bVHsjcuFG0f5DnPkQx0DN-yFymOWuc9ngVAls6vuzOeNwdPGBih1JERKB3yc2KhfOJt04S_Q"],
   ["@expertaow3", "EXPERT AOW3", "qd9vJ3PZQim2850ygxKrjckbeGH1uDOvMCR9XNZY-IH3RvF087d__wiZ3S2C93MPB3v8-4pKnNE"],
 ];
@@ -91,6 +89,9 @@ const russianPartners = [
   ["aminaow3", "AMIN AOW3", "ehcreNjKUahBJXiADB14PcuSeCaH4QzLqkPj5jy8lvyQKwhwVG2M4n1FGVWV4H7LPdwadKi5Jg"],
   ["Erich-AOW3", "Erich-AOW3-YT", "l1ytZlIIWOgM12rfj7nUuyAx_KwIeZNjQJo6-AVgW3ooCF3SH7UyrsLfPQsF5LdjcoYBv6qD-g"],
   ["MarikBigaow3", "Aow3 MarikBig", "22395MDvFB42_iGzNK7rblz2QCojWreIOjRWCq3-VyyISLFjC-pGRlHX8HYmBsZcXNucVj9z"],
+  ["RENDI_AOW3", "RENDI_AOW3", "EB19HpXTtt-adTXwKN6jKv8rsmUxrI-B6PWcmYuibYbA5ETADN7jzee8rScgKzFBE67DszwgCaY"],
+  ["Kinezul", "Kinezul Art of War 3", "DiGyzQdYa58sOEb-b4-e_UIt6lhpa3eGi_6Ep9zGuM7uPhHTOMvKKEktBct7-euTnMjcttCbCg"],
+  ["DankeDirArtofwar3", "Danke Dir Art of war 3", "ytc/AIdro_lcgW6a1-C5mHuDp6svdnlQ6AvyQl6lyR4DkgG2XqKTJ_U"],
 ];
 
 const partnerChannels = document.querySelector("#partner-channels");

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFile } from "node:fs/promises";
 import { createContext, runInContext } from "node:vm";
-import { readPlaylist, syncVideoCatalog } from "../scripts/sync-ru-video-playlists.mjs";
+import { readPlaylist, syncVideoCatalog } from "../scripts/sync-video-playlists.mjs";
 
 const content = JSON.parse(await readFile(new URL("../data/published-content.json", import.meta.url), "utf8"));
 const lorePage = await readFile(new URL("../lore.html", import.meta.url), "utf8");
@@ -124,6 +124,12 @@ const guidePlaylist = "PLj8zm_UB5g_Cd-vl8dIjjYhqD7Lt91Fs9";
 const updatesPlaylist = "PLj8zm_UB5g_Db8d1OtxiL_Jz-jU8NnbqM";
 const eventsPlaylist = "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy";
 const mastersPlaylist = "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5";
+const englishPlaylists = {
+  guides: "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg",
+  updates: "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A",
+  trailers: "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR",
+  masters: "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR",
+};
 const playlistPage = (list, ids, count = ids.length) => {
   const contents = ids.map((videoId) => ({ lockupViewModel: {
     rendererContext: { commandContext: { onTap: { innertubeCommand: { watchEndpoint: { playlistId: list, videoId } } } } },
@@ -172,6 +178,34 @@ test("rejects incomplete playlist data instead of treating absent entries as del
   assert.throws(() => readPlaylist(playlistPage(updatesPlaylist, ["uuuuuuuuuuu"], 2), updatesPlaylist), /incomplete/);
 });
 
+test("sync mirrors the four English playlists without touching Russian or unmanaged English videos", async () => {
+  const russian = { id: "video-ggggggggggg", category: "Обучающие", video: "https://youtu.be/ggggggggggg" };
+  const tournament = { id: "en-tournament", language: "en", category: "Соревнования", video: "https://youtu.be/ttttttttttt" };
+  const oldGuide = { id: "old-guide", language: "en", category: "Обучающие", video: "https://youtu.be/ooooooooooo" };
+  const oldEvent = { id: "en-event", language: "en", category: "Трейлеры", video: "https://youtu.be/eeeeeeeeeee" };
+  const entries = [russian, tournament, oldGuide, oldEvent];
+  const pages = new Map([
+    [englishPlaylists.guides, playlistPage(englishPlaylists.guides, ["ggggggggggg"])],
+    [englishPlaylists.updates, playlistPage(englishPlaylists.updates, ["uuuuuuuuuuu"])],
+    [englishPlaylists.trailers, playlistPage(englishPlaylists.trailers, ["eeeeeeeeeee"])],
+    [englishPlaylists.masters, playlistPage(englishPlaylists.masters, ["mmmmmmmmmmm"])],
+  ]);
+  const fetchFixture = async (value) => {
+    const params = new URL(value).searchParams;
+    assert.equal(params.get("hl"), "en");
+    return params.has("list") ? pages.get(params.get("list")) : '{"publishDate":"2026-01-02T03:04:05Z"}';
+  };
+  const result = await syncVideoCatalog(entries, fetchFixture, "en");
+  assert.deepEqual(result.slice(0, 2), [russian, tournament]);
+  assert.equal(result.some(({ id }) => id === oldGuide.id), false);
+  assert.equal(result.find(({ id }) => id === oldEvent.id).category, "Игровые события");
+  assert.deepEqual(new Set(result.slice(2).map(({ playlistId }) => playlistId)), new Set(Object.values(englishPlaylists)));
+  assert.equal(new Set(result.map(({ id }) => id)).size, result.length);
+  assert.deepEqual(await syncVideoCatalog(result, fetchFixture, "en"), result);
+  pages.set(englishPlaylists.masters, playlistPage(englishPlaylists.masters, [], 1));
+  await assert.rejects(syncVideoCatalog(result, fetchFixture, "en"), /incomplete/);
+});
+
 test("Russian playlist titles remain useful after removing the YouTube suffix", () => {
   const page = playlistPage(eventsPlaylist, ["uuuuuuuuuuu"]);
   assert.throws(() => readPlaylist(page.replace("Title uuuuuuuuuuu", "(Art of War 3 RTS)"), eventsPlaylist), /Missing title/);
@@ -198,18 +232,26 @@ test("video search uses the same categories in both languages without sharing Ru
       const id = new URL(entry.url, "https://example.test").searchParams.get("video");
       const item = content.video.find((entry) => entry.id === id);
       if (language === "ru") assert.equal(item.playlistId, eventsPlaylist);
-      else assert.equal(item.category, "Трейлеры");
+      else assert.equal(item.playlistId, englishPlaylists.trailers);
     }
     const categories = context.AOW.videoSearchEntries.map((entry) => new URL(entry.url, "https://example.test").searchParams.get("category"));
     const masters = context.AOW.videoSearchEntries.filter((entry) => entry.url.includes("category=masters"));
     for (const category of ["interesting", "players"]) assert.ok(!categories.includes(category));
-    if (language === "ru") {
-      assert.ok(masters.length > 0);
-      for (const entry of masters) {
-        const id = new URL(entry.url, "https://example.test").searchParams.get("video");
-        assert.equal(content.video.find((item) => item.id === id).playlistId, mastersPlaylist);
+    assert.ok(masters.length > 0);
+    for (const entry of masters) {
+      const id = new URL(entry.url, "https://example.test").searchParams.get("video");
+      assert.equal(content.video.find((item) => item.id === id).playlistId, language === "ru" ? mastersPlaylist : englishPlaylists.masters);
+    }
+    if (language === "en") {
+      for (const [category, playlistId] of Object.entries(englishPlaylists)) {
+        const results = context.AOW.videoSearchEntries.filter((entry) => entry.url.includes(`category=${category}&`));
+        assert.ok(results.length > 0);
+        for (const entry of results) {
+          const id = new URL(entry.url, "https://example.test").searchParams.get("video");
+          assert.equal(content.video.find((item) => item.id === id).playlistId, playlistId);
+        }
       }
-    } else assert.equal(masters.length, 0);
+    }
     assert.equal(context.AOW.categoryTitle("trailers"), language === "ru" ? "Игровые события" : "Game Events");
     assert.equal(context.AOW.categoryTitle("heroes"), language === "ru" ? "Герои" : "Heroes");
   }

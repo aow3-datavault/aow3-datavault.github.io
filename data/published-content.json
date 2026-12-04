@@ -278,6 +278,186 @@
     },
     {
       "typeKey": "wiki",
+      "id": "wiki-en-d03",
+      "title": "Battles",
+      "category": "Основы игры",
+      "date": "2026-07-21",
+      "language": "en",
+      "lead": "How to play 1v1, 2v2, and 3v3 PvP battles and earn Credits.",
+      "body": "## 1v1 PvP\n\nPlay head-to-head against another player. The matchmaking window varies by league. During that time, the game searches for an opponent based on factors such as rank, win rate, and connection quality.\n\n## 2v2 and 3v3\n\nTeam modes alternate on a schedule. You can play with randomly matched teammates or invite friends and clanmates. Tap the bell on the mode panel to get a notification before the mode starts.\n\n## Battle rewards\n\nWinning battles earns Credits. The first victory of the day gives you a separate bonus that can be increased with Commander Skills. Premium Status also increases eligible battle rewards.\n\n**Source:** [Russian game mechanics guide](https://docs.google.com/document/d/1EVGpJJOWOB_1-nVKK-SoEW7bzjVFc6XJcfz8q9Lm0TU/edit)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-d04",
+      "title": "Competitions",
+      "category": "Основы игры",
+      "date": "2026-07-21",
+      "language": "en",
+      "lead": "How Tournaments, Skirmishes, and Blitz Tournaments work.",
+      "body": "## Tournaments\n\nThe preparation phase and duration depend on the event. Longer winning streaks earn more Tournament Points. The player who reached the total first ranks higher if points are tied. Each win advances the reward track. At the 5th, 10th, 15th, and 20th wins, you can earn a personal reward and contribute Credits, Golden Credits, and Tokens to your Clan Treasury.\n\n## Skirmishes\n\nPlay with a teammate against an AI opponent. The leaderboard ranks pairs by how quickly they finish. If you set a faster time with a different teammate, your previous teammate keeps the original result. The AI's units and buildings are upgraded to match the highest player rank in the lobby, but the AI has no Commander Skills.\n\n## Blitz Tournaments\n\nBlitz Tournaments are usually shorter and can use formats such as 1v1, FFA3, and FFA4. In free-for-all modes, every player is on their own, and some events award progress for placing near the top even if you don't win.\n\n## Competition passes and reruns\n\nBattles cost passes. The cost increases with each battle in a run. In the guide, the first battle costs two passes in a Tournament and one in a Skirmish or Blitz Tournament. The guide lists a limit of 10 passes, or 14 with Premium. Ads, some crates and contracts, and VIP access can grant additional passes. VIP access can also make the first battle of the day free for that competition.\n\nTournaments and Skirmishes typically start with 20 attempts, while Blitz Tournaments typically give you 10. A rerun gives you more attempts without losing your reward-track progress. Check the event screen for the exact rules, rewards, and rerun price.\n\n**Source:** [Russian game mechanics guide](https://docs.google.com/document/d/1EVGpJJOWOB_1-nVKK-SoEW7bzjVFc6XJcfz8q9Lm0TU/edit)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c105",
+      "title": "Story Missions",
+      "category": "Основы игры",
+      "date": "2026-07-01",
+      "language": "en",
+      "lead": "Play through the Campaign to discover the story and learn how the factions play.",
+      "body": "## Campaign and Career\n\nThe Campaign follows the Confederation and the Resistance through a series of story missions. Since the September 2026 Career update, units and buildings unlock through Career milestones rather than by completing particular Campaign missions. You can earn Stars toward Career progress in the Campaign or in PvP.\n\n## Missions and difficulty\n\nThe July 2026 overview lists 50 Campaign missions per faction. It also describes a Hard mode reward of 500 Golden Credits for earning three stars in every mission on that difficulty. Check the Campaign screen for the current reward.\n\nIf a mission is giving you trouble, try coming back after upgrading your units or buildings. Campaign missions use your current upgrades, but the mission difficulty does not increase with your rank.\n\n**Sources:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1487843770024417/) and [Career update](https://www.youtube.com/watch?v=pL0_2256dpw)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c075",
+      "title": "Spectator Mode",
+      "category": "Основы игры",
+      "date": "2025-03-12",
+      "language": "en",
+      "lead": "Watch training battles live without fog of war.",
+      "body": "## Set up a battle with spectators\n\n- Create a **Training Lobby**.\n- Invite friends or clanmates.\n- Choose the game mode and map.\n- Assign players and spectators to their slots.\n\nOnly the lobby leader can add or remove spectators. The spectator list is on the right side of the lobby. Spectator features do not require a separate purchase, and battles you spectate do not appear in your battle history.\n\n## Watch the battle\n\nEach player panel shows their team number, name, base and army color, resources, energy, Command Points, and active boost. It also shows the faction's color and icon. Tap a panel to jump to that player's base.\n\nThe visibility button on the bottom panel cycles through three views: hide the player panels, hide the entire interface, then bring everything back.\n\n## Battle replays\n\nBattle replays also show player stats. Tap the speed control repeatedly to cycle through playback speeds.\n\n**Sources:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1087907823351349/) and [Spectator Mode video guide](https://www.youtube.com/watch?v=Oin_Kjp1JZo)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-d05",
+      "title": "Commander Skills",
+      "category": "Основы игры",
+      "date": "2026-07-21",
+      "language": "en",
+      "lead": "Where to get Commander Skill Cards and what upgrading your skills does.",
+      "body": "Commander Skills affect unit health and damage, resource collection, and Hero stats such as defense, attack, and recovery time. Skills come in three rarities: Common, Rare, and Epic.\n\n## How to get Commander Skill Cards\n\n- Clan and personal supplies\n- Competition reward tracks\n- Contract rewards, when included in the event rules\n- Ad crates and crates bought with Tokens\n- Daily rewards and rank promotions\n- Shop offers in exchange for Golden Credits\n\n## Upgrading skills\n\nSuccessive upgrades cost more and require more cards. Completing a branch can earn Credits and Commander Skill Cards. From branch 20 onward, the bonus crates for completing a branch no longer contain Commander Skill Cards.\n\n**Source:** [Russian game mechanics guide](https://docs.google.com/document/d/1EVGpJJOWOB_1-nVKK-SoEW7bzjVFc6XJcfz8q9Lm0TU/edit)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-d02",
+      "title": "Clans",
+      "category": "Основы игры",
+      "date": "2026-07-21",
+      "language": "en",
+      "lead": "How clanmates earn shared supplies, fill the treasury, and advance their Clan Status.",
+      "body": "## Joining and running a clan\n\nClans bring together up to 25 players from one faction. Leaders set joining requirements, manage membership, and appoint a deputy with selected permissions. The game prioritizes matching clanmates on the same team rather than against each other.\n\n## Clan Supplies\n\nPlaying with a clanmate earns 50% more War Points for the battle. Members' points are pooled toward the 14-day Clan Supplies cycle. A new clan can unlock up to five supplies per cycle. Opening all available supplies raises the limit by one for the following cycle, up to 15. Higher-numbered supplies give better rewards, and raising the clan's limit also improves the rewards in earlier supplies.\n\n## Clan Treasury\n\nThe treasury holds Tokens, Credits, and Golden Credits. It receives rewards from Clan Medals, game events, competition reward tracks, player purchases, and direct contributions. At the start of the week, the treasury is distributed according to each member's Clan Influence, which increases with their War Points contribution.\n\nThe leader can open Clan Supplies twice. The guide lists a Clan Influence bonus of +3% for the leader and +2% for the deputy. The top three War Point contributors in a supply cycle get +4%, +3%, and +2%, respectively.\n\n## Clan Medals and status\n\nIn a Tournament or Blitz Tournament, the points earned by members are added to the clan's total. In Tournaments, higher leagues award more points per win; in Blitz Tournaments the amount is the same across leagues.\n\nClan Status grows with the time you've spent in a clan and the Stars you've earned for it. It appears on your profile and affects your PvP rewards. The guide lists these thresholds:\n\n- Recruit: +5% on joining.\n- Trainee: +6% after more than 10 days and 30 Stars.\n- Professional: +8% after more than 30 days and 150 Stars.\n- Master: +10% after more than 60 days and 600 Stars.\n- Veteran: +12% after more than 150 days and 3,000 Stars.\n- Elite: +15% after more than 300 days and 10,000 Stars.\n- Legend: +20% after more than 500 days and 20,000 Stars.\n\n## Clan tools\n\nClan Chat, battle history, announcements, and the clan chronicle help members stay in touch. Strong clans can also compete in Art of War Masters for clan and individual prizes.\n\n**Source:** [Russian game mechanics guide](https://docs.google.com/document/d/1EVGpJJOWOB_1-nVKK-SoEW7bzjVFc6XJcfz8q9Lm0TU/edit)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c080",
+      "title": "Saving Your Progress",
+      "category": "Основы игры",
+      "date": "2025-06-09",
+      "language": "en",
+      "lead": "Link your game account before changing devices or reinstalling the game.",
+      "body": "## Link your account\n\nUse **Google Play Games** on Android or **Game Center** on iOS. Sign in to the appropriate service on your device. Then open the game, tap the gear icon in the upper-right corner, and select **Settings**. Tap **Sign In** on the right and follow the prompts to link your account. Return to Settings to check that the right-hand panel shows your linked profile.\n\n## Restore your account\n\nAfter installing the game, tap **Restore Account** in the upper-right corner of the faction selection screen. Use the same Google Play Games or Game Center profile you originally linked.\n\nThis option only works for a previously linked account on the same operating system: Android to Android or iOS to iOS. If restoration fails, contact **Chat > Support** in the game. An account deleted with **Reset** cannot be restored.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1160363599439104/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c110",
+      "title": "Protect Your Account",
+      "category": "Основы игры",
+      "date": "2025-04-05",
+      "language": "en",
+      "lead": "Protect your login and recognize fake recovery offers.",
+      "body": "## Keep your login private\n\nDo not lend your account to anyone, even a friend or clanmate offering to earn Credits or win a tournament medal. The [Gear Games End User License Agreement](https://gear-games.com/eula/?l=en) prohibits transferring access or using another player's account, even with their permission. This can lead to an account block.\n\n## Secure your sign-in\n\n- Use a strong, unique password for the Google or Apple account you use with Google Play Games or Game Center.\n- Keep your recovery details, such as a backup email address and phone number, up to date.\n- Turn on [Google 2-Step Verification](https://support.google.com/accounts/answer/185839?hl=en) or [Apple two-factor authentication](https://support.apple.com/en-us/102660). This protects your account even if someone learns your password.\n\n## Recognize scams\n\nDo not share your login for free Golden Credits, discounted packs, or a tournament win. Treat offers to restore or unblock an account for a fee as scams. Use official Support if you need help.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1108938774581587/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c108",
+      "title": "Support",
+      "category": "Основы игры",
+      "date": "2023-09-28",
+      "language": "en",
+      "lead": "Where to contact Support and what to include in a request.",
+      "body": "## Where to write\n\nThe same Support team handles in-game messages and requests through official social channels. Choose one channel rather than sending the same request to several.\n\n- For payment questions, use **Chat > Support** in the game so the team can check your account directly.\n- For a bug that's easier to show than describe, an official social channel may make it easier to attach screenshots or video.\n- Find contact details under **Settings > About the Game**.\n\n## What to include\n\nSend one message with your in-game nickname, when the issue happened, what you were doing, and what went wrong. Include any error message and attach a screenshot or video if you can.\n\nRequests are handled in queue order. Wait for a reply before sending a follow-up: a new message can move your request to the back of the queue.\n\n**Sources:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/729847585824043/) and [Contacting Support follow-up](https://www.facebook.com/aow3rts/posts/1121661353309329/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c103",
+      "title": "Art of War 3 Gaming Slang",
+      "category": "Основы игры",
+      "date": "2026-06-23",
+      "language": "en",
+      "lead": "Look up the unit nicknames and abbreviations English-speaking players use in chat and guides.",
+      "body": "A teammate calling for a **rush** wants a fast attack early in the battle. **SC** is a **Supply Center**, and **GG** means **good game**. Players also shorten unit names: **Dillo** means **Armadillo**, **Porc** means **Porcupine**, and **Dfly** means **Dragonfly**.\n\nThe [English Art of War 3 Gaming Slang Glossary](https://aow3-datavault.github.io/slang-glossary/) has the full list, including unit combinations, game modes, shorthand for resources, and other terms used by the community.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1480682317407229/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c076",
+      "title": "All About Promo Codes",
+      "category": "Основы игры",
+      "date": "2025-03-15",
+      "language": "en",
+      "lead": "Where to get promo codes, how to redeem them, and why some stop working.",
+      "body": "A promo code is a string of characters you can redeem for an in-game reward. Open the game, tap the gear icon in the upper-right corner, choose **Promo Code**, and enter the code.\n\n## Where to get codes\n\nLook for codes on the official [Facebook page](https://www.facebook.com/aow3rts/), [Discord server](https://discord.gg/artofwar3), and during developer livestreams on [YouTube](https://www.youtube.com/@AOW3RTS). Check the announcement: some livestream codes are only valid during the broadcast.\n\n## Types of codes\n\n- **Activation-limited:** A limited number of players can redeem the code. For example, a code with five activations stops working after five redemptions.\n- **Time-limited:** Redeem the code during the stated window.\n- **Permanent:** No expiration date or limit on the total number of redemptions.\n\nYou can redeem each code once, on only one faction profile. If you use two game accounts on the same device, only one can redeem that code. Promo codes are not sold.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1090367976438667/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c055",
+      "title": "Reroll Keys",
+      "category": "Основы игры",
+      "date": "2023-11-13",
+      "language": "en",
+      "lead": "Use keys to replace rewards or swap a contract for a different task.",
+      "body": "## Reroll rewards\n\nUse Reroll Keys to replace rewards from free and ad crates, personal and clan supplies, or competition reward tracks. A reroll replaces the original rewards with a random set of the same quality. The original set is no longer available, and you are not guaranteed the item you want.\n\nThe November 2023 guide describes a limit of three rerolls per reward, with successive rerolls costing more keys. Check the in-game prompt before you spend them.\n\n## Replace contracts\n\nSwapping a contract can save time if the objective calls for a unit you rarely use. For example, if you have to destroy four Zeuses with Dragonflies but haven't upgraded your Dragonflies, you can replace that contract with one you can finish more easily.\n\nThese keys are also listed as **Replacement Keys** in the Black Market.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/757638969711571/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c094",
+      "title": "How to Earn Credits",
+      "category": "Основы игры",
+      "date": "2025-11-17",
+      "language": "en",
+      "lead": "Earn Credits through battles, contracts, supplies, and daily rewards.",
+      "body": "## Regular sources of Credits\n\n- Claim your first-victory bonus and complete contracts. Use the ad option when a contract offers it.\n- Play Tournaments to earn battle rewards and advance along the reward track. The November 2025 guide describes a Tournament win as paying roughly three times the usual victory reward.\n- Claim personal and clan supplies, daily login rewards, and the free and ad crates in the Shop.\n- Look for additional Credits through Token containers, the Clan Treasury, events, and official promo codes. Open tests can also offer rewards when the announcement says so. You can exchange Golden Credits for regular Credits in the Shop.\n\n## What increases a battle payout?\n\nWin rate, Clan Status, active Premium, beating a higher-ranked opponent, battle duration, and in-battle activity can all increase Credits earned from combat. Events can add temporary multipliers. The November 2025 guide gives examples of x1.2 for a win rate above 70%, x1.05 to x1.2 for clan status, x1.5 with Premium, and x1.1 for defeating an opponent one rank higher. The Starter Pack doubles the win-rate bonus, not the whole payout.\n\nBattle multipliers do not apply to the separate first-victory bonus. Some packs and Premium can raise that bonus directly. Commander Skills can reduce the wait between free crates or improve rewards from victories, contracts, crates, and the first victory of the day. Check the current skill and Shop descriptions for exact values.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1296881445787318/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c096",
+      "title": "All About the Black Market",
+      "category": "Основы игры",
+      "date": "2026-12-03",
+      "language": "en",
+      "lead": "Find specific upgrade resources instead of waiting for a special offer.",
+      "body": "The **Black Market** is a section of the Shop where you can buy specific resources, such as the last few Skill Cards or Hero Blueprints you need for an upgrade.\n\n## What you can buy\n\n- Skill Cards\n- Hero Blueprints\n- Speed-ups\n- Replacement Keys\n- Uranum Batteries\n\nHero Blueprints appear after you complete the Hero tutorial mission. The December 2026 update added Blueprints for Boreas and Scorpion. The Black Market refreshes every 24 hours, and each item can be purchased up to five times per day.\n\n**Source:** [Updated official English Facebook post](https://www.facebook.com/aow3rts/posts/1639696851505774/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c052",
+      "title": "Premium Status",
+      "category": "Основы игры",
+      "date": "2026-06-30",
+      "language": "en",
+      "lead": "What Premium adds to daily rewards, battle payouts, replays, and upgrades.",
+      "body": "## Rewards and benefits\n\n- **Daily rewards:** Claim both the standard and Premium tracks, which can include Tokens, Skill Cards, and Hero Blueprints.\n- **Credits:** Earn 50% more Credits from eligible battles and 2,000 extra Credits for your first victory of the day.\n- **Ads:** Claim eligible ad rewards without watching the ads. The usual claim limits still apply.\n- **Upgrades:** Finish a unit or building upgrade for free once it has 30 minutes or less left.\n- **Competitions:** Increase your pass limit from 10 to 14.\n- **Contracts:** Get an additional Premium Contract for Credits, Golden Credits, and competition passes. Some events add a separate Premium Contract.\n- **Replays:** Turn off fog of war to see the entire battlefield.\n\n## Premium settings\n\nTap the Premium icon next to your league in the main menu. You can choose whether to display your Premium status and avatar frame, preview the opponent before battle, or apply the five extra Stars for a victory. Check the Premium screen for the current benefits and limits.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1486885586786902/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-d01",
+      "title": "Shop",
+      "category": "Основы игры",
+      "date": "2026-07-21",
+      "language": "en",
+      "lead": "Find free crates, rotating offers, upgrade resources, and customization options.",
+      "body": "## Special Offers\n\nThis tab contains the free crate and the crate you can open by watching an ad. The mechanics guide lists a three-hour interval for these crates. Four special offers refresh daily: two for real money and two for Golden Credits. Offers can include currency, Hero Blueprints, Commander Skill Cards, Speed-ups, Syndicate Cases, boosts, or Replacement Keys.\n\n## Packs\n\nPaid packs are shown below the daily offers. The items and features vary by pack. Check the pack description before purchasing.\n\n- **Starter Pack:** Includes Golden Credits, Tokens, and boosts. It can unlock battle replays, map previews, more choices in the Training Lobby and 1v1, and a larger win-rate bonus.\n- **Calculating Pack:** Adds a second Workshop upgrade slot so you can run two upgrades at once.\n- **Quick Start Pack:** Speeds up Workshop upgrades for 30 days. It can be combined with a second upgrade slot.\n- **Special Packs:** Focus on Commander Skill Cards and can also include Premium, boosts, or exclusive avatars.\n- **Lucky Packs:** Focus on Tokens and can also include Credits, boosts, and Premium.\n\n## Other tabs\n\n- **Credits:** Buy Credits, Golden Credits, or Tokens. Check the offer for any first-purchase bonuses or discounts.\n- **Boosts:** Buy boosts, manage favorites, or convert lower-rarity boosts. The Boost Conversion skill affects the conversion rate.\n- **Premium:** View benefits, purchase Premium Status, or check how much time is left.\n- **Clan:** If you're in a clan, buy Credits, Golden Credits, or Tokens for the Clan Treasury. Some paid offers also include a treasury contribution that you can decline.\n- **Black Market:** Buy resources such as Hero Blueprints, Skill Cards, Speed-ups, Uranum Batteries, and Replacement Keys.\n- **Storage:** Check what you own and convert Skill Cards into random cards. Cards for a fully upgraded skill can instead be converted into Credits.\n- **Avatars:** Preview avatars and backgrounds. Some are sold for Golden Credits, while others are exclusive to event offers.\n\n**Source:** [Russian game mechanics guide](https://docs.google.com/document/d/1EVGpJJOWOB_1-nVKK-SoEW7bzjVFc6XJcfz8q9Lm0TU/edit)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c043",
+      "title": "How to Counter Cyclone and Dragonfly Spam",
+      "category": "Интересные статьи",
+      "date": "2026-04-18",
+      "language": "en",
+      "lead": "Scout early, recognize mass helicopter production, and choose the right anti-air counters.",
+      "body": "## Scout at two and three minutes\n\nScouting during deployment may not reveal the plan: your opponent needs a level 2 Headquarters before starting mass helicopter production. Scout again around the two- and three-minute marks. Two **Avia Factories** are a warning to prepare your defenses.\n\n## Choose counters for your faction\n\n- **Confederation:** Produce Heavy Assaults and Typhoons.\n- **Resistance:** Produce Armadillos and Porcupines.\n\nIf you're defending your base, place stationary Air Defense on different sides rather than clustering it in one spot. This covers more approaches.\n\n## Use boosts when needed\n\nThe April 2026 guide recommends **Common Defense** or **Air** when you need to limit losses against an opponent with stronger upgrades. Common Defense increases damage dealt by units and buildings, plus building range and armor. The guide describes it as stronger during the first ten minutes. Air increases damage against aircraft, reduces damage taken from them, and extends the range of Typhoons, Porcupines, and stationary Air Defense. Check the in-game boost descriptions for exact values.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1422156689926459/)."
+    },
+    {
+      "typeKey": "wiki",
+      "id": "wiki-en-c061",
+      "title": "How the Developers Balance the Game",
+      "category": "Интересные статьи",
+      "date": "2024-02-27",
+      "language": "en",
+      "lead": "Why the developers look beyond the Hall of Fame and how they investigate strong strategies.",
+      "body": "## Faction balance\n\nThe developers aim for the Confederation and the Resistance to each win close to half the battles they play against one another. Analysts use match data from the wider player base rather than relying on the Hall of Fame, which reflects the results of top competitors.\n\nFaction popularity is separate from win rate. In the February 2024 analysis, players chose the Confederation more often, making same-faction matches more likely. The developers reported no clear overall favorite. The Confederation did slightly better in 1v1 outside Star League, while the Resistance won more often in 2v2 and 3v3. Individual maps and formats could still favor one side, such as the Resistance in the naval tournament Searching the Nautilus or the Confederation in Two Citadels. These are historical examples, not current win-rate figures.\n\n## Unit balance\n\nAnalysts look at how often players use a unit and how often the strategies built around it win. For example, the team might review matches where a player produced ten or more Cyclones. If players win often with that strategy, the analysts look for the cause before deciding what to change. The advantage could come from combat stats, cost, or production speed. Ten Cyclones is an example of a filter for analyzing matches, not a balance threshold or production cap.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/823993369742797/)."
+    },
+    {
+      "typeKey": "wiki",
       "id": "wiki-ru-d03",
       "title": "Бои",
       "category": "Основы игры",
@@ -2369,7 +2549,8 @@
       "category": "Обучающие",
       "date": "2023-12-02",
       "video": "https://www.youtube.com/watch?v=9JCgx1t-3CA",
-      "publishedAt": "2023-12-02T00:00:00.000Z"
+      "publishedAt": "2023-12-02T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
     },
     {
       "typeKey": "video",
@@ -2379,7 +2560,8 @@
       "category": "Обучающие",
       "date": "2023-12-09",
       "video": "https://www.youtube.com/watch?v=jcTPt4Thpz4",
-      "publishedAt": "2023-12-09T00:00:00.000Z"
+      "publishedAt": "2023-12-09T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
     },
     {
       "typeKey": "video",
@@ -2389,7 +2571,8 @@
       "category": "Обучающие",
       "date": "2023-12-16",
       "video": "https://www.youtube.com/watch?v=J5eY59i7FWA",
-      "publishedAt": "2023-12-16T00:00:00.000Z"
+      "publishedAt": "2023-12-16T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
     },
     {
       "typeKey": "video",
@@ -2399,17 +2582,19 @@
       "category": "Обучающие",
       "date": "2024-02-10",
       "video": "https://www.youtube.com/watch?v=_PQBazvK4aI",
-      "publishedAt": "2024-02-10T00:00:00.000Z"
+      "publishedAt": "2024-02-10T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-VqP4nvROgxo",
-      "title": "Unit Group Management. Tutorial 5",
+      "title": "Unit Group Management. Turorial 5",
       "category": "Обучающие",
       "date": "2024-08-25",
       "video": "https://www.youtube.com/watch?v=VqP4nvROgxo",
-      "publishedAt": "2024-08-25T00:00:00.000Z"
+      "publishedAt": "2024-08-25T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
     },
     {
       "typeKey": "video",
@@ -2419,7 +2604,8 @@
       "category": "Обучающие",
       "date": "2024-09-19",
       "video": "https://www.youtube.com/watch?v=SLyMcadEx8Q",
-      "publishedAt": "2024-09-19T00:00:00.000Z"
+      "publishedAt": "2024-09-19T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
     },
     {
       "typeKey": "video",
@@ -2559,27 +2745,19 @@
       "category": "Обучающие",
       "date": "2026-03-18",
       "video": "https://www.youtube.com/watch?v=W4weavoJLHk",
-      "publishedAt": "2026-03-18T00:00:00.000Z"
+      "publishedAt": "2026-03-18T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-_zIgrQB2H9k",
-      "title": "Why AOW3 Matchmaking Feels Unfair",
+      "title": "Why AOW3 Matchmaking Feels UNFAIR (The Truth)",
       "category": "Обучающие",
       "date": "2026-01-29",
       "video": "https://www.youtube.com/watch?v=_zIgrQB2H9k",
-      "publishedAt": "2026-01-29T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-YsHKEVX513I",
-      "title": "How to pay on Android",
-      "category": "Обучающие",
-      "date": "2023-04-25",
-      "video": "https://www.youtube.com/watch?v=YsHKEVX513I",
-      "publishedAt": "2023-04-25T00:00:00.000Z"
+      "publishedAt": "2026-01-29T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
     },
     {
       "typeKey": "video",
@@ -2589,17 +2767,19 @@
       "category": "Обновления",
       "date": "2025-03-12",
       "video": "https://www.youtube.com/watch?v=Oin_Kjp1JZo",
-      "publishedAt": "2025-03-12T00:00:00.000Z"
+      "publishedAt": "2025-03-12T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-0KOB-wvEy2w",
-      "title": "Welcome to the Training Lobby",
+      "title": "Welcome to the Training Lobby! Art of War 3 RTS",
       "category": "Обновления",
       "date": "2024-01-29",
       "video": "https://www.youtube.com/watch?v=0KOB-wvEy2w",
-      "publishedAt": "2024-01-29T00:00:00.000Z"
+      "publishedAt": "2024-01-29T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
@@ -2609,7 +2789,8 @@
       "category": "Обновления",
       "date": "2025-10-09",
       "video": "https://www.youtube.com/watch?v=OoPtyPuffUA",
-      "publishedAt": "2025-10-09T00:00:00.000Z"
+      "publishedAt": "2025-10-09T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
@@ -2619,117 +2800,107 @@
       "category": "Обновления",
       "date": "2026-04-21",
       "video": "https://www.youtube.com/watch?v=HdHvZ4AtAxw",
-      "publishedAt": "2026-04-21T00:00:00.000Z"
+      "publishedAt": "2026-04-21T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-332KwyU-AMs",
-      "title": "Jungle Biome Update",
+      "title": "\"Jungle\" Biome Update",
       "category": "Обновления",
       "date": "2026-04-06",
       "video": "https://www.youtube.com/watch?v=332KwyU-AMs",
-      "publishedAt": "2026-04-06T00:00:00.000Z"
+      "publishedAt": "2026-04-06T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-hZmkGl4DkeM",
-      "title": "Modifications Are Now in the Game",
+      "title": "A Revolution on the Battlefield: Modifications Are Now in the Game!",
       "category": "Обновления",
       "date": "2026-03-12",
       "video": "https://www.youtube.com/watch?v=hZmkGl4DkeM",
-      "publishedAt": "2026-03-12T00:00:00.000Z"
+      "publishedAt": "2026-03-12T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-4PSL-Doqlfk",
-      "title": "Old Guard Update",
+      "title": "Update “Old Guard”",
       "category": "Обновления",
       "date": "2025-11-13",
       "video": "https://www.youtube.com/watch?v=4PSL-Doqlfk",
-      "publishedAt": "2025-11-13T00:00:00.000Z"
+      "publishedAt": "2025-11-13T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-0tL6AxTK35U",
-      "title": "Global Update: New Lighting",
+      "title": "Global Update: New Lighting!",
       "category": "Обновления",
       "date": "2024-11-20",
       "video": "https://www.youtube.com/watch?v=0tL6AxTK35U",
-      "publishedAt": "2024-11-20T00:00:00.000Z"
+      "publishedAt": "2024-11-20T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-kMrfhbknqAA",
-      "title": "Premium Status: Get Rewards Without Watching Ads",
+      "title": "Premium Status: Get Rewards Without Watching Ads!",
       "category": "Обновления",
       "date": "2024-08-13",
       "video": "https://www.youtube.com/watch?v=kMrfhbknqAA",
-      "publishedAt": "2024-08-13T00:00:00.000Z"
+      "publishedAt": "2024-08-13T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-JUgg4Cs8rjE",
-      "title": "Join the PvP Lobby and play 2v2 and 3v3 battles",
+      "title": "[UPDATE] Join the PvP Lobby and play 2vs2 and 3vs3 battles with your friends!",
       "category": "Обновления",
       "date": "2024-06-19",
       "video": "https://www.youtube.com/watch?v=JUgg4Cs8rjE",
-      "publishedAt": "2024-06-19T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-DCG429K_jN4",
-      "title": "Syndicate Message",
-      "category": "Обновления",
-      "date": "2024-06-13",
-      "video": "https://www.youtube.com/watch?v=DCG429K_jN4",
-      "publishedAt": "2024-06-13T00:00:00.000Z"
+      "publishedAt": "2024-06-19T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-b8nENz0FXVk",
-      "title": "Introducing Premium 2.0",
+      "title": "Introducing Premium 2.0!",
       "category": "Обновления",
       "date": "2023-07-13",
       "video": "https://www.youtube.com/watch?v=b8nENz0FXVk",
-      "publishedAt": "2023-07-13T00:00:00.000Z"
+      "publishedAt": "2023-07-13T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-iNzs3kDKF9o",
-      "title": "Balance Update: Calibration of Guns. Confederation",
+      "title": "Balance Update: \"Calibration of Guns\". Confederation",
       "category": "Обновления",
       "date": "2026-06-25",
       "video": "https://www.youtube.com/watch?v=iNzs3kDKF9o",
-      "publishedAt": "2026-06-25T00:00:00.000Z"
+      "publishedAt": "2026-06-25T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-_bNYaAzZ3Rw",
-      "title": "Balance Update: Calibration of Guns. Resistance",
+      "title": "Balance Update: \"Calibration of Guns\". Resistance",
       "category": "Обновления",
       "date": "2026-06-24",
       "video": "https://www.youtube.com/watch?v=_bNYaAzZ3Rw",
-      "publishedAt": "2026-06-24T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-jLyodx1u9js",
-      "title": "Balance Update: Meta Reset",
-      "category": "Обновления",
-      "date": "2025-09-11",
-      "video": "https://www.youtube.com/watch?v=jLyodx1u9js",
-      "publishedAt": "2025-09-11T00:00:00.000Z"
+      "publishedAt": "2026-06-24T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
@@ -2739,7 +2910,8 @@
       "category": "Обновления",
       "date": "2025-05-15",
       "video": "https://www.youtube.com/watch?v=VL3CnwBg5gE",
-      "publishedAt": "2025-05-15T00:00:00.000Z"
+      "publishedAt": "2025-05-15T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
@@ -2749,317 +2921,206 @@
       "category": "Обновления",
       "date": "2024-12-12",
       "video": "https://www.youtube.com/watch?v=FDCCQW2ljrc",
-      "publishedAt": "2024-12-12T00:00:00.000Z"
+      "publishedAt": "2024-12-12T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-tTlk23E3LMY",
-      "title": "Balance Update: Phoenix Protocol",
+      "title": "Balance Update: \"Phoenix Protocol\"",
       "category": "Обновления",
       "date": "2026-03-05",
       "video": "https://www.youtube.com/watch?v=tTlk23E3LMY",
-      "publishedAt": "2026-03-05T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-iCpFU2GN2BM",
-      "title": "The Most Epic Atlas Guide in Human History",
-      "category": "Трейлеры",
-      "date": "2025-07-21",
-      "video": "https://www.youtube.com/watch?v=iCpFU2GN2BM",
-      "publishedAt": "2025-07-21T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-7cnpI3pm0sk",
-      "title": "Ten Years of Great Victories! We Are 10 Years Old!",
-      "category": "Трейлеры",
-      "date": "2026-04-28",
-      "video": "https://www.youtube.com/watch?v=7cnpI3pm0sk",
-      "publishedAt": "2026-04-28T00:00:00.000Z"
+      "publishedAt": "2026-03-05T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-xOp-sduXiQM",
-      "title": "Art of War 3 Grand Anniversary: 10 Years in Battle",
-      "category": "Трейлеры",
+      "title": "Art of War 3 Grand Anniversary — 10 Years in Battle",
+      "category": "Игровые события",
       "date": "2026-04-23",
       "video": "https://www.youtube.com/watch?v=xOp-sduXiQM",
-      "publishedAt": "2026-04-23T00:00:00.000Z"
+      "publishedAt": "2026-04-23T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-v0WTqwqCRnE",
-      "title": "Battle with equal upgrades in the new 3v3 mode",
-      "category": "Трейлеры",
+      "title": "Battle with equal upgrades in the new 3v3 mode—free, no strings attached!",
+      "category": "Обновления",
       "date": "2026-04-22",
       "video": "https://www.youtube.com/watch?v=v0WTqwqCRnE",
-      "publishedAt": "2026-04-22T00:00:00.000Z"
+      "publishedAt": "2026-04-22T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-ySXCKGLSK84",
       "title": "Return of the Joker: Strike from Space",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2026-03-23",
       "video": "https://www.youtube.com/watch?v=ySXCKGLSK84",
-      "publishedAt": "2026-03-23T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-Hu-BiBVyajE",
-      "title": "Festive Event: St. Patrick's Day",
-      "category": "Трейлеры",
-      "date": "2026-03-16",
-      "video": "https://www.youtube.com/watch?v=Hu-BiBVyajE",
-      "publishedAt": "2026-03-16T00:00:00.000Z"
+      "publishedAt": "2026-03-23T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-2ugVTbBd6yQ",
-      "title": "Festive Event: Lunar New Year",
-      "category": "Трейлеры",
+      "title": "Festive Event: \"Lunar New Year\"",
+      "category": "Игровые события",
       "date": "2026-02-16",
       "video": "https://www.youtube.com/watch?v=2ugVTbBd6yQ",
-      "publishedAt": "2026-02-16T00:00:00.000Z"
+      "publishedAt": "2026-02-16T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-czRl_y1D8k0",
-      "title": "Battle for Christmas Trees New Year's Event",
-      "category": "Трейлеры",
+      "title": "\"Battle for Christmas Trees\" New Year's Event",
+      "category": "Игровые события",
       "date": "2025-12-18",
       "video": "https://www.youtube.com/watch?v=czRl_y1D8k0",
-      "publishedAt": "2025-12-18T00:00:00.000Z"
+      "publishedAt": "2025-12-18T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-uNdHKDF2UEs",
-      "title": "Black Friday Event",
-      "category": "Трейлеры",
+      "title": "Event Black Friday",
+      "category": "Игровые события",
       "date": "2025-11-20",
       "video": "https://www.youtube.com/watch?v=uNdHKDF2UEs",
-      "publishedAt": "2025-11-20T00:00:00.000Z"
+      "publishedAt": "2025-11-20T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-Tx9SCuxrBqs",
       "title": "Halloween Event 2025",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2025-10-23",
       "video": "https://www.youtube.com/watch?v=Tx9SCuxrBqs",
-      "publishedAt": "2025-10-23T00:00:00.000Z"
+      "publishedAt": "2025-10-23T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-i7iAPnk-KP4",
-      "title": "Gear Games Birthday: 19 years of legendary games",
-      "category": "Трейлеры",
+      "title": "Gear Games Birthday—19 years of legendary games!",
+      "category": "Игровые события",
       "date": "2025-09-26",
       "video": "https://www.youtube.com/watch?v=i7iAPnk-KP4",
-      "publishedAt": "2025-09-26T00:00:00.000Z"
+      "publishedAt": "2025-09-26T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-kdDezMEZdCg",
-      "title": "The Birthday of Art of War: 9 Years in Battle",
-      "category": "Трейлеры",
+      "title": "The Birthday of Art of War — 9 Years in Battle Already!",
+      "category": "Игровые события",
       "date": "2025-04-24",
       "video": "https://www.youtube.com/watch?v=kdDezMEZdCg",
-      "publishedAt": "2025-04-24T00:00:00.000Z"
+      "publishedAt": "2025-04-24T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-eBnWQwbWtk4",
       "title": "Return of the Joker: Strike from Space",
-      "category": "Трейлеры",
+      "category": "Игровые события",
       "date": "2025-03-27",
       "video": "https://www.youtube.com/watch?v=eBnWQwbWtk4",
-      "publishedAt": "2025-03-27T00:00:00.000Z"
+      "publishedAt": "2025-03-27T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-8ae9UdeJGjY",
-      "title": "Festive Event: Lunar New Year",
-      "category": "Трейлеры",
+      "title": "Festive Event: \"Lunar New Year\"",
+      "category": "Игровые события",
       "date": "2025-01-29",
       "video": "https://www.youtube.com/watch?v=8ae9UdeJGjY",
-      "publishedAt": "2025-01-29T00:00:00.000Z"
+      "publishedAt": "2025-01-29T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-FZWiQGneeIc",
-      "title": "Battle for Christmas Trees New Year's Event",
-      "category": "Трейлеры",
+      "title": "\"Battle for Christmas Trees\" New Year's Event",
+      "category": "Игровые события",
       "date": "2024-12-19",
       "video": "https://www.youtube.com/watch?v=FZWiQGneeIc",
-      "publishedAt": "2024-12-19T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-cj3082LI9fE",
-      "title": "Salamander: New Resistance Hero",
-      "category": "Трейлеры",
-      "date": "2024-10-23",
-      "video": "https://www.youtube.com/watch?v=cj3082LI9fE",
-      "publishedAt": "2024-10-23T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-_8UL-Z4rWnU",
-      "title": "Psion: New Confederation Hero",
-      "category": "Трейлеры",
-      "date": "2024-10-18",
-      "video": "https://www.youtube.com/watch?v=_8UL-Z4rWnU",
-      "publishedAt": "2024-10-18T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-eQhO2Nci6bo",
-      "title": "Psion and Salamander: New Heroes Arrive",
-      "category": "Трейлеры",
-      "date": "2024-10-04",
-      "video": "https://www.youtube.com/watch?v=eQhO2Nci6bo",
-      "publishedAt": "2024-10-04T00:00:00.000Z"
+      "publishedAt": "2024-12-19T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-JWGT7fQzH5E",
-      "title": "Summer Heat 2024 Event",
-      "category": "Трейлеры",
+      "title": "Summer Heat 2024 event. Time to Turn Up the Heat!",
+      "category": "Игровые события",
       "date": "2024-07-02",
       "video": "https://www.youtube.com/watch?v=JWGT7fQzH5E",
-      "publishedAt": "2024-07-02T00:00:00.000Z"
+      "publishedAt": "2024-07-02T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-s_Ki2eTMt_0",
-      "title": "Art of War 3 Birthday: 8 Years in Battle",
-      "category": "Трейлеры",
+      "title": "Art of War 3 birthday. 8 years in battle!",
+      "category": "Игровые события",
       "date": "2024-04-24",
       "video": "https://www.youtube.com/watch?v=s_Ki2eTMt_0",
-      "publishedAt": "2024-04-24T00:00:00.000Z"
+      "publishedAt": "2024-04-24T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-T-EYD6y8F48",
-      "title": "The Joker's Trap Game Event",
-      "category": "Трейлеры",
+      "title": "The \"Joker's Trap\" game event (Art of War 3 RTS) /  ENGLISH",
+      "category": "Игровые события",
       "date": "2024-03-28",
       "video": "https://www.youtube.com/watch?v=T-EYD6y8F48",
-      "publishedAt": "2024-03-28T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-9o-7z1aNTmw",
-      "title": "Beholder: The New Hero of Confederation",
-      "category": "Трейлеры",
-      "date": "2024-03-05",
-      "video": "https://www.youtube.com/watch?v=9o-7z1aNTmw",
-      "publishedAt": "2024-03-05T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-0XqZ5mQWD9U",
-      "title": "Wolverine: The New Hero of Resistance",
-      "category": "Трейлеры",
-      "date": "2024-02-20",
-      "video": "https://www.youtube.com/watch?v=0XqZ5mQWD9U",
-      "publishedAt": "2024-02-20T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-mhwnzBsy0e8",
-      "title": "New Heroes 2024 Trailer",
-      "category": "Трейлеры",
-      "date": "2023-12-31",
-      "video": "https://www.youtube.com/watch?v=mhwnzBsy0e8",
-      "publishedAt": "2023-12-31T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-pT3NuYox6k0",
-      "title": "Christmas Trees New Year's Event",
-      "category": "Трейлеры",
-      "date": "2023-12-20",
-      "video": "https://www.youtube.com/watch?v=pT3NuYox6k0",
-      "publishedAt": "2023-12-20T00:00:00.000Z"
+      "publishedAt": "2024-03-28T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-25MWeP7iSyQ",
-      "title": "Halloween Event",
-      "category": "Трейлеры",
+      "title": "Haloween Event. Collect pumpkins and get cool rewards!",
+      "category": "Игровые события",
       "date": "2023-10-25",
       "video": "https://www.youtube.com/watch?v=25MWeP7iSyQ",
-      "publishedAt": "2023-10-25T00:00:00.000Z"
+      "publishedAt": "2023-10-25T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
       "language": "en",
       "id": "video-en-nxDSzTeU3_E",
-      "title": "Summer Heat Event",
-      "category": "Трейлеры",
+      "title": "Summer Heat Event.  Collect cryocapsules and get cool rewards!",
+      "category": "Игровые события",
       "date": "2023-07-26",
       "video": "https://www.youtube.com/watch?v=nxDSzTeU3_E",
-      "publishedAt": "2023-07-26T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-w9TutFJSCqo",
-      "title": "Art of War celebrates its 7th anniversary",
-      "category": "Трейлеры",
-      "date": "2023-04-28",
-      "video": "https://www.youtube.com/watch?v=w9TutFJSCqo",
-      "publishedAt": "2023-04-28T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-tBVIMAYncpA",
-      "title": "Bison: Unexpected Power Outage",
-      "category": "Трейлеры",
-      "date": "2025-07-19",
-      "video": "https://www.youtube.com/watch?v=tBVIMAYncpA",
-      "publishedAt": "2025-07-19T00:00:00.000Z"
-    },
-    {
-      "typeKey": "video",
-      "language": "en",
-      "id": "video-en-9tL4ETX_p2Q",
-      "title": "Disturbing News from Resistance Recon",
-      "category": "Трейлеры",
-      "date": "2024-07-24",
-      "video": "https://www.youtube.com/watch?v=9tL4ETX_p2Q",
-      "publishedAt": "2024-07-24T00:00:00.000Z"
+      "publishedAt": "2023-07-26T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
     },
     {
       "typeKey": "video",
@@ -3956,6 +4017,468 @@
       "video": "https://www.youtube.com/watch?v=QfO0w6P_Gs8",
       "publishedAt": "2025-04-26T14:12:11.000Z",
       "playlistId": "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5"
+    },
+    {
+      "typeKey": "video",
+      "id": "video--lwnGzEqDQY",
+      "title": "Secrets of Naval Combat!",
+      "language": "en",
+      "category": "Обучающие",
+      "date": "2026-09-21",
+      "video": "https://www.youtube.com/watch?v=-lwnGzEqDQY",
+      "publishedAt": "2026-09-21T12:54:33.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-E4bzH_jdShM",
+      "title": "Scouting Secrets in AoW3!",
+      "language": "en",
+      "category": "Обучающие",
+      "date": "2026-09-03",
+      "video": "https://www.youtube.com/watch?v=E4bzH_jdShM",
+      "publishedAt": "2026-09-03T11:56:31.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-MnbpK2EL4-0",
+      "title": "How to Properly Control Fighter Jets",
+      "language": "en",
+      "category": "Обучающие",
+      "date": "2026-08-12",
+      "video": "https://www.youtube.com/watch?v=MnbpK2EL4-0",
+      "publishedAt": "2026-08-12T08:55:40.000Z",
+      "playlistId": "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-FXZeCe0B2wk",
+      "title": "Boreas and Scorpion Are Coming Soon!",
+      "language": "en",
+      "category": "Обновления",
+      "date": "2026-11-06",
+      "video": "https://www.youtube.com/watch?v=FXZeCe0B2wk",
+      "publishedAt": "2026-11-06T14:57:03.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-m0ULIO2pxJo",
+      "title": "\"Desert\" Biome Update",
+      "language": "en",
+      "category": "Обновления",
+      "date": "2026-10-15",
+      "video": "https://www.youtube.com/watch?v=m0ULIO2pxJo",
+      "publishedAt": "2026-10-15T08:55:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-pL0_2256dpw",
+      "title": "\"Career\" Update — More Rewards for Stars!",
+      "language": "en",
+      "category": "Обновления",
+      "date": "2026-09-15",
+      "video": "https://www.youtube.com/watch?v=pL0_2256dpw",
+      "publishedAt": "2026-09-15T09:00:19.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-y1uGtacwEN4",
+      "title": "Balance Update: “Air Superiority”",
+      "language": "en",
+      "category": "Обновления",
+      "date": "2026-08-20",
+      "video": "https://www.youtube.com/watch?v=y1uGtacwEN4",
+      "publishedAt": "2026-08-20T08:14:14.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-IhYqEQ5y6QE",
+      "title": "Winter Biome Update",
+      "language": "en",
+      "category": "Обновления",
+      "date": "2026-08-17",
+      "video": "https://www.youtube.com/watch?v=IhYqEQ5y6QE",
+      "publishedAt": "2026-08-17T11:16:53.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-fiPavdsSzi4",
+      "title": "New Screen: Faction Selection",
+      "language": "en",
+      "category": "Обновления",
+      "date": "2026-06-11",
+      "video": "https://www.youtube.com/watch?v=fiPavdsSzi4",
+      "publishedAt": "2026-06-11T13:04:11.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "language": "en",
+      "id": "video-B8gjontii_s-en-updates",
+      "title": "Balance Changes for Support Heroes: Beholder and Wasp!",
+      "category": "Обновления",
+      "date": "2025-09-04",
+      "video": "https://www.youtube.com/watch?v=B8gjontii_s",
+      "publishedAt": "2025-09-04T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-K2E3m6-FPeA",
+      "title": "The Competition System. Get ready!",
+      "language": "en",
+      "category": "Обновления",
+      "date": "2022-11-21",
+      "video": "https://www.youtube.com/watch?v=K2E3m6-FPeA",
+      "publishedAt": "2022-11-21T13:35:18.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-CiLgfDdJuDA",
+      "title": "Update 14.6. Changes in Balance",
+      "language": "en",
+      "category": "Обновления",
+      "date": "2022-05-13",
+      "video": "https://www.youtube.com/watch?v=CiLgfDdJuDA",
+      "publishedAt": "2022-05-13T13:32:18.000Z",
+      "playlistId": "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-57y8NX32mvs",
+      "title": "Event \"Black Friday\"",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2026-11-19",
+      "video": "https://www.youtube.com/watch?v=57y8NX32mvs",
+      "publishedAt": "2026-11-19T08:56:44.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-bYrwEQ_Fr_I",
+      "title": "The \"Weapons of the Future\" Event!",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2026-11-10",
+      "video": "https://www.youtube.com/watch?v=bYrwEQ_Fr_I",
+      "publishedAt": "2026-11-10T08:58:06.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-EV7nE_pBsXk",
+      "title": "Halloween Event",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2026-10-22",
+      "video": "https://www.youtube.com/watch?v=EV7nE_pBsXk",
+      "publishedAt": "2026-10-22T08:55:37.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-LL467HdD9E4",
+      "title": "Gear Games's 20-Year Anniversary is Here",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2026-09-24",
+      "video": "https://www.youtube.com/watch?v=LL467HdD9E4",
+      "publishedAt": "2026-09-24T08:56:48.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-KqK9_-G0jFQ",
+      "title": "Military Academy. Combat Preparation",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2026-08-27",
+      "video": "https://www.youtube.com/watch?v=KqK9_-G0jFQ",
+      "publishedAt": "2026-08-27T08:55:30.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-p2IiyEV1-HQ",
+      "title": "Summer Heat 2026 — The Pressure Is Rising!",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2026-07-23",
+      "video": "https://www.youtube.com/watch?v=p2IiyEV1-HQ",
+      "publishedAt": "2026-07-23T08:58:50.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-hCQm0uFXnjw",
+      "title": "The Syndicate is back! 2026",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2026-06-04",
+      "video": "https://www.youtube.com/watch?v=hCQm0uFXnjw",
+      "publishedAt": "2026-06-04T08:59:03.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-IT5w2Rod1xo",
+      "title": "Summer Heat 2025 — The Pressure Is Rising!",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2025-06-26",
+      "video": "https://www.youtube.com/watch?v=IT5w2Rod1xo",
+      "publishedAt": "2025-06-26T08:56:17.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-y11bWjhlxv0",
+      "title": "The Syndicate is back!",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2025-02-27",
+      "video": "https://www.youtube.com/watch?v=y11bWjhlxv0",
+      "publishedAt": "2025-02-27T08:56:49.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-KqH5PRJRVEs",
+      "title": "Halloween Event",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2024-10-24",
+      "video": "https://www.youtube.com/watch?v=KqH5PRJRVEs",
+      "publishedAt": "2024-10-24T09:00:17.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-EVTX2tOfpPs",
+      "title": "Faction Battle",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2024-09-04",
+      "video": "https://www.youtube.com/watch?v=EVTX2tOfpPs",
+      "publishedAt": "2024-09-04T10:58:36.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-Uhx3ohz0JO4",
+      "title": "Syndicate Code",
+      "language": "en",
+      "category": "Игровые события",
+      "date": "2024-09-04",
+      "video": "https://www.youtube.com/watch?v=Uhx3ohz0JO4",
+      "publishedAt": "2024-09-04T09:00:32.000Z",
+      "playlistId": "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-GVEGO6BnsyE",
+      "title": "Art of War Masters '26 FALL. Best Moments",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-11-17",
+      "video": "https://www.youtube.com/watch?v=GVEGO6BnsyE",
+      "publishedAt": "2026-11-17T15:48:29.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-AjAn1GEEsE4",
+      "title": "ART OF WAR MASTERS '26 FALL! FINALS",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-11-15",
+      "video": "https://www.youtube.com/watch?v=AjAn1GEEsE4",
+      "publishedAt": "2026-11-15T14:51:22.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-xwACAnh1BzU",
+      "title": "ART OF WAR MASTERS '26 FALL! DAY 1",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-11-14",
+      "video": "https://www.youtube.com/watch?v=xwACAnh1BzU",
+      "publishedAt": "2026-11-14T15:33:37.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-GL7qjRD0V0M",
+      "title": "Art of War Masters '26 SUMMER. Best Moments",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-09-01",
+      "video": "https://www.youtube.com/watch?v=GL7qjRD0V0M",
+      "publishedAt": "2026-09-01T12:45:01.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-0M8H5xdURVs",
+      "title": "ART OF WAR MASTERS '26 SUMMER! FINALS",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-08-30",
+      "video": "https://www.youtube.com/watch?v=0M8H5xdURVs",
+      "publishedAt": "2026-08-30T14:13:04.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-1bkUE305jWg",
+      "title": "ART OF WAR MASTERS '26 SUMMER! DAY 1",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-08-29",
+      "video": "https://www.youtube.com/watch?v=1bkUE305jWg",
+      "publishedAt": "2026-08-29T16:57:14.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "language": "en",
+      "id": "video-JQhozYFyWSY-en-masters",
+      "title": "Art of War Masters '26 SPRING. Best Moments",
+      "category": "Art of War Masters",
+      "date": "2026-05-18",
+      "video": "https://www.youtube.com/watch?v=JQhozYFyWSY",
+      "publishedAt": "2026-05-18T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-fMYGjFt-D1U",
+      "title": "ART OF WAR MASTERS '26 SPRING! FINALS",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-05-17",
+      "video": "https://www.youtube.com/watch?v=fMYGjFt-D1U",
+      "publishedAt": "2026-05-17T14:44:34.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-sOKXWZFAXGw",
+      "title": "ART OF WAR MASTERS '26 SPRING! DAY 1",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-05-16",
+      "video": "https://www.youtube.com/watch?v=sOKXWZFAXGw",
+      "publishedAt": "2026-05-16T15:43:39.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "language": "en",
+      "id": "video-dG14Du3mTF8-en-masters",
+      "title": "Art of War Masters '26 WINTER. Best Moments",
+      "category": "Art of War Masters",
+      "date": "2026-02-10",
+      "video": "https://www.youtube.com/watch?v=dG14Du3mTF8",
+      "publishedAt": "2026-02-10T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-Dgs-Ddy0cng",
+      "title": "ART OF WAR MASTERS '26 WINTER! FINALS",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-02-08",
+      "video": "https://www.youtube.com/watch?v=Dgs-Ddy0cng",
+      "publishedAt": "2026-02-08T15:08:51.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-QCx74vMYo8k",
+      "title": "ART OF WAR MASTERS '26 WINTER! DAY 1",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2026-02-07",
+      "video": "https://www.youtube.com/watch?v=QCx74vMYo8k",
+      "publishedAt": "2026-02-07T16:22:30.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "language": "en",
+      "id": "video-ahVLkt8bp0c-en-masters",
+      "title": "Art of War Masters '25 FALL. Best Moments",
+      "category": "Art of War Masters",
+      "date": "2025-10-07",
+      "video": "https://www.youtube.com/watch?v=ahVLkt8bp0c",
+      "publishedAt": "2025-10-07T00:00:00.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-GPdqxM1VN5M",
+      "title": "ART OF WAR MASTERS '25 FALL! FINALS",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2025-10-05",
+      "video": "https://www.youtube.com/watch?v=GPdqxM1VN5M",
+      "publishedAt": "2025-10-05T14:20:06.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-_ema9II4hnA",
+      "title": "ART OF WAR MASTERS '25 FALL! DAY 1",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2025-10-04",
+      "video": "https://www.youtube.com/watch?v=_ema9II4hnA",
+      "publishedAt": "2025-10-04T15:50:28.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-3avqJ3JoFCw",
+      "title": "Art of War Masters '25 Spring. Best Moments",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2025-04-28",
+      "video": "https://www.youtube.com/watch?v=3avqJ3JoFCw",
+      "publishedAt": "2025-04-28T17:57:57.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-DG0SD0c_SDU",
+      "title": "Art of War Masters Tournament! Finals",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2025-04-27",
+      "video": "https://www.youtube.com/watch?v=DG0SD0c_SDU",
+      "publishedAt": "2025-04-27T20:13:35.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
+    },
+    {
+      "typeKey": "video",
+      "id": "video-90tsMNYWjdY",
+      "title": "Art of War Masters Tournament! Day 1",
+      "language": "en",
+      "category": "Art of War Masters",
+      "date": "2025-04-26",
+      "video": "https://www.youtube.com/watch?v=90tsMNYWjdY",
+      "publishedAt": "2025-04-26T14:16:20.000Z",
+      "playlistId": "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR"
     }
   ]
 }

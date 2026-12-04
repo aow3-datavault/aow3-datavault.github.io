@@ -82,14 +82,15 @@ test("community renders only the approved partner channels for each language", a
     "rincks", "gennadiyartofwar3851", "STeeLGRiPSG", "masterskoy", "GANGSTA_ART_OF_WAR_3", "vertekc_top", "borzaow3",
     "blackpirat12", "legendsaow3", "ЛЮТИК_К", "psycho_aow3", "aset-kaz", "lust_warrior", "hypuk_aow3", "Mongol1954",
     "iamdynamitez", "analitik95", "miksonchikaow3", "aminaow3", "Erich-AOW3", "MarikBigaow3",
+    "RENDI_AOW3", "Kinezul", "DankeDirArtofwar3",
   ]);
   const english = renderPartners("en");
   assert.deepEqual(english.map(({ href }) => new URL(href).pathname), [
     "/c/HARartofwar3", "/user/TheUchay19/videos", "/channel/UCPRk49ahBR9enGs8rW9sXxg", "/@y-the-red-kingdom-05",
-    "/@Kinezul", "/@Cocotonaow", "/@Energy_gamingYT", "/@nightsoul55", "/channel/UCY3Jh0RygXicQ-w0q8cl_0A",
+    "/@Cocotonaow", "/@Energy_gamingYT", "/@nightsoul55", "/channel/UCY3Jh0RygXicQ-w0q8cl_0A",
     "/@Aow3.JAGUAR_IR/videos", "/@luna_aow3", "/@eng.mahmoud.aow3", "/@DragonMasterAow3", "/@beast_armaggedon_aow3",
     "/@ZOOMZOOM-ht5nd", "/@demonmexica", "/@MY.HEROS.ARENT.MAX.aow3", "/@bangladesharmyaow3", "/@taptapboi",
-    "/@SKY_ACE_AOW3", "/@attaurr-aow3", "/@RENDI_AOW3", "/@jesusramirez2274", "/@expertaow3",
+    "/@SKY_ACE_AOW3", "/@attaurr-aow3", "/@jesusramirez2274", "/@expertaow3",
   ]);
   for (const { children: [avatar, title] } of [...russian, ...english]) {
     assert.ok(title.textContent.trim());

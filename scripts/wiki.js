@@ -69,7 +69,7 @@ AOW.renderPublishedWikiArticle = () => {
   const publishedWiki = document.querySelector("#published-wiki");
   if (!publishedWiki) return;
   const requestedId = new URLSearchParams(window.location.search).get("id");
-  const id = requestedId?.replace(/^wiki-(ru|en)-faq-/, `wiki-${AOW.language}-faq-`);
+  const id = requestedId?.replace(/^wiki-(ru|en)-/, `wiki-${AOW.language}-`);
   const item = AOW.getPublishedWiki().find((entry) => entry.id === id);
   publishedWiki.innerHTML = item
     ? `<article class="news-article"><div class="article-meta">${AOW.escapeHtml(AOW.wikiCategoryTitle(AOW.wikiCategoryKey(item.category)))}</div><h1>${AOW.escapeHtml(item.title)}</h1>${item.lead ? `<p class="article-lead">${AOW.escapeHtml(item.lead)}</p>` : ""}${item.image ? `<img class="article-hero-image" src="${AOW.escapeHtml(AOW.articleImageUrl(item.image))}" alt="" />` : ""}<section><div>${AOW.markdown(String(item.body || ""))}</div></section></article>`

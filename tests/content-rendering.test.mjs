@@ -56,6 +56,24 @@ test("English Wiki FAQ mirrors the Russian questions and uses official EN downlo
   }
 });
 
+test("English Wiki guides mirror the Russian categories and link to their sources", () => {
+  const english = content.wiki.filter(({ id }) => /^wiki-en-[cd]\d+$/.test(id));
+  const russian = content.wiki.filter(({ id, category }) => /^wiki-ru-[cd]\d+$/.test(id) &&
+    ["Основы игры", "Интересные статьи"].includes(category));
+  assert.equal(english.length, 18);
+  assert.equal(english.filter(({ category }) => category === "Интересные статьи").length, 2);
+  assert.deepEqual(english.map(({ id, category }) => [id, category]),
+    russian.map(({ id, category }) => [id.replace("wiki-ru-", "wiki-en-"), category]));
+  for (const { id, title, lead, language, body } of english) {
+    assert.equal(language, "en");
+    assert.ok(title && lead && body);
+    assert.doesNotMatch(`${title}\n${lead}\n${body}`, /\p{Script=Cyrillic}/u);
+    assert.match(body, id.startsWith("wiki-en-c")
+      ? /\]\(https:\/\/www\.facebook\.com\/aow3rts\/posts\/\d+\/\)/
+      : /\]\(https:\/\/docs\.google\.com\/document\/d\//);
+  }
+});
+
 test("removes the obsolete training-lobby Wiki article", () => {
   assert.equal(content.wiki.some((item) => item.id === "wiki-ru-c059"), false);
 });
@@ -115,6 +133,14 @@ test("hidden Wiki articles remain in storage but are excluded from public views"
     assert.doesNotMatch(wikiPage, new RegExp(`data-(tab|panel)="${category}"`));
   }
   assert.ok(visible.some((item) => item.id === "wiki-ru-c075"));
+  context.AOW.language = "en";
+  const english = context.AOW.getPublishedWiki();
+  for (const id of ["wiki-en-d01", "wiki-en-d04"]) {
+    assert.ok(raw.find((item) => item.id === id)?.body);
+    assert.ok(!english.some((item) => item.id === id));
+  }
+  assert.equal(english.filter((item) => /^wiki-en-[cd]\d+$/.test(item.id)).length, 16);
+  assert.ok(english.every((item) => item.language === "en"));
 });
 
 for (const renderer of ["wiki", "news", "lore"]) {

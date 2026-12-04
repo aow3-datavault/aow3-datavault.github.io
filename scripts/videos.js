@@ -5,6 +5,12 @@ const russianVideoPlaylists = {
   trailers: "PLj8zm_UB5g_BGShZYq5-NjcF07CeENZvy",
   masters: "PLj8zm_UB5g_CfwV6wh6b_0beseo9pG6B5",
 };
+const englishVideoPlaylists = {
+  guides: "PLV6VtM_2dBXB_RpOMYOHUagWvHWZb-LUg",
+  updates: "PLV6VtM_2dBXAiX21rwmtv-uMuZqya3c9A",
+  trailers: "PLV6VtM_2dBXCKL9tyNjv6EgvWXKD4HdbR",
+  masters: "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR",
+};
 const videoCategoryKeys = ["guides", "tournaments", "updates", "trailers", "developers", "masters"];
 
 const getYoutubeId = (value) => {
@@ -23,8 +29,8 @@ const initializeVideoCatalog = () => {
     const category = AOW.categoryKey(item.category);
     const youtubeId = getYoutubeId(item.video);
     if (!videoCategoryKeys.includes(category) || !youtubeId) return;
-    const playlist = russianVideoPlaylists[category];
-    if (russian && ((category === "guides" && youtubeId === "1fTAc2w6eWI") || (playlist && item.playlistId !== playlist))) return;
+    const playlist = (russian ? russianVideoPlaylists : englishVideoPlaylists)[category];
+    if ((playlist && item.playlistId !== playlist) || (russian && category === "guides" && youtubeId === "1fTAc2w6eWI")) return;
     videoData[category].items.push({ ...item, youtubeId, publishedAt: Date.parse(item.publishedAt || item.date) || 0 });
   });
   Object.values(videoData).forEach(({ items }) => items.sort((a, b) => b.publishedAt - a.publishedAt));

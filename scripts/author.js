@@ -80,7 +80,7 @@ if (loginPanel && editorPanel) {
       news: ["Обновления", "События", "Турниры", "Оффлайн"],
       lore: ["Досье персонажей", "История мира", "Рассказы"],
       video: contentLanguage.value === "en"
-        ? ["Обучающие", "Соревнования", "Обновления", "Игровые события", "Ответы разработчиков", "Art of War Masters"]
+        ? ["Соревнования", "Ответы разработчиков"]
         : ["Обучающие", "Соревнования", "Ответы разработчиков"]
     };
     const articleFields = ["news", "wiki", "lore"].includes(type) ? '<label><span>Краткое описание</span><input id="content-lead" type="text" maxlength="300" placeholder="Короткое описание материала" /></label><label><span>Изображение</span><input id="content-image-current" type="text" readonly /><input id="content-image" type="file" accept="image/png,image/jpeg,image/webp" /><button class="small-button" id="remove-image" type="button">Убрать изображение</button></label>' : "";
