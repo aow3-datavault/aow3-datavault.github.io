@@ -48,7 +48,8 @@ test("English Wiki FAQ mirrors the Russian questions and uses official EN downlo
   const html = context.AOW.markdown(download.body);
   assert.deepEqual([...html.matchAll(/<li><a href="[^" ]+"[^>]*><img src="https:\/\/aow3\.gear-games\.com\/images\/basic\/([^" ]+\.png)"/g)].map(([, badge]) => badge),
     ["app_store.png", "google_play.png", "apk.png", "apkbeta.png", "app_gallery.png"]);
-  assert.doesNotMatch(english.map(({ title, body }) => `${title}\n${body}`).join("\n"), /Telegram|t\.me\//i);
+  assert.doesNotMatch(english.map(({ title, lead, body }) => `${title}\n${lead || ""}\n${body}`).join("\n"),
+    /Telegram|t\.me\/|VKontakte|vk\.(?:com|cc)\/|ВКонтакте/i);
   const facebookArticles = english.filter(({ body }) => body.includes("Facebook"));
   assert.equal(facebookArticles.length, 4);
   for (const { body } of facebookArticles) {
@@ -56,7 +57,7 @@ test("English Wiki FAQ mirrors the Russian questions and uses official EN downlo
   }
 });
 
-test("English Wiki guides mirror the Russian categories and link to their sources", () => {
+test("English Wiki guides mirror the Russian categories without Facebook source credits", () => {
   const english = content.wiki.filter(({ id }) => /^wiki-en-[cd]\d+$/.test(id));
   const russian = content.wiki.filter(({ id, category }) => /^wiki-ru-[cd]\d+$/.test(id) &&
     ["Основы игры", "Интересные статьи"].includes(category));
@@ -68,10 +69,14 @@ test("English Wiki guides mirror the Russian categories and link to their source
     assert.equal(language, "en");
     assert.ok(title && lead && body);
     assert.doesNotMatch(`${title}\n${lead}\n${body}`, /\p{Script=Cyrillic}/u);
-    assert.match(body, id.startsWith("wiki-en-c")
-      ? /\]\(https:\/\/www\.facebook\.com\/aow3rts\/posts\/\d+\/\)/
-      : /\]\(https:\/\/docs\.google\.com\/document\/d\//);
+    if (id.startsWith("wiki-en-d")) assert.match(body, /\]\(https:\/\/docs\.google\.com\/document\/d\//);
   }
+  for (const { body } of [...content.wiki, ...content.lore, ...content.news].filter(({ language }) => language === "en")) {
+    assert.doesNotMatch(body || "", /Official English Facebook post|facebook\.com\/aow3rts\/posts\//i);
+  }
+  assert.match(english.find(({ id }) => id === "wiki-en-c075").body, /youtube\.com\/watch\?v=Oin_Kjp1JZo/);
+  assert.match(english.find(({ id }) => id === "wiki-en-c105").body, /youtube\.com\/watch\?v=pL0_2256dpw/);
+  assert.match(english.find(({ id }) => id === "wiki-en-c103").body, /aow3-datavault\.github\.io\/slang-glossary\//);
 });
 
 test("removes the obsolete training-lobby Wiki article", () => {
@@ -121,9 +126,16 @@ test("hidden Wiki articles remain in storage but are excluded from public views"
   await context.AOW.readyPublishedContent;
   const raw = context.AOW.getPublishedRawList("wiki");
   const visible = context.AOW.getPublishedWiki();
-  for (const id of ["wiki-ru-d01", "wiki-ru-d04"]) {
-    assert.ok(raw.find((item) => item.id === id)?.body);
-    assert.ok(!visible.some((item) => item.id === id));
+  for (const language of ["ru", "en"]) {
+    context.AOW.language = language;
+    const articles = context.AOW.getPublishedWiki();
+    for (const suffix of ["d01", "d04", "c080", "c110"]) {
+      const id = `wiki-${language}-${suffix}`;
+      assert.ok(raw.find((item) => item.id === id)?.body);
+      assert.ok(!articles.some((item) => item.id === id));
+    }
+    assert.ok(articles.some((item) => item.id === `wiki-${language}-faq-save-progress`));
+    assert.equal(articles.filter((item) => /^wiki-(ru|en)-[cd]\d+$/.test(item.id)).length, 14);
   }
   const wikiPage = await readFile(new URL("wiki.html", root), "utf8");
   for (const category of ["modifications", "competitions"]) {
@@ -133,14 +145,6 @@ test("hidden Wiki articles remain in storage but are excluded from public views"
     assert.doesNotMatch(wikiPage, new RegExp(`data-(tab|panel)="${category}"`));
   }
   assert.ok(visible.some((item) => item.id === "wiki-ru-c075"));
-  context.AOW.language = "en";
-  const english = context.AOW.getPublishedWiki();
-  for (const id of ["wiki-en-d01", "wiki-en-d04"]) {
-    assert.ok(raw.find((item) => item.id === id)?.body);
-    assert.ok(!english.some((item) => item.id === id));
-  }
-  assert.equal(english.filter((item) => /^wiki-en-[cd]\d+$/.test(item.id)).length, 16);
-  assert.ok(english.every((item) => item.language === "en"));
 });
 
 for (const renderer of ["wiki", "news", "lore"]) {

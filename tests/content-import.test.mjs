@@ -106,6 +106,21 @@ test("lore heroes have individual square WebP portraits", async () => {
   }
 });
 
+test("English hero articles preserve Russian hero order, portraits, and references", () => {
+  const heroes = content.lore.filter((item) => item.category === "Герои");
+  const russian = heroes.filter((item) => item.language === "ru");
+  const english = heroes.filter((item) => item.language === "en");
+  assert.equal(english.length, 12);
+  assert.deepEqual(english.map(({ id, image, date }) => [id, image, date]),
+    russian.map(({ id, image, date }) => [`${id}-en`, image, date]));
+  for (const [index, { title, lead, body }] of english.entries()) {
+    assert.ok(title && lead && body);
+    assert.doesNotMatch(`${title}\n${lead}\n${body}`, /\p{Script=Cyrillic}/u);
+    const links = (text) => text.match(/https?:\/\/[^)\s]+/g) || [];
+    assert.deepEqual(links(body), links(russian[index].body));
+  }
+});
+
 test("excludes the Android payment guide and audited livestreams from the manual catalog", () => {
   const ids = content.video.filter((item) => !item.playlistId).map((item) => youtubeId(item.video));
   assert.ok(!content.video.some((item) => item.language !== "en" && item.category === "Обучающие" && youtubeId(item.video) === "1fTAc2w6eWI"));

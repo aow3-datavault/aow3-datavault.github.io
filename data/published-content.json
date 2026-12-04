@@ -24,7 +24,7 @@
       "title": "My device is not supported. How can I update the game?",
       "category": "Установка и обновление игры",
       "language": "en",
-      "body": "If Google Play says your device is not supported, Google cannot guarantee that the game will run correctly on your phone or tablet. You can try installing the game using an official link from [Facebook](https://www.facebook.com/aow3rts/) or [VKontakte](https://vk.com/aow3rts). If Android asks for permission to install from an external source, grant it only to install the official APK."
+      "body": "If Google Play says your device is not supported, Google cannot guarantee that the game will run correctly on your phone or tablet. You can try installing the game using an official link from [Facebook](https://www.facebook.com/aow3rts/). If Android asks for permission to install from an external source, grant it only to install the official APK."
     },
     {
       "typeKey": "wiki",
@@ -32,7 +32,7 @@
       "title": "When will the game be updated and what will be new?",
       "category": "Установка и обновление игры",
       "language": "en",
-      "body": "We do not announce release dates or changes in advance. Follow us on [Facebook](https://www.facebook.com/aow3rts/) and [VKontakte](https://vk.com/aow3rts) for the latest game news. To download updates automatically, enable auto-update on the game's Google Play page."
+      "body": "We do not announce release dates or changes in advance. Follow us on [Facebook](https://www.facebook.com/aow3rts/) for the latest game news. To download updates automatically, enable auto-update on the game's Google Play page."
     },
     {
       "typeKey": "wiki",
@@ -56,7 +56,7 @@
       "title": "How can I go back to a previous version or build?",
       "category": "Установка и обновление игры",
       "language": "en",
-      "body": "New versions fix bugs and improve performance. Once a new version is released, you can no longer sign in with an older one. If the new version will not start, describe the issue in detail and contact us on [Facebook](https://www.facebook.com/aow3rts/), [VKontakte](https://vk.com/aow3rts) or by email at info@gear-games.com."
+      "body": "New versions fix bugs and improve performance. Once a new version is released, you can no longer sign in with an older one. If the new version will not start, describe the issue in detail and contact us on [Facebook](https://www.facebook.com/aow3rts/) or by email at info@gear-games.com."
     },
     {
       "typeKey": "wiki",
@@ -93,10 +93,10 @@
     {
       "typeKey": "wiki",
       "id": "wiki-en-faq-social-account",
-      "title": "Can I link my game progress to Facebook or VKontakte?",
+      "title": "Can I link my game progress to Facebook?",
       "category": "Авторизация",
       "language": "en",
-      "body": "No. You can only link your progress to Google Play Games on Android or Game Center on iOS. Linking to a phone number, [Facebook](https://www.facebook.com/aow3rts/), VKontakte or any other social network is not supported."
+      "body": "No. You can only link your progress to Google Play Games on Android or Game Center on iOS. Linking to a phone number or a social network like [Facebook](https://www.facebook.com/aow3rts/) is not supported."
     },
     {
       "typeKey": "wiki",
@@ -304,7 +304,7 @@
       "date": "2026-07-01",
       "language": "en",
       "lead": "Play through the Campaign to discover the story and learn how the factions play.",
-      "body": "## Campaign and Career\n\nThe Campaign follows the Confederation and the Resistance through a series of story missions. Since the September 2026 Career update, units and buildings unlock through Career milestones rather than by completing particular Campaign missions. You can earn Stars toward Career progress in the Campaign or in PvP.\n\n## Missions and difficulty\n\nThe July 2026 overview lists 50 Campaign missions per faction. It also describes a Hard mode reward of 500 Golden Credits for earning three stars in every mission on that difficulty. Check the Campaign screen for the current reward.\n\nIf a mission is giving you trouble, try coming back after upgrading your units or buildings. Campaign missions use your current upgrades, but the mission difficulty does not increase with your rank.\n\n**Sources:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1487843770024417/) and [Career update](https://www.youtube.com/watch?v=pL0_2256dpw)."
+      "body": "## Campaign and Career\n\nThe Campaign follows the Confederation and the Resistance through a series of story missions. Since the September 2026 Career update, units and buildings unlock through Career milestones rather than by completing particular Campaign missions. You can earn Stars toward Career progress in the Campaign or in PvP.\n\n## Missions and difficulty\n\nThe July 2026 overview lists 50 Campaign missions per faction. It also describes a Hard mode reward of 500 Golden Credits for earning three stars in every mission on that difficulty. Check the Campaign screen for the current reward.\n\nIf a mission is giving you trouble, try coming back after upgrading your units or buildings. Campaign missions use your current upgrades, but the mission difficulty does not increase with your rank.\n\n[Watch the Career update](https://www.youtube.com/watch?v=pL0_2256dpw)."
     },
     {
       "typeKey": "wiki",
@@ -314,7 +314,7 @@
       "date": "2025-03-12",
       "language": "en",
       "lead": "Watch training battles live without fog of war.",
-      "body": "## Set up a battle with spectators\n\n- Create a **Training Lobby**.\n- Invite friends or clanmates.\n- Choose the game mode and map.\n- Assign players and spectators to their slots.\n\nOnly the lobby leader can add or remove spectators. The spectator list is on the right side of the lobby. Spectator features do not require a separate purchase, and battles you spectate do not appear in your battle history.\n\n## Watch the battle\n\nEach player panel shows their team number, name, base and army color, resources, energy, Command Points, and active boost. It also shows the faction's color and icon. Tap a panel to jump to that player's base.\n\nThe visibility button on the bottom panel cycles through three views: hide the player panels, hide the entire interface, then bring everything back.\n\n## Battle replays\n\nBattle replays also show player stats. Tap the speed control repeatedly to cycle through playback speeds.\n\n**Sources:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1087907823351349/) and [Spectator Mode video guide](https://www.youtube.com/watch?v=Oin_Kjp1JZo)."
+      "body": "## Set up a battle with spectators\n\n- Create a **Training Lobby**.\n- Invite friends or clanmates.\n- Choose the game mode and map.\n- Assign players and spectators to their slots.\n\nOnly the lobby leader can add or remove spectators. The spectator list is on the right side of the lobby. Spectator features do not require a separate purchase, and battles you spectate do not appear in your battle history.\n\n## Watch the battle\n\nEach player panel shows their team number, name, base and army color, resources, energy, Command Points, and active boost. It also shows the faction's color and icon. Tap a panel to jump to that player's base.\n\nThe visibility button on the bottom panel cycles through three views: hide the player panels, hide the entire interface, then bring everything back.\n\n## Battle replays\n\nBattle replays also show player stats. Tap the speed control repeatedly to cycle through playback speeds.\n\n[Watch the Spectator Mode video guide](https://www.youtube.com/watch?v=Oin_Kjp1JZo)."
     },
     {
       "typeKey": "wiki",
@@ -344,7 +344,7 @@
       "date": "2025-06-09",
       "language": "en",
       "lead": "Link your game account before changing devices or reinstalling the game.",
-      "body": "## Link your account\n\nUse **Google Play Games** on Android or **Game Center** on iOS. Sign in to the appropriate service on your device. Then open the game, tap the gear icon in the upper-right corner, and select **Settings**. Tap **Sign In** on the right and follow the prompts to link your account. Return to Settings to check that the right-hand panel shows your linked profile.\n\n## Restore your account\n\nAfter installing the game, tap **Restore Account** in the upper-right corner of the faction selection screen. Use the same Google Play Games or Game Center profile you originally linked.\n\nThis option only works for a previously linked account on the same operating system: Android to Android or iOS to iOS. If restoration fails, contact **Chat > Support** in the game. An account deleted with **Reset** cannot be restored.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1160363599439104/)."
+      "body": "## Link your account\n\nUse **Google Play Games** on Android or **Game Center** on iOS. Sign in to the appropriate service on your device. Then open the game, tap the gear icon in the upper-right corner, and select **Settings**. Tap **Sign In** on the right and follow the prompts to link your account. Return to Settings to check that the right-hand panel shows your linked profile.\n\n## Restore your account\n\nAfter installing the game, tap **Restore Account** in the upper-right corner of the faction selection screen. Use the same Google Play Games or Game Center profile you originally linked.\n\nThis option only works for a previously linked account on the same operating system: Android to Android or iOS to iOS. If restoration fails, contact **Chat > Support** in the game. An account deleted with **Reset** cannot be restored."
     },
     {
       "typeKey": "wiki",
@@ -354,7 +354,7 @@
       "date": "2025-04-05",
       "language": "en",
       "lead": "Protect your login and recognize fake recovery offers.",
-      "body": "## Keep your login private\n\nDo not lend your account to anyone, even a friend or clanmate offering to earn Credits or win a tournament medal. The [Gear Games End User License Agreement](https://gear-games.com/eula/?l=en) prohibits transferring access or using another player's account, even with their permission. This can lead to an account block.\n\n## Secure your sign-in\n\n- Use a strong, unique password for the Google or Apple account you use with Google Play Games or Game Center.\n- Keep your recovery details, such as a backup email address and phone number, up to date.\n- Turn on [Google 2-Step Verification](https://support.google.com/accounts/answer/185839?hl=en) or [Apple two-factor authentication](https://support.apple.com/en-us/102660). This protects your account even if someone learns your password.\n\n## Recognize scams\n\nDo not share your login for free Golden Credits, discounted packs, or a tournament win. Treat offers to restore or unblock an account for a fee as scams. Use official Support if you need help.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1108938774581587/)."
+      "body": "## Keep your login private\n\nDo not lend your account to anyone, even a friend or clanmate offering to earn Credits or win a tournament medal. The [Gear Games End User License Agreement](https://gear-games.com/eula/?l=en) prohibits transferring access or using another player's account, even with their permission. This can lead to an account block.\n\n## Secure your sign-in\n\n- Use a strong, unique password for the Google or Apple account you use with Google Play Games or Game Center.\n- Keep your recovery details, such as a backup email address and phone number, up to date.\n- Turn on [Google 2-Step Verification](https://support.google.com/accounts/answer/185839?hl=en) or [Apple two-factor authentication](https://support.apple.com/en-us/102660). This protects your account even if someone learns your password.\n\n## Recognize scams\n\nDo not share your login for free Golden Credits, discounted packs, or a tournament win. Treat offers to restore or unblock an account for a fee as scams. Use official Support if you need help."
     },
     {
       "typeKey": "wiki",
@@ -364,7 +364,7 @@
       "date": "2023-09-28",
       "language": "en",
       "lead": "Where to contact Support and what to include in a request.",
-      "body": "## Where to write\n\nThe same Support team handles in-game messages and requests through official social channels. Choose one channel rather than sending the same request to several.\n\n- For payment questions, use **Chat > Support** in the game so the team can check your account directly.\n- For a bug that's easier to show than describe, an official social channel may make it easier to attach screenshots or video.\n- Find contact details under **Settings > About the Game**.\n\n## What to include\n\nSend one message with your in-game nickname, when the issue happened, what you were doing, and what went wrong. Include any error message and attach a screenshot or video if you can.\n\nRequests are handled in queue order. Wait for a reply before sending a follow-up: a new message can move your request to the back of the queue.\n\n**Sources:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/729847585824043/) and [Contacting Support follow-up](https://www.facebook.com/aow3rts/posts/1121661353309329/)."
+      "body": "## Where to write\n\nThe same Support team handles in-game messages and requests through official social channels. Choose one channel rather than sending the same request to several.\n\n- For payment questions, use **Chat > Support** in the game so the team can check your account directly.\n- For a bug that's easier to show than describe, an official social channel may make it easier to attach screenshots or video.\n- Find contact details under **Settings > About the Game**.\n\n## What to include\n\nSend one message with your in-game nickname, when the issue happened, what you were doing, and what went wrong. Include any error message and attach a screenshot or video if you can.\n\nRequests are handled in queue order. Wait for a reply before sending a follow-up: a new message can move your request to the back of the queue."
     },
     {
       "typeKey": "wiki",
@@ -374,7 +374,7 @@
       "date": "2026-06-23",
       "language": "en",
       "lead": "Look up the unit nicknames and abbreviations English-speaking players use in chat and guides.",
-      "body": "A teammate calling for a **rush** wants a fast attack early in the battle. **SC** is a **Supply Center**, and **GG** means **good game**. Players also shorten unit names: **Dillo** means **Armadillo**, **Porc** means **Porcupine**, and **Dfly** means **Dragonfly**.\n\nThe [English Art of War 3 Gaming Slang Glossary](https://aow3-datavault.github.io/slang-glossary/) has the full list, including unit combinations, game modes, shorthand for resources, and other terms used by the community.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1480682317407229/)."
+      "body": "A teammate calling for a **rush** wants a fast attack early in the battle. **SC** is a **Supply Center**, and **GG** means **good game**. Players also shorten unit names: **Dillo** means **Armadillo**, **Porc** means **Porcupine**, and **Dfly** means **Dragonfly**.\n\nThe [English Art of War 3 Gaming Slang Glossary](https://aow3-datavault.github.io/slang-glossary/) has the full list, including unit combinations, game modes, shorthand for resources, and other terms used by the community."
     },
     {
       "typeKey": "wiki",
@@ -384,7 +384,7 @@
       "date": "2025-03-15",
       "language": "en",
       "lead": "Where to get promo codes, how to redeem them, and why some stop working.",
-      "body": "A promo code is a string of characters you can redeem for an in-game reward. Open the game, tap the gear icon in the upper-right corner, choose **Promo Code**, and enter the code.\n\n## Where to get codes\n\nLook for codes on the official [Facebook page](https://www.facebook.com/aow3rts/), [Discord server](https://discord.gg/artofwar3), and during developer livestreams on [YouTube](https://www.youtube.com/@AOW3RTS). Check the announcement: some livestream codes are only valid during the broadcast.\n\n## Types of codes\n\n- **Activation-limited:** A limited number of players can redeem the code. For example, a code with five activations stops working after five redemptions.\n- **Time-limited:** Redeem the code during the stated window.\n- **Permanent:** No expiration date or limit on the total number of redemptions.\n\nYou can redeem each code once, on only one faction profile. If you use two game accounts on the same device, only one can redeem that code. Promo codes are not sold.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1090367976438667/)."
+      "body": "A promo code is a string of characters you can redeem for an in-game reward. Open the game, tap the gear icon in the upper-right corner, choose **Promo Code**, and enter the code.\n\n## Where to get codes\n\nLook for codes on the official [Facebook page](https://www.facebook.com/aow3rts/), [Discord server](https://discord.gg/artofwar3), and during developer livestreams on [YouTube](https://www.youtube.com/@AOW3RTS). Check the announcement: some livestream codes are only valid during the broadcast.\n\n## Types of codes\n\n- **Activation-limited:** A limited number of players can redeem the code. For example, a code with five activations stops working after five redemptions.\n- **Time-limited:** Redeem the code during the stated window.\n- **Permanent:** No expiration date or limit on the total number of redemptions.\n\nYou can redeem each code once, on only one faction profile. If you use two game accounts on the same device, only one can redeem that code. Promo codes are not sold."
     },
     {
       "typeKey": "wiki",
@@ -394,7 +394,7 @@
       "date": "2023-11-13",
       "language": "en",
       "lead": "Use keys to replace rewards or swap a contract for a different task.",
-      "body": "## Reroll rewards\n\nUse Reroll Keys to replace rewards from free and ad crates, personal and clan supplies, or competition reward tracks. A reroll replaces the original rewards with a random set of the same quality. The original set is no longer available, and you are not guaranteed the item you want.\n\nThe November 2023 guide describes a limit of three rerolls per reward, with successive rerolls costing more keys. Check the in-game prompt before you spend them.\n\n## Replace contracts\n\nSwapping a contract can save time if the objective calls for a unit you rarely use. For example, if you have to destroy four Zeuses with Dragonflies but haven't upgraded your Dragonflies, you can replace that contract with one you can finish more easily.\n\nThese keys are also listed as **Replacement Keys** in the Black Market.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/757638969711571/)."
+      "body": "## Reroll rewards\n\nUse Reroll Keys to replace rewards from free and ad crates, personal and clan supplies, or competition reward tracks. A reroll replaces the original rewards with a random set of the same quality. The original set is no longer available, and you are not guaranteed the item you want.\n\nThe November 2023 guide describes a limit of three rerolls per reward, with successive rerolls costing more keys. Check the in-game prompt before you spend them.\n\n## Replace contracts\n\nSwapping a contract can save time if the objective calls for a unit you rarely use. For example, if you have to destroy four Zeuses with Dragonflies but haven't upgraded your Dragonflies, you can replace that contract with one you can finish more easily.\n\nThese keys are also listed as **Replacement Keys** in the Black Market."
     },
     {
       "typeKey": "wiki",
@@ -404,7 +404,7 @@
       "date": "2025-11-17",
       "language": "en",
       "lead": "Earn Credits through battles, contracts, supplies, and daily rewards.",
-      "body": "## Regular sources of Credits\n\n- Claim your first-victory bonus and complete contracts. Use the ad option when a contract offers it.\n- Play Tournaments to earn battle rewards and advance along the reward track. The November 2025 guide describes a Tournament win as paying roughly three times the usual victory reward.\n- Claim personal and clan supplies, daily login rewards, and the free and ad crates in the Shop.\n- Look for additional Credits through Token containers, the Clan Treasury, events, and official promo codes. Open tests can also offer rewards when the announcement says so. You can exchange Golden Credits for regular Credits in the Shop.\n\n## What increases a battle payout?\n\nWin rate, Clan Status, active Premium, beating a higher-ranked opponent, battle duration, and in-battle activity can all increase Credits earned from combat. Events can add temporary multipliers. The November 2025 guide gives examples of x1.2 for a win rate above 70%, x1.05 to x1.2 for clan status, x1.5 with Premium, and x1.1 for defeating an opponent one rank higher. The Starter Pack doubles the win-rate bonus, not the whole payout.\n\nBattle multipliers do not apply to the separate first-victory bonus. Some packs and Premium can raise that bonus directly. Commander Skills can reduce the wait between free crates or improve rewards from victories, contracts, crates, and the first victory of the day. Check the current skill and Shop descriptions for exact values.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1296881445787318/)."
+      "body": "## Regular sources of Credits\n\n- Claim your first-victory bonus and complete contracts. Use the ad option when a contract offers it.\n- Play Tournaments to earn battle rewards and advance along the reward track. The November 2025 guide describes a Tournament win as paying roughly three times the usual victory reward.\n- Claim personal and clan supplies, daily login rewards, and the free and ad crates in the Shop.\n- Look for additional Credits through Token containers, the Clan Treasury, events, and official promo codes. Open tests can also offer rewards when the announcement says so. You can exchange Golden Credits for regular Credits in the Shop.\n\n## What increases a battle payout?\n\nWin rate, Clan Status, active Premium, beating a higher-ranked opponent, battle duration, and in-battle activity can all increase Credits earned from combat. Events can add temporary multipliers. The November 2025 guide gives examples of x1.2 for a win rate above 70%, x1.05 to x1.2 for clan status, x1.5 with Premium, and x1.1 for defeating an opponent one rank higher. The Starter Pack doubles the win-rate bonus, not the whole payout.\n\nBattle multipliers do not apply to the separate first-victory bonus. Some packs and Premium can raise that bonus directly. Commander Skills can reduce the wait between free crates or improve rewards from victories, contracts, crates, and the first victory of the day. Check the current skill and Shop descriptions for exact values."
     },
     {
       "typeKey": "wiki",
@@ -414,7 +414,7 @@
       "date": "2026-12-03",
       "language": "en",
       "lead": "Find specific upgrade resources instead of waiting for a special offer.",
-      "body": "The **Black Market** is a section of the Shop where you can buy specific resources, such as the last few Skill Cards or Hero Blueprints you need for an upgrade.\n\n## What you can buy\n\n- Skill Cards\n- Hero Blueprints\n- Speed-ups\n- Replacement Keys\n- Uranum Batteries\n\nHero Blueprints appear after you complete the Hero tutorial mission. The December 2026 update added Blueprints for Boreas and Scorpion. The Black Market refreshes every 24 hours, and each item can be purchased up to five times per day.\n\n**Source:** [Updated official English Facebook post](https://www.facebook.com/aow3rts/posts/1639696851505774/)."
+      "body": "The **Black Market** is a section of the Shop where you can buy specific resources, such as the last few Skill Cards or Hero Blueprints you need for an upgrade.\n\n## What you can buy\n\n- Skill Cards\n- Hero Blueprints\n- Speed-ups\n- Replacement Keys\n- Uranum Batteries\n\nHero Blueprints appear after you complete the Hero tutorial mission. The December 2026 update added Blueprints for Boreas and Scorpion. The Black Market refreshes every 24 hours, and each item can be purchased up to five times per day."
     },
     {
       "typeKey": "wiki",
@@ -424,7 +424,7 @@
       "date": "2026-06-30",
       "language": "en",
       "lead": "What Premium adds to daily rewards, battle payouts, replays, and upgrades.",
-      "body": "## Rewards and benefits\n\n- **Daily rewards:** Claim both the standard and Premium tracks, which can include Tokens, Skill Cards, and Hero Blueprints.\n- **Credits:** Earn 50% more Credits from eligible battles and 2,000 extra Credits for your first victory of the day.\n- **Ads:** Claim eligible ad rewards without watching the ads. The usual claim limits still apply.\n- **Upgrades:** Finish a unit or building upgrade for free once it has 30 minutes or less left.\n- **Competitions:** Increase your pass limit from 10 to 14.\n- **Contracts:** Get an additional Premium Contract for Credits, Golden Credits, and competition passes. Some events add a separate Premium Contract.\n- **Replays:** Turn off fog of war to see the entire battlefield.\n\n## Premium settings\n\nTap the Premium icon next to your league in the main menu. You can choose whether to display your Premium status and avatar frame, preview the opponent before battle, or apply the five extra Stars for a victory. Check the Premium screen for the current benefits and limits.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1486885586786902/)."
+      "body": "## Rewards and benefits\n\n- **Daily rewards:** Claim both the standard and Premium tracks, which can include Tokens, Skill Cards, and Hero Blueprints.\n- **Credits:** Earn 50% more Credits from eligible battles and 2,000 extra Credits for your first victory of the day.\n- **Ads:** Claim eligible ad rewards without watching the ads. The usual claim limits still apply.\n- **Upgrades:** Finish a unit or building upgrade for free once it has 30 minutes or less left.\n- **Competitions:** Increase your pass limit from 10 to 14.\n- **Contracts:** Get an additional Premium Contract for Credits, Golden Credits, and competition passes. Some events add a separate Premium Contract.\n- **Replays:** Turn off fog of war to see the entire battlefield.\n\n## Premium settings\n\nTap the Premium icon next to your league in the main menu. You can choose whether to display your Premium status and avatar frame, preview the opponent before battle, or apply the five extra Stars for a victory. Check the Premium screen for the current benefits and limits."
     },
     {
       "typeKey": "wiki",
@@ -444,7 +444,7 @@
       "date": "2026-04-18",
       "language": "en",
       "lead": "Scout early, recognize mass helicopter production, and choose the right anti-air counters.",
-      "body": "## Scout at two and three minutes\n\nScouting during deployment may not reveal the plan: your opponent needs a level 2 Headquarters before starting mass helicopter production. Scout again around the two- and three-minute marks. Two **Avia Factories** are a warning to prepare your defenses.\n\n## Choose counters for your faction\n\n- **Confederation:** Produce Heavy Assaults and Typhoons.\n- **Resistance:** Produce Armadillos and Porcupines.\n\nIf you're defending your base, place stationary Air Defense on different sides rather than clustering it in one spot. This covers more approaches.\n\n## Use boosts when needed\n\nThe April 2026 guide recommends **Common Defense** or **Air** when you need to limit losses against an opponent with stronger upgrades. Common Defense increases damage dealt by units and buildings, plus building range and armor. The guide describes it as stronger during the first ten minutes. Air increases damage against aircraft, reduces damage taken from them, and extends the range of Typhoons, Porcupines, and stationary Air Defense. Check the in-game boost descriptions for exact values.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/1422156689926459/)."
+      "body": "## Scout at two and three minutes\n\nScouting during deployment may not reveal the plan: your opponent needs a level 2 Headquarters before starting mass helicopter production. Scout again around the two- and three-minute marks. Two **Avia Factories** are a warning to prepare your defenses.\n\n## Choose counters for your faction\n\n- **Confederation:** Produce Heavy Assaults and Typhoons.\n- **Resistance:** Produce Armadillos and Porcupines.\n\nIf you're defending your base, place stationary Air Defense on different sides rather than clustering it in one spot. This covers more approaches.\n\n## Use boosts when needed\n\nThe April 2026 guide recommends **Common Defense** or **Air** when you need to limit losses against an opponent with stronger upgrades. Common Defense increases damage dealt by units and buildings, plus building range and armor. The guide describes it as stronger during the first ten minutes. Air increases damage against aircraft, reduces damage taken from them, and extends the range of Typhoons, Porcupines, and stationary Air Defense. Check the in-game boost descriptions for exact values."
     },
     {
       "typeKey": "wiki",
@@ -454,7 +454,7 @@
       "date": "2024-02-27",
       "language": "en",
       "lead": "Why the developers look beyond the Hall of Fame and how they investigate strong strategies.",
-      "body": "## Faction balance\n\nThe developers aim for the Confederation and the Resistance to each win close to half the battles they play against one another. Analysts use match data from the wider player base rather than relying on the Hall of Fame, which reflects the results of top competitors.\n\nFaction popularity is separate from win rate. In the February 2024 analysis, players chose the Confederation more often, making same-faction matches more likely. The developers reported no clear overall favorite. The Confederation did slightly better in 1v1 outside Star League, while the Resistance won more often in 2v2 and 3v3. Individual maps and formats could still favor one side, such as the Resistance in the naval tournament Searching the Nautilus or the Confederation in Two Citadels. These are historical examples, not current win-rate figures.\n\n## Unit balance\n\nAnalysts look at how often players use a unit and how often the strategies built around it win. For example, the team might review matches where a player produced ten or more Cyclones. If players win often with that strategy, the analysts look for the cause before deciding what to change. The advantage could come from combat stats, cost, or production speed. Ten Cyclones is an example of a filter for analyzing matches, not a balance threshold or production cap.\n\n**Source:** [Official English Facebook post](https://www.facebook.com/aow3rts/posts/823993369742797/)."
+      "body": "## Faction balance\n\nThe developers aim for the Confederation and the Resistance to each win close to half the battles they play against one another. Analysts use match data from the wider player base rather than relying on the Hall of Fame, which reflects the results of top competitors.\n\nFaction popularity is separate from win rate. In the February 2024 analysis, players chose the Confederation more often, making same-faction matches more likely. The developers reported no clear overall favorite. The Confederation did slightly better in 1v1 outside Star League, while the Resistance won more often in 2v2 and 3v3. Individual maps and formats could still favor one side, such as the Resistance in the naval tournament Searching the Nautilus or the Confederation in Two Citadels. These are historical examples, not current win-rate figures.\n\n## Unit balance\n\nAnalysts look at how often players use a unit and how often the strategies built around it win. For example, the team might review matches where a player produced ten or more Cyclones. If players win often with that strategy, the analysts look for the cause before deciding what to change. The advantage could come from combat stats, cost, or production speed. Ten Cyclones is an example of a filter for analyzing matches, not a balance threshold or production cap."
     },
     {
       "typeKey": "wiki",
@@ -1568,6 +1568,158 @@
       "image": "source materials/images/lore/heroes/salamander.webp",
       "video": "",
       "body": "«Саламандра» перемещается по суше и воде и может укрыться под водой после атаки. Для ударов по ключевым целям она применяет самонаводящуюся ракету, а при критическом повреждении запускает экстренный ремонт и ускоряется.\n\n[Официальное представление героя](https://t.me/aow3ru/666)"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-seraphim-en",
+      "title": "Seraphim",
+      "category": "Герои",
+      "date": "2026-06-06",
+      "lead": "An experimental transforming fighter and its pilot, Enrico Machiavelli.",
+      "image": "source materials/images/lore/heroes/seraphim.webp",
+      "video": "",
+      "body": "Enrico Machiavelli pilots the Seraphim, an experimental fighter that can transform. Before the war, he was a Catholic priest. A terrorist attack by Vendetta Popolare in his parish killed dozens of people. Enrico survived but suffered severe injuries.\n\nAfter the attack, he left the priesthood and joined the Confederation Air Force. His composure, discipline, and skill as a pilot made him a candidate to fly the next-generation fighter.",
+      "publishedAt": "2026-06-06T09:04:34.000Z"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-mole-en",
+      "title": "Mole",
+      "category": "Герои",
+      "date": "2026-06-06",
+      "lead": "A heavy engineering vehicle and its pilot, Grigory Stakhanov.",
+      "image": "source materials/images/lore/heroes/mole.webp",
+      "video": "",
+      "body": "Grigory Stakhanov pilots the Mole engineering vehicle and leads the miners of the Urals. He grew up in the Ural mining region, where discontent over the Confederation's promises led to the largest strike of 2037, which he led.\n\nWhen news arrived that the uprising in Peru had succeeded, the miners declared the region independent. Grigory later met with General Jose Monteros and joined the global Resistance. His experience operating industrial machinery made him indispensable as the pilot of the heavy engineering prototype.",
+      "publishedAt": "2026-06-06T09:04:34.000Z"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-atlant-en",
+      "title": "Atlas",
+      "category": "Герои",
+      "date": "2025-08-20",
+      "lead": "A heavy Confederation combat robot and its operator, Harry Crews.",
+      "image": "source materials/images/lore/heroes/atlant.webp",
+      "video": "",
+      "body": "The Atlas is a heavy Confederation combat robot equipped with Uranum-based systems for self-repair, stabilization, faster reloading, coordination, and maneuvering. The Overlord program and neural implants allow a single operator to control the machine instead of a full crew.\n\nHarry Crews, the Atlas operator, graduated with honors from a specialized pilot training program at the Confederation Military Academy. His physical fitness, intelligence, tactical judgment, and compatibility with neural implants made him a candidate to operate the machine.",
+      "publishedAt": "2025-08-20T12:00:00.000Z"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-bison-en",
+      "title": "Bison",
+      "category": "Герои",
+      "date": "2025-08-20",
+      "lead": "A heavy Resistance Tesla tank built and piloted by Vladimir Voltovich.",
+      "image": "source materials/images/lore/heroes/bison.webp",
+      "video": "",
+      "body": "The Bison is a heavy Resistance Tesla tank designed to break through armored formations. Its Tesla coil runs on Uranum and is based on Syndicate blueprints.\n\nEngineer Vladimir Voltovich completed the project after it had sat idle in hangars for a long time. His engineering talent and the Syndicate's schematics brought the machine to life. When the work was nearly done, Voltovich took the controls himself, becoming both the Bison's creator and its pilot.",
+      "publishedAt": "2025-08-20T12:00:00.000Z"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-cerberus-en",
+      "title": "Cerberus",
+      "category": "Герои",
+      "date": "2025-04-21",
+      "lead": "A prototype Confederation armored exosuit designed for any combat conditions.",
+      "image": "source materials/images/lore/heroes/cerberus.webp",
+      "video": "",
+      "body": "The Cerberus is the Confederation's latest development in personal combat equipment. The armored exosuit has a jetpack, a shield generator, an augmented reality helmet, a life support system, a combination weapon, and a reinforced exoskeleton.\n\nTechnology obtained from the Syndicate helped the project make significant progress. Although the suit has been deployed in the world war, the Confederation's logistical and economic problems have limited mass production. The operator's name has not been disclosed, but he took part in the operation to capture General Vurgis.",
+      "publishedAt": "2025-04-21T12:00:00.000Z"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-wasp-en",
+      "title": "Wasp",
+      "category": "Герои",
+      "date": "2025-04-21",
+      "lead": "A Resistance reconnaissance and assault helicopter whose pilot became a symbol of the fight for freedom.",
+      "image": "source materials/images/lore/heroes/wasp.webp",
+      "video": "",
+      "body": "The Wasp is a light Resistance helicopter designed for reconnaissance and support of strike units. Its open cockpit and minimal armor make it fast and maneuverable. Its chemical systems let it fire toxic rockets and acid rounds and lay down a smoke screen.\n\nThe Resistance cannot mass-produce these helicopters because it has limited access to toxic materials. Syndicate technology helped turn those chemicals into weapons. The pilot's name has not been disclosed. Her face is hidden behind a gas mask, and her image has become a symbol of the fight for freedom on leaflets and posters around the world.",
+      "publishedAt": "2025-04-21T12:00:00.000Z"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-solaris-en",
+      "title": "Solaris",
+      "category": "Герои",
+      "date": "2025-10-01",
+      "lead": "The Confederation's only antigravity tank, built with Uranum technology.",
+      "image": "source materials/images/lore/heroes/solaris.webp",
+      "video": "",
+      "body": "The Solaris is the only antigravity tank the Confederation has built. The Syndicate developed its Uranum-based chassis technology. The tank glides over land and water without triggering mines and fires a stream of charged particles from its energy cannon.\n\nThat single prototype has already influenced the outcome of several major battles. The official account highlights the pilot's skill but does not name him.",
+      "publishedAt": "2025-10-01T12:00:00.000Z"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-leviathan-en",
+      "title": "Leviathan",
+      "category": "Герои",
+      "date": "2025-10-01",
+      "lead": "An air cruiser stolen from the Confederation that became a symbol of the Resistance.",
+      "image": "source materials/images/lore/heroes/leviathan.webp",
+      "video": "",
+      "body": "The Confederation conceived the Leviathan as an air cruiser capable of securing air superiority and supporting ground operations. Its design is based on Syndicate technology.\n\nThe project leader secretly sympathized with the liberation movement and helped Resistance agents steal the prototype, blueprints, and data, and abduct the only scientist capable of recreating the cruiser. In Resistance hands, the Leviathan became a symbol of revolutionary movements. The captain's name has not been disclosed. All that is known is that the captain is a seasoned veteran and a committed freedom fighter.",
+      "publishedAt": "2025-10-01T12:00:00.000Z"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-beholder-en",
+      "title": "Beholder",
+      "category": "Герои",
+      "date": "2024-03-19",
+      "lead": "A Confederation scout equipped with a cloaking module.",
+      "image": "source materials/images/lore/heroes/beholder.webp",
+      "video": "",
+      "body": "The Beholder tracks enemy troop movements at long range. Its cloaking module helps it escape enemy fire, while its scanners tell allied forces where the enemy's armor is weakest.\n\n[Hero overview](https://youtu.be/AK7QtbtwSm0)"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-wolverine-en",
+      "title": "Wolverine",
+      "category": "Герои",
+      "date": "2024-03-19",
+      "lead": "A versatile Resistance assault vehicle.",
+      "image": "source materials/images/lore/heroes/wolverine.webp",
+      "video": "",
+      "body": "The Wolverine engages ground and air targets with a Gatling gun that fires faster the longer it keeps firing. Its grenade launchers fire in volleys and are effective against light armor, while its smoke screen makes return fire less effective.\n\n[Hero overview](https://youtu.be/OjLBaiVRu5o)"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-psion-en",
+      "title": "Psion",
+      "category": "Герои",
+      "date": "2024-10-10",
+      "lead": "A Confederation hero who controls the battlefield with psionic energy.",
+      "image": "source materials/images/lore/heroes/psion.webp",
+      "video": "",
+      "body": "Psion strikes infantry, vehicles, and buildings with psionic waves, slowing the enemy's attack rate. The Mind Control ability lets Psion temporarily take control of enemy units.\n\n[Official hero reveal](https://t.me/aow3ru/666)"
+    },
+    {
+      "typeKey": "lore",
+      "language": "en",
+      "id": "hero-salamander-en",
+      "title": "Salamander",
+      "category": "Герои",
+      "date": "2024-10-10",
+      "lead": "A submersible Resistance amphibious vehicle designed for surprise attacks.",
+      "image": "source materials/images/lore/heroes/salamander.webp",
+      "video": "",
+      "body": "The Salamander moves on land and in water and can dive to safety after attacking. It uses a homing missile to strike key targets. When critically damaged, it starts emergency repairs and speeds up.\n\n[Official hero reveal](https://t.me/aow3ru/666)"
     }
   ],
   "video": [
