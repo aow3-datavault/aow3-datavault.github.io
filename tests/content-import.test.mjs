@@ -33,7 +33,7 @@ const requiredRussianVideos = [
 
 test("includes the Raúl Cortes dossier without an invented image", () => {
   const dossier = content.lore.find((item) => item.id === "lore-ru-raul-cortes");
-  assert.equal(dossier.title, "Досье: командующий Рауль Кортес");
+  assert.equal(dossier.title, "Командующий Рауль Кортес");
   assert.equal(dossier.category, "Досье персонажей");
   assert.equal(dossier.image, "");
   assert.match(dossier.body, /Рауль Кортес/);

@@ -22,7 +22,8 @@ test("Russian Wiki FAQ has separate installation and authorization sections with
   }
   const download = faq.find((item) => item.id === "wiki-ru-faq-download");
   const html = context.AOW.markdown(download.body);
-  const badges = [...html.matchAll(/<li><a href="(https:\/\/[^" ]+)"[^>]*><img src="https:\/\/aow3\.gear-games\.com\/images\/basic\/([^" ]+\.png)" alt="[^"]+"/g)];
+  assert.doesNotMatch(html, /<(?:ul|li)\b/);
+  const badges = [...html.matchAll(/<p><a href="(https:\/\/[^" ]+)"[^>]*><img src="https:\/\/aow3\.gear-games\.com\/images\/basic\/([^" ]+\.png)" alt="[^"]+"/g)];
   assert.deepEqual(badges.map(([, url, badge]) => [badge, new URL(url).hostname]), [
     ["app_store.png", "itunes.apple.com"], ["google_play.png", "play.google.com"],
     ["apk.png", "redirect.appmetrica.yandex.com"], ["apkbeta.png", "redirect.appmetrica.yandex.com"],
@@ -46,7 +47,8 @@ test("English Wiki FAQ mirrors the Russian questions and uses official EN downlo
   runInContext(await readFile(new URL("scripts/markdown.js", root), "utf8"), context);
   const download = english.find((item) => item.id === "wiki-en-faq-download");
   const html = context.AOW.markdown(download.body);
-  assert.deepEqual([...html.matchAll(/<li><a href="[^" ]+"[^>]*><img src="https:\/\/aow3\.gear-games\.com\/images\/basic\/([^" ]+\.png)"/g)].map(([, badge]) => badge),
+  assert.doesNotMatch(html, /<(?:ul|li)\b/);
+  assert.deepEqual([...html.matchAll(/<p><a href="[^" ]+"[^>]*><img src="https:\/\/aow3\.gear-games\.com\/images\/basic\/([^" ]+\.png)"/g)].map(([, badge]) => badge),
     ["app_store.png", "google_play.png", "apk.png", "apkbeta.png", "app_gallery.png"]);
   assert.doesNotMatch(english.map(({ title, lead, body }) => `${title}\n${lead || ""}\n${body}`).join("\n"),
     /Telegram|t\.me\/|VKontakte|vk\.(?:com|cc)\/|ВКонтакте/i);

@@ -212,6 +212,21 @@ a[href*="author.html"] {
   border-left: 1px solid rgba(95, 210, 219, 0.26);
 }
 
+@media (min-width: 681px) {
+  .language-switcher {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .language-switcher button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    text-align: center;
+  }
+}
+
 .main-nav a.active,
 .login-link.active {
   border-color: var(--line-hot);
