@@ -1,0 +1,417 @@
+{
+  "guides": {
+    "id": "597035",
+    "items": [
+      {
+        "id": "48e2a05b7df2568e61bbf99ac0da79f6",
+        "title": "Секреты морского боя!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-09-01/e0/b8/e0b8d1aa994ecf3476c1ea845a86da8e.jpg"
+      },
+      {
+        "id": "c4130edeba771a8f03ba03e680e5f5bc",
+        "title": "Секреты разведки!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-09-03/b9/63/b96334f3ce1f9b87309017d675cd941f.jpg"
+      },
+      {
+        "id": "ae41ed69a5847d275e4e57f259a7e57e",
+        "title": "Как правильно управлять истребителями",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-08-10/58/ce/58ce70fe059e66a57005f41758c0c815.jpg"
+      },
+      {
+        "id": "0db52cd448e5e43d6e53b310abed9a38",
+        "title": "Что улучшать в Мастерской?",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-03-03/f9/da/f9da5b7f268b47125b0b40c79d342cb0.jpg"
+      },
+      {
+        "id": "1938142f27512d2ab3343208e4f7de5b",
+        "title": "Как работает система подбора соперников?",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-01-28/ca/41/ca4143ea8d5528f19a007330aa6aba2a.jpg"
+      },
+      {
+        "id": "f3e718537c3aa2715f47d87c273315e9",
+        "title": "Туториал 4. Атака и движение",
+        "thumbnail": "https://pic.rtbcdn.ru/video/83/35/8335630eff636da65fb69b2ef825c098.jpg"
+      },
+      {
+        "id": "183553586c346fea0975677d18dec4a6",
+        "title": "Туториал 3. Кнопка «Выбрать всех юнитов»",
+        "thumbnail": "https://pic.rtbcdn.ru/video/9b/04/9b04ad0d4210372186085ba768deee16.jpg"
+      },
+      {
+        "id": "d7ed88bc4548d3be1c188c3cfc62d782",
+        "title": "Туториал 2. Выделение юнитов рамкой",
+        "thumbnail": "https://pic.rtbcdn.ru/video/7c/fd/7cfd7ddeb996619ef8f8802f7f7a03fb.jpg"
+      },
+      {
+        "id": "4fd11e21d96f921eff989324eb16788c",
+        "title": "Туториал 1. Простое выделение юнитов",
+        "thumbnail": "https://pic.rtbcdn.ru/video/f4/c2/f4c2a752ecc687fd4ccfe2cf34faf493.jpg"
+      }
+    ]
+  },
+  "tournaments": {
+    "id": "597041",
+    "items": [
+      {
+        "id": "4ce066b910be305f37dcb99fbeab84ec",
+        "title": "ТУРНИР «ВОЛЯ СЛУЧАЯ» ART OF WAR 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/7d/a9/7da9d4594c816f50f95ce1d39649dc4e.jpg"
+      },
+      {
+        "id": "a4e7563ed9fa20e5a470426e4980c30a",
+        "title": "Дуэль Блиц Турнир",
+        "thumbnail": "https://pic.rtbcdn.ru/video/90/e9/90e916bdbfd894b8594814f597d95813.jpg"
+      },
+      {
+        "id": "b66e740237bb73fa245cc997aa029103",
+        "title": "БЛИЦ-ТУРНИР “ЗОМБИ-АПОКАЛИПСИС”",
+        "thumbnail": "https://pic.rtbcdn.ru/video/ff/6e/ff6e79798e2050c4afc8514134227f59.jpg"
+      },
+      {
+        "id": "f6716241e6072bf762ecb025f998b3b7",
+        "title": "ТУРНИР «НОВОГОДНИЙ ПЕРЕПОЛОХ» Art of War 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/25/94/25944123513abb79ea4c6bac4d89a3f2.jpg"
+      },
+      {
+        "id": "5433e6c460b802d6b96e672d8ea6d995",
+        "title": "Турнир «В поисках Наутилуса» Art of War 3",
+        "thumbnail": "https://pic.rtbcdn.ru/video/7d/0e/7d0eae15f654fc54aaf24541f32ec898.jpg"
+      },
+      {
+        "id": "4f6f94c5cfa5f8b761f4b82214c67479",
+        "title": "ТУРНИР «ЗНАТНАЯ ДОБЫЧА» ART OF WAR 3",
+        "thumbnail": "https://pic.rtbcdn.ru/video/e3/59/e359e02734d3299bd46ffa1e0fb3a98c.jpg"
+      },
+      {
+        "id": "fa2e062132ffad15c7f356d34231d156",
+        "title": "ТУРНИР «НАДЕЖНЫЙ НАПАРНИК» ART OF WAR 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/e0/4e/e04eae5e87f89e60cb158d2fa2ba900a.jpg"
+      },
+      {
+        "id": "ea8b8c528d8741e7e39f600472c80408",
+        "title": "ТУРНИР «КАК ЗА КАМЕННОЙ СТЕНОЙ» ART OF WAR 3 RTS 1",
+        "thumbnail": "https://pic.rtbcdn.ru/video/71/04/71043cc302cb85360f19d1be91183b53.jpg"
+      },
+      {
+        "id": "c0a4dd63cd3e22e01cf2843f257b6587",
+        "title": "ТУРНИР «БОЛЬШИЕ РЕЗЕРВЫ» ART OF WAR 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/ef/dd/efdd56b871a75f25ca3696413aeeac56.jpg"
+      },
+      {
+        "id": "be9f33ee1b601d6df47fad3dfb8aa51e",
+        "title": "ТУРНИР «ДВЕ КРЕПОСТИ» ART OF WAR 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/15/27/1527a579b3b859dfcbbfbda57648af3f.jpg"
+      },
+      {
+        "id": "220e4708fbc555fd29bcda626cc2bd3e",
+        "title": "ТУРНИР «ДОРОЖЕ ЗОЛОТА» ART OF WAR 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2e/d0/2ed0a882f306c1c9fb928cf909a14be7.jpg"
+      },
+      {
+        "id": "32dece704438a7877ff4d0ff603ee423",
+        "title": "ТУРНИР «ТЫКВЕННОЕ БЕЗУМИЕ» ART OF WAR 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2e/df/2edfdac8cdca3df34e855d8c3dd02ae3.jpg"
+      },
+      {
+        "id": "f66e816bbddcb8904dd943b8f6b30c28",
+        "title": "Турнир «Все для фронта»",
+        "thumbnail": "https://pic.rtbcdn.ru/video/59/c7/59c79d5bdb5080b9de0f470d36811580.jpg"
+      }
+    ]
+  },
+  "updates": {
+    "id": "597039",
+    "items": [
+      {
+        "id": "16af865e9593d561514c631f317f81fa",
+        "title": "Борей и Скорпион вот-вот выйдут!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-11-06/28/92/28920b8525b0b9bfdcf7eb06d8aab3ff.jpg"
+      },
+      {
+        "id": "7badcd2e7afc88647c967027af0a000a",
+        "title": "Обновление биома \"Пустыня\"",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-10-15/cd/c8/cdc8c2f81947e4be39cdd3a571a9625b.jpg"
+      },
+      {
+        "id": "023578f27b06dcce100a35263aab7d4e",
+        "title": "Обновление “Карьера” — больше наград за Звёзды!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-09-15/90/dd/90ddaee443929997f1d4bb078f5b52f2.jpg"
+      },
+      {
+        "id": "0ddd138d71b2dc075f47aafc80079a1c",
+        "title": "Обновление баланса: \"Превосходство в воздухе\"",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-08-20/49/86/4986547bc730c55cb28331b445515633.jpg"
+      },
+      {
+        "id": "eb4d13ecd15fb2df07f13e9ed89769d0",
+        "title": "Обновление биома “Зима”",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-07-24/5e/e6/5ee639651c73699f31aff60fa1d85bdc.jpg"
+      },
+      {
+        "id": "032969d24ec465a49b20dd784fac7a6e",
+        "title": "Обновление баланса: “Калибровка орудий”. Конфедерация",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-06-25/68/b5/68b52a5304b9f80c2fcc764216fa264e.jpg"
+      },
+      {
+        "id": "235473fd288add386a6a7a52a29ce9c4",
+        "title": "Обновление баланса: \"Калибровка орудий\". Сопротивление\"",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-06-24/8d/77/8d774a2c2d36e2e286b9c111c2479b9a.jpg"
+      },
+      {
+        "id": "d149df4e2c92e8db8ffd0e7d2edbb091",
+        "title": "Новый экран выбора фракций",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-06-11/db/20/db206ec41e62374544492c591af59b50.jpg"
+      },
+      {
+        "id": "2f871cb7acc08be0cb5ab749faf8cf5b",
+        "title": "Равная прокачка в новом режиме 3х3 — бесплатно, без SMS и регистрации!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-04-20/99/2f/992f7c3c80c751f6ae643b54c7ffb524.jpg"
+      },
+      {
+        "id": "00095d959a1bb503033164382cbc629e",
+        "title": "Первые эпические модификации",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-04-20/18/c2/18c237da1b530fe2768acc29be8d6f53.jpg"
+      },
+      {
+        "id": "6ce70840f584318367868e82e92346f1",
+        "title": "Обновление биома “Джунгли”",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-03-30/b4/e6/b4e64ccd5ec8cbfa7e294ae926249db5.jpg"
+      },
+      {
+        "id": "3c3cce4bf56176ff9175ce4013a6904b",
+        "title": "Возвращение Джокера: Удар из космоса",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-03-18/8a/43/8a43d951baf0c5a41a7d355a8499941c.jpg"
+      },
+      {
+        "id": "48c99007da41a8f462ab68a3dfd4f3de",
+        "title": "Революция на поле боя: Модификации уже в игре!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-03-12/e8/50/e850c761ad9072d3ba07908c5a977d03.jpg"
+      },
+      {
+        "id": "4eab34ca2a8e34ca661f359d1f82033d",
+        "title": "Премиум-статус: забирайте награды без просмотра рекламы!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/8e/ec/8eec2e4499c38afc154d5cf4f1eb4cdb.jpg"
+      },
+      {
+        "id": "cd1c495947b24656bb1fe8883b9bde9a",
+        "title": "[ОБНОВЛЕНИЕ] PvP-лобби. Играйте в 2х2 и 3х3 вместе с друзьями!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/54/96/5496339d5f09e02dacfe3933b8a797d9.jpg"
+      },
+      {
+        "id": "343e2dc1af30a62d49859eac81d3ec9e",
+        "title": "Сообщение Синдиката",
+        "thumbnail": "https://pic.rtbcdn.ru/video/73/1e/731e67b98527a8ed7576931bdb43a075.jpg"
+      },
+      {
+        "id": "7fe24e03be7c5f5588730212c9e7b084",
+        "title": "Добро пожаловать в Тренировочное Лобби! Art of War 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/50/86/50862f774d6315401a6d4cb2961eb556.jpg"
+      },
+      {
+        "id": "1a7cad5c7bc0a8dcc59292b6c1caf400",
+        "title": "Премиум 2.0: больше наград, больше выгода!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/19/39/193910b703e644cfaa5ada849477eb16.jpg"
+      },
+      {
+        "id": "418aaedd41e91a49c9962bed5f1403d9",
+        "title": "ЧЕРНЫЙ РЫНОК",
+        "thumbnail": "https://pic.rtbcdn.ru/video/7c/ac/7cac7866b49dfa4306b7c5c050fdab55.jpg"
+      }
+    ]
+  },
+  "trailers": {
+    "id": "597086",
+    "items": [
+      {
+        "id": "a23d5b4f3816ef849c2e4da79418c94c",
+        "title": "Событие \"Черная пятница\"",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-11-16/fa/8a/fa8a7c03029b6e95e6cff4e7dc345ad7.jpg"
+      },
+      {
+        "id": "407fb982e773ab1e251cac29c1a7b778",
+        "title": "Событие “Оружие будущего”!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-11-10/89/03/89037739f2f49b736c8f6f44ec460b5b.jpg"
+      },
+      {
+        "id": "6e59d60fae3a6268badf59f1d65c2772",
+        "title": "Событие “Хэллоуин”",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-10-20/93/3e/933eb1c3baa40835d3f520a79cd9e44a.jpg"
+      },
+      {
+        "id": "e9c08dfac18507e2e20bce0559d02377",
+        "title": "День рождения Gear Games — 20 лет",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-09-24/2d/b1/2db1d5009a3a0df48f564b119369005a.jpg"
+      },
+      {
+        "id": "323a28dcf86275f1714ee0113a0872a1",
+        "title": "Военная академия. Подготовка к бою",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-08-18/6a/e4/6ae4f8a311e33a16a4129a5287205ec8.jpg"
+      },
+      {
+        "id": "093001da810d6786d5d8b057a32af1e7",
+        "title": "Летняя жара 2026 — накал растет!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-06-10/b9/58/b9584a749fa4721c7e657d3759e312a0.jpg"
+      },
+      {
+        "id": "ea1f70cb220c981db335af0d065ad752",
+        "title": "Синдикат возвращается",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-05-18/9e/45/9e457a48df8f0612bd7e44f40b4b7ec4.jpg"
+      },
+      {
+        "id": "d3c021754b267511b99f43d360c5f456",
+        "title": "День рождения Art of War 3 — 10 лет в бою",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-04-22/2a/8d/2a8dd09d9b7dcfd02c1a06b13c0293c2.jpg"
+      },
+      {
+        "id": "156beccfab02c88735f6808d71b26f4a",
+        "title": "Праздничное событие «Лунный новый год»",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-01-26/82/33/823385dec79750303be46f4be58e2e58.jpg"
+      },
+      {
+        "id": "f0d1ccb019bb86914763d0838bff0307",
+        "title": "Событие \"Летняя жара 2024\". Время зажигать!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/f9/26/f926b3fc37b9c04f4c9bd19146acc5a9.jpg"
+      },
+      {
+        "id": "0b7f2d8dc69fcc8611f63116bb339d17",
+        "title": "День рождения Art of War 3. 8 лет в бою!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/95/59/9559aeb225da32dabe068e0c4a1ea492.jpg"
+      },
+      {
+        "id": "bb547063440cb1c6fc2ab548defd8373",
+        "title": "Игровое событие “Ловушка Джокера”",
+        "thumbnail": "https://pic.rtbcdn.ru/video/14/61/14618b3adff0fffc879b00a9e790d727.jpg"
+      },
+      {
+        "id": "1b48db83e446cb3ed2059efd5dc85c57",
+        "title": "Новогоднее событие «Елки»",
+        "thumbnail": "https://pic.rtbcdn.ru/video/8e/15/8e158e26217610bec60dcb3117234b47.jpg"
+      },
+      {
+        "id": "272b44e5e3685a9d5c92f15d43797611",
+        "title": "Событие \"Хэллоуин\". Собирай тыквы и получай крутые награды!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/39/0a/390a3493f712e31bf11d9d01cb779d1f.jpg"
+      },
+      {
+        "id": "b48d96824cea11e3b64506914da07f39",
+        "title": "Событие \"Летняя жара\". Собирай криокапсулы и получай крутые награды!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/1b/2a/1b2a969217ff26655eebfaea90acb076.jpg"
+      }
+    ]
+  },
+  "developers": {
+    "id": "597037",
+    "items": [
+      {
+        "id": "d1285d31177686cfce19d278f4c6712e",
+        "title": "Ответы разработчиков",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2025-04-21/6c/23/6c2395e9314370e94a55977d184ca12e.jpg"
+      },
+      {
+        "id": "2c9c77fd01139493a682095c6e5372e9",
+        "title": "Ответы разработчиков #2",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2025-06-17/e4/f5/e4f5c9af814d3066a8e73c6a038a6a03.jpg"
+      },
+      {
+        "id": "54c659ddfbcf452a0cb46772c7238dc3",
+        "title": "Ответы разработчиков 3",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2025-11-14/6d/85/6d85fc2b28fc75d495ddd8f9835df1e5.jpg"
+      },
+      {
+        "id": "b7801d1bdc890b7384ba430f0b0a9138",
+        "title": "Ответы разработчиков: Новая Лига, Изменение Баланса, Редизайн Ежедневого Входа  Art of War 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/1c/1c/1c1c59cc3d8f9b9501e63e49c3041c1b.jpg"
+      },
+      {
+        "id": "40e67373c18a65529cce0c301939dec3",
+        "title": "Ответы разработчиков [03.07]. Art of War 3 RTS",
+        "thumbnail": "https://pic.rtbcdn.ru/video/1a/ce/1ace9e581d09144f8f1423a0f237c657.jpg"
+      },
+      {
+        "id": "63d08e5d6ded8b85d19508962e67be2b",
+        "title": "Дайджест разработчиков. Интервью с главой Gear Games",
+        "thumbnail": "https://pic.rtbcdn.ru/video/a9/b3/a9b35b2c98f723323a8ece265534322c.jpg"
+      },
+      {
+        "id": "f09c8d373e8e5b64f40c1dc384802c35",
+        "title": "Дайджест разработки, 12 апреля",
+        "thumbnail": "https://pic.rtbcdn.ru/video/a7/37/a7376ddc76f8928dd20c3d613a898c83.jpg"
+      },
+      {
+        "id": "980f36833445ff7e3db61aabd44413ec",
+        "title": "Стрим разработчиков. Дайджест, 29 марта",
+        "thumbnail": "https://pic.rtbcdn.ru/video/4c/19/4c195e142be42524cf53d31b030a5621.jpg"
+      },
+      {
+        "id": "30604c69c8196b540eb6baf8ac60f7b0",
+        "title": "Стрим разработчиков. Дайджест, 22 марта",
+        "thumbnail": "https://pic.rtbcdn.ru/video/b4/0a/b40a57cf9456de4b2d54b3176cf70252.jpg"
+      }
+    ]
+  },
+  "masters": {
+    "id": "1952843",
+    "items": [
+      {
+        "id": "0dfad55739487947a8fbd0c13421432b",
+        "title": "Art of War Masters '26 FALL. Лучшие моменты!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-11-24/32/78/327807fcb3ed8542d9d3b5351b7fb20a.jpg"
+      },
+      {
+        "id": "0b6705644fae0a93f59d45447d5557f7",
+        "title": "ART OF WAR MASTERS '26 FALL! ФИНАЛ",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-11-13/d2/8c/d28ca2fb2968b0b4d1b131965fb11539.jpg"
+      },
+      {
+        "id": "fb76267cb66e57cc20c64f806cd10842",
+        "title": "ART OF WAR MASTERS '26 FALL! ДЕНЬ 1",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-11-13/bc/0e/bc0eb2605a16d974bae05aadf75abc1e.jpg"
+      },
+      {
+        "id": "db91784b9db97d982fa55829fb6d3a36",
+        "title": "Art of War Masters '26 Summer. Лучшие моменты!",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-09-01/54/57/545722606d97b44d5764503709572356.jpg"
+      },
+      {
+        "id": "061c954a8e331469749a14746d97b6a2",
+        "title": "ART OF WAR MASTERS '26 SUMMER! ФИНАЛ",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-08-28/cd/a9/cda9b1fd83bf6ac7c9ef5fa107a7cd0b.jpg"
+      },
+      {
+        "id": "757fe57b4e3c1e97fe68e80d7cd83fc6",
+        "title": "ART OF WAR MASTERS '26 SUMMER! ДЕНЬ 1",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-08-28/12/6d/126de534dcba2b6e94e5f7e74d4afad4.jpg"
+      },
+      {
+        "id": "ffb2443c6fffc269599214ad19120505",
+        "title": "Art of War Masters '26 SPRING. Лучшие моменты",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-05-18/91/70/9170890b561aab5223fb4901d9fdf972.jpg"
+      },
+      {
+        "id": "ea9fb5882103f8e8fd1640ee8a70b4b8",
+        "title": "ART OF WAR MASTERS '26 SPRING! ФИНАЛ",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-05-15/db/2f/db2f1ec4c515fc38cec011c5b3018f68.jpg"
+      },
+      {
+        "id": "67840018121a6d4cd28ee119ddad7d17",
+        "title": "ART OF WAR MASTERS '26 SPRING! ДЕНЬ 1",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-05-15/d9/f7/d9f7249e1ccadece4133b1cbb8d53770.jpg"
+      },
+      {
+        "id": "9c8054cce630b835157c68292fe14372",
+        "title": "Art of War Masters '26 Winter. Лучшие моменты",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-02-10/b5/f6/b5f6d0ff2d634cfa8b1bf8d7338a1369.jpg"
+      },
+      {
+        "id": "b4b405f1925ea65b68333011a874f58c",
+        "title": "ART OF WAR MASTERS '26 WINTER! ФИНАЛ",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-02-06/d0/55/d055f89cb6127322cc05b8ca73380faf.jpg"
+      },
+      {
+        "id": "278dbf41927939079d6ddec9ac4c8ef6",
+        "title": "ART OF WAR MASTERS '26 WINTER! ДЕНЬ 1",
+        "thumbnail": "https://pic.rtbcdn.ru/video/2026-02-06/87/3f/873f700eed8201e82e121cd58c671251.jpg"
+      }
+    ]
+  }
+}

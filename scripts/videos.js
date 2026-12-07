@@ -22,18 +22,36 @@ const getYoutubeId = (value) => {
   return "";
 };
 
-const initializeVideoCatalog = () => {
+const loadRutubeCatalog = async () => {
+  if (AOW.language !== "ru" || !AOW.videoRegionUrl) return null;
+  try {
+    const region = await fetch(AOW.videoRegionUrl, { signal: AbortSignal.timeout(2500), cache: "no-store" });
+    if (!region.ok || (await region.json()).useRutube !== true) return null;
+    const response = await fetch("data/rutube-playlists.json", { signal: AbortSignal.timeout(3000) });
+    if (!response.ok) return null;
+    const catalog = await response.json();
+    return videoCategoryKeys.every((key) => /^\d+$/.test(catalog[key]?.id) && catalog[key]?.items?.length > 0) ? catalog : null;
+  } catch {
+    return null;
+  }
+};
+
+const initializeVideoCatalog = (rutube) => {
   const russian = AOW.language === "ru";
   const videoData = Object.fromEntries(videoCategoryKeys.map((key) => [key, { title: AOW.categoryTitle(key), items: [] }]));
-  AOW.getPublishedVideos().forEach((item) => {
+  if (rutube) {
+    for (const key of videoCategoryKeys) videoData[key].items = rutube[key].items;
+  } else {
+    AOW.getPublishedVideos().forEach((item) => {
     const category = AOW.categoryKey(item.category);
     const youtubeId = getYoutubeId(item.video);
     if (!videoCategoryKeys.includes(category) || !youtubeId) return;
     const playlist = (russian ? russianVideoPlaylists : englishVideoPlaylists)[category];
     if ((playlist && item.playlistId !== playlist) || (russian && category === "guides" && youtubeId === "1fTAc2w6eWI")) return;
     videoData[category].items.push({ ...item, youtubeId, publishedAt: Date.parse(item.publishedAt || item.date) || 0 });
-  });
-  Object.values(videoData).forEach(({ items }) => items.sort((a, b) => b.publishedAt - a.publishedAt));
+    });
+    Object.values(videoData).forEach(({ items }) => items.sort((a, b) => b.publishedAt - a.publishedAt));
+  }
 
   AOW.videoSearchEntries = Object.entries(videoData).flatMap(([categoryKey, category]) => category.items.map((item) => ({
     title: item.title,
@@ -48,9 +66,18 @@ const initializeVideoCatalog = () => {
   const player = document.querySelector("#video-player");
   const list = document.querySelector("#video-list");
   const title = document.querySelector("#video-category-title");
+  const playlistLink = document.querySelector("#rutube-playlist a");
+  const playVideo = (item) => {
+    player.src = rutube ? `https://rutube.ru/play/embed/${item.id}` : `https://www.youtube.com/embed/${item.youtubeId}`;
+  };
+  if (rutube) player.title = "Видеоплеер RUTUBE";
   const renderVideos = (category, selectedId) => {
     const data = videoData[category];
     title.textContent = data.title;
+    if (rutube) {
+      playlistLink.href = `https://rutube.ru/plst/${rutube[category].id}/`;
+      playlistLink.parentElement.hidden = false;
+    }
     list.innerHTML = "";
     if (!data.items.length) {
       player.removeAttribute("src");
@@ -66,23 +93,23 @@ const initializeVideoCatalog = () => {
       button.type = "button";
       button.className = `video-card${index === selectedIndex ? " active" : ""}`;
       const thumbnail = document.createElement("img");
-      thumbnail.src = `https://i.ytimg.com/vi/${item.youtubeId}/mqdefault.jpg`;
+      thumbnail.src = rutube ? item.thumbnail : `https://i.ytimg.com/vi/${item.youtubeId}/mqdefault.jpg`;
       thumbnail.alt = "";
       thumbnail.loading = "lazy";
       const name = document.createElement("span");
       name.textContent = item.title;
       button.append(thumbnail, name);
       button.addEventListener("click", () => {
-        player.src = `https://www.youtube.com/embed/${item.youtubeId}`;
+        playVideo(item);
         list.querySelectorAll(".video-card").forEach((card) => card.classList.toggle("active", card === button));
       });
       list.append(button);
-      if (!item.playlistId && AOW.isAuthor()) list.append(...AOW.publicationControls("video", item, () => {
+      if (!rutube && !item.playlistId && AOW.isAuthor()) list.append(...AOW.publicationControls("video", item, () => {
         data.items = data.items.filter((entry) => entry.id !== item.id);
         renderVideos(category, data.items[0]?.id);
       }));
     });
-    player.src = `https://www.youtube.com/embed/${data.items[selectedIndex].youtubeId}`;
+    playVideo(data.items[selectedIndex]);
   };
   const buttons = [...videoScope.querySelectorAll("[data-video-category]")];
   const selectCategory = (category, selectedId) => {
@@ -103,4 +130,7 @@ const initializeVideoCatalog = () => {
   selectCategory(videoCategoryKeys.includes(category) ? category : "guides", params.get("video"));
 };
 
-(AOW.readyPublishedContent || Promise.resolve()).then(initializeVideoCatalog);
+loadRutubeCatalog().then(async (rutube) => {
+  if (!rutube) await AOW.readyPublishedContent;
+  initializeVideoCatalog(rutube);
+});
