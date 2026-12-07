@@ -26,6 +26,18 @@ test("every public header uses the approved brand", () => {
   }
 });
 
+test("every page links to the site favicon from its head", async () => {
+  const icon = new URL("source%20materials/images/icon_512_1.png", root);
+  for (const [path, source] of pages) {
+    const head = source.match(/<head>([\s\S]*?)<\/head>/i)?.[1];
+    const href = head?.match(/<link rel="icon" type="image\/png" href="([^"]+)"/i)?.[1];
+    assert.ok(href, `${path} has no favicon`);
+    assert.equal(new URL(href, new URL(path, root)).href, icon.href, path);
+  }
+  const png = await readFile(icon);
+  assert.equal(png.toString("ascii", 1, 4), "PNG");
+});
+
 test("mobile video cards wrap titles without arbitrary word splitting", () => {
   assert.match(css, /\.video-card span\s*\{(?=[^}]*overflow-wrap:\s*normal)(?=[^}]*word-break:\s*normal)[^}]*\}/);
 });
