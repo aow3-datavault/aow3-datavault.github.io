@@ -36,6 +36,36 @@ test('Russian and English lore catalogs mirror each other', () => {
   }
 });
 
+test('all six dossiers have shared square card portraits distinct from their localized article covers', () => {
+  const dossiers = ru.filter((item) => item.category === 'Досье персонажей');
+  assert.equal(dossiers.length, 6);
+  for (const item of dossiers) {
+    const counterpart = byId.get(`${item.id}-en`);
+    assert.match(item.portrait || '', /^source materials\/images\/lore\/dossiers\/.*\.webp$/);
+    assert.equal(item.portrait, counterpart.portrait, item.id);
+    assert.ok(existsSync(new URL(`../${item.portrait}`, import.meta.url)), item.id);
+    for (const localized of [item, counterpart]) {
+      assert.ok(localized.image && localized.image !== localized.portrait, localized.id);
+      assert.ok(existsSync(new URL(`../${localized.image}`, import.meta.url)), localized.id);
+    }
+  }
+});
+
+test('new world history articles have local social covers in both languages', () => {
+  for (const id of ['excalibur-raptor', 'excalibur-raptor-en', 'military-academies', 'military-academies-en']) {
+    const { image } = byId.get(id);
+    assert.match(image, /^source materials\/images\/lore\/covers\//, id);
+    assert.ok(existsSync(new URL(`../${image}`, import.meta.url)), id);
+  }
+});
+
+test('English lore mirrors the Russian article order within each section', () => {
+  for (const category of new Set(ru.map((item) => item.category))) {
+    assert.deepEqual(en.filter((item) => item.category === category).map((item) => item.id),
+      ru.filter((item) => item.category === category).map((item) => `${item.id}-en`), category);
+  }
+});
+
 const affected = ['confederation-resistance', 'syndicate', 'new-year-traditions', 'peruvian-conflict'];
 const inlineImages = (item) => [...item.body.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)].map((match) => match[1]);
 

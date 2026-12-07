@@ -160,6 +160,26 @@ test("hidden Wiki articles remain in storage but are excluded from public views"
   assert.ok(visible.some((item) => item.id === "wiki-ru-c075"));
 });
 
+test("explicit language links override a saved language without locking the switcher", async () => {
+  const source = await readFile(new URL("scripts/i18n.js", root), "utf8");
+  for (const [query, saved, expected] of [["ru", "en", "ru"], ["en", "ru", "en"], ["xx", "en", "en"]]) {
+    const storage = new Map([["aowLanguage", saved]]);
+    const location = new URL(`https://example.test/?lang=${query}&category=dossiers#top`);
+    const context = createContext({ URL, URLSearchParams, location,
+      history: { replaceState(_state, _title, url) { location.href = url; } },
+      localStorage: { getItem: (key) => storage.get(key), setItem: (key, value) => storage.set(key, value) },
+      document: { readyState: "loading", addEventListener() {} }, addEventListener() {},
+    });
+    context.window = context;
+    runInContext(source, context);
+    assert.equal(context.AOW.language, expected);
+    assert.equal(storage.get("aowLanguage"), expected);
+    if (query !== "xx") assert.equal(location.searchParams.has("lang"), false);
+    assert.equal(location.searchParams.get("category"), "dossiers");
+    assert.equal(location.hash, "#top");
+  }
+});
+
 for (const [id, language, title] of [
   ["alex-wilson", "en", "General Alex Wilson"],
   ["alex-wilson-en", "ru", "Генерал Алекс Уилсон"],
@@ -174,7 +194,7 @@ for (const [id, language, title] of [
       AOW: {
         getPublishedLore: () => content.lore.filter((item) => item.language === language),
         categoryKey: () => "dossiers", categoryTitle: String, escapeHtml: String,
-        markdown: String, t: String, publicationBackLink() {}, publicationControls: () => [],
+        markdown: String, articleImageUrl: String, t: String, publicationBackLink() {}, publicationControls: () => [],
       },
     });
     context.window = context;

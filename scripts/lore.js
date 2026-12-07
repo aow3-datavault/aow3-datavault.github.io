@@ -25,10 +25,12 @@ AOW.renderPublishedLore = () => {
     title.textContent = item.title || AOW.t("Без названия");
     const lead = document.createElement("p");
     lead.textContent = item.lead || AOW.t("Материал сюжета.");
-    if (item.image && AOW.categoryKey(item.category) === "heroes") {
+    const category = AOW.categoryKey(item.category);
+    const thumbnail = category === "dossiers" ? item.portrait : category === "heroes" ? item.image : "";
+    if (thumbnail) {
       const image = document.createElement("img");
       image.className = "lore-hero-thumbnail";
-      image.src = AOW.safeImageUrl(item.image);
+      image.src = AOW.safeImageUrl(thumbnail);
       image.alt = "";
       image.width = 120;
       image.height = 120;

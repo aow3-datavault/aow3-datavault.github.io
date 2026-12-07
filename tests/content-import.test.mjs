@@ -31,11 +31,11 @@ const requiredRussianVideos = [
   },
 ];
 
-test("includes the Raúl Cortes dossier without an invented image", () => {
+test("includes the Raúl Cortes dossier with its official social cover", () => {
   const dossier = content.lore.find((item) => item.id === "lore-ru-raul-cortes");
   assert.equal(dossier.title, "Командующий Рауль Кортес");
   assert.equal(dossier.category, "Досье персонажей");
-  assert.equal(dossier.image, "");
+  assert.equal(dossier.image, "source materials/images/lore/covers/lore-ru-raul-cortes.webp");
   assert.match(dossier.body, /Рауль Кортес/);
 });
 

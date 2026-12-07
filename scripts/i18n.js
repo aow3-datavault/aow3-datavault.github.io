@@ -1,5 +1,12 @@
 window.AOW = window.AOW || {};
 
+const requestedLanguage = window.location && new URLSearchParams(window.location.search).get("lang");
+if (requestedLanguage === "ru" || requestedLanguage === "en") {
+  localStorage.setItem("aowLanguage", requestedLanguage);
+  const url = new URL(window.location.href);
+  url.searchParams.delete("lang");
+  window.history.replaceState(window.history.state, "", url);
+}
 AOW.language = localStorage.getItem("aowLanguage") === "en" ? "en" : "ru";
 
 const translations = {
