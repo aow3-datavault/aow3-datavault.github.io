@@ -160,6 +160,29 @@ test("hidden Wiki articles remain in storage but are excluded from public views"
   assert.ok(visible.some((item) => item.id === "wiki-ru-c075"));
 });
 
+for (const [id, language, title] of [
+  ["alex-wilson", "en", "General Alex Wilson"],
+  ["alex-wilson-en", "ru", "Генерал Алекс Уилсон"],
+]) {
+  test(`lore URL ${id} renders its ${language} counterpart after a language switch`, async () => {
+    const article = { prepend() {}, append() {} };
+    const container = { innerHTML: "", querySelector: () => article };
+    const context = createContext({
+      document: { querySelector: (selector) => selector === "#published-lore" ? container : null },
+      location: { search: `?id=${id}&category=dossiers` },
+      URLSearchParams,
+      AOW: {
+        getPublishedLore: () => content.lore.filter((item) => item.language === language),
+        categoryKey: () => "dossiers", categoryTitle: String, escapeHtml: String,
+        markdown: String, t: String, publicationBackLink() {}, publicationControls: () => [],
+      },
+    });
+    context.window = context;
+    runInContext(await readFile(new URL("scripts/lore.js", root), "utf8"), context);
+    assert.ok(container.innerHTML.includes(`<h1>${title}</h1>`), container.innerHTML);
+  });
+}
+
 for (const renderer of ["wiki", "news", "lore"]) {
   test(`${renderer} renderer omits publication date formatting`, async () => {
     const source = await readFile(new URL(`scripts/${renderer}.js`, root), "utf8");

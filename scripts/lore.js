@@ -47,7 +47,10 @@ AOW.renderPublishedLoreArticle = () => {
   const container = document.querySelector("#published-lore");
   if (!container) return;
   const id = new URLSearchParams(window.location.search).get("id");
-  const item = AOW.getPublishedLore().find((entry) => entry.id === id);
+  const entries = AOW.getPublishedLore();
+  const articleKey = id?.replace(/-en$/, "");
+  const item = entries.find((entry) => entry.id === id)
+    ?? entries.find((entry) => entry.id.replace(/-en$/, "") === articleKey);
   const isHero = item && AOW.categoryKey(item.category) === "heroes";
   container.innerHTML = item
     ? `<article class="news-article"><div class="article-meta">${AOW.escapeHtml(AOW.categoryTitle(AOW.categoryKey(item.category)))}</div><h1>${AOW.escapeHtml(item.title)}</h1><p class="article-lead">${AOW.escapeHtml(item.lead)}</p>${item.image ? `<img class="article-hero-image${isHero ? " lore-hero-portrait" : ""}" src="${AOW.escapeHtml(AOW.articleImageUrl(item.image))}" alt="${isHero ? AOW.escapeHtml(item.title) : ""}" />` : ""}<section><div>${AOW.markdown(String(item.body || "").replace(/^## (Досье|Рассказ|История мира)\s*\n/, ""))}</div></section></article>`
