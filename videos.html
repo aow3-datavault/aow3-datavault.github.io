@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Видео | Art of War 3 Community Wiki</title>
-    <link rel="stylesheet" href="styles.css?v=language-center-1" />
+    <link rel="stylesheet" href="styles.css?v=video-platform-1" />
     <link rel="icon" type="image/png" href="source%20materials/images/icon_512_1.png" />
   </head>
   <body>
@@ -27,6 +27,13 @@
             <button class="tab-button" data-video-category="masters" hidden>Art of War Masters</button>
           </aside>
           <div class="content-panel">
+            <div class="video-platform" id="video-platform-switcher" hidden>
+              <div class="video-platform-buttons" role="group" aria-label="Видеоплатформа">
+                <button class="small-button" type="button" data-video-platform="youtube" aria-pressed="false">YouTube</button>
+                <button class="small-button" type="button" data-video-platform="rutube" aria-pressed="false">RUTUBE</button>
+              </div>
+              <p class="muted-text" role="status"></p>
+            </div>
             <div class="video-embed"><iframe id="video-player" title="YouTube video player" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
             <div class="section-heading"><div><h2 id="video-category-title">Обучающие</h2><p id="rutube-playlist" hidden><a target="_blank" rel="noopener noreferrer">Весь плейлист на RUTUBE</a></p></div></div>
             <div class="video-strip" id="video-list"></div>
@@ -39,9 +46,9 @@
         <div class="footer-links"><a href="about.html">О проекте</a></div>
       </footer>
     </div>
-    <script src="scripts/i18n.js?v=video-region-1"></script>
+    <script src="scripts/i18n.js?v=video-platform-1"></script>
     <script src="scripts/storage.js"></script>
     <script src="scripts/publisher-config.js?v=video-region-1"></script>
-    <script src="scripts/videos.js?v=video-region-1"></script>
+    <script src="scripts/videos.js?v=video-platform-1"></script>
   </body>
 </html>

@@ -52,14 +52,19 @@ test("RUTUBE import follows pages and rejects an incomplete response", async () 
   await assert.rejects(readRutubePlaylist("597035", fixture([])), /Incomplete RUTUBE playlist/);
 });
 
-test("only Russian UI with a successful Russian region check searches RUTUBE", async () => {
-  for (const [language, region, expected] of [
-    ["ru", true, "rutube"], ["en", true, "youtube"], ["ru", false, "youtube"],
-    ["ru", "unavailable", "youtube"], ["ru", "no-catalog", "youtube"],
+test("Russian video search honors a manual choice before using the regional default", async () => {
+  for (const [language, region, preference, expected, requested] of [
+    ["ru", true, null, "rutube", [regionUrl, "data/rutube-playlists.json"]],
+    ["en", true, "rutube", "youtube", []],
+    ["ru", false, null, "youtube", [regionUrl]],
+    ["ru", "unavailable", null, "youtube", [regionUrl]],
+    ["ru", "no-catalog", null, "youtube", [regionUrl, "data/rutube-playlists.json"]],
+    ["ru", "unavailable", "rutube", "rutube", ["data/rutube-playlists.json"]],
+    ["ru", true, "youtube", "youtube", []],
   ]) {
     const requests = [];
     const context = {
-      URL, Event, AbortSignal,
+      URL, Event, AbortSignal, AbortController, localStorage: { getItem: () => preference },
       window: { dispatchEvent() {} }, document: { querySelector: () => null },
       AOW: { language, videoRegionUrl: regionUrl, categoryTitle: (value) => value, categoryKey: () => "tournaments", t: (value) => value,
         getPublishedVideos: () => [{ id: "youtube-video", title: "YouTube video", video: "https://youtu.be/aaaaaaaaaaa" }],
@@ -81,6 +86,6 @@ test("only Russian UI with a successful Russian region check searches RUTUBE", a
       assert.equal(items.length, Object.values(catalog).reduce((sum, { items }) => sum + items.length, 0));
       assert.equal(items[0].url, `videos.html?category=guides&video=${catalog.guides.items[0].id}`);
     } else assert.equal(items[0].title, "YouTube video");
-    assert.equal(requests.length, language === "en" ? 0 : region === true || region === "no-catalog" ? 2 : 1);
+    assert.deepEqual(requests, requested);
   }
 });

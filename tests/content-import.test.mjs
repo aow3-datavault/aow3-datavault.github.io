@@ -234,7 +234,7 @@ test("Russian playlist titles remain useful after removing the YouTube suffix", 
 test("video search uses the same categories in both languages without sharing Russian playlist entries", async () => {
   const source = await readFile(new URL("../scripts/videos.js", import.meta.url), "utf8");
   for (const language of ["ru", "en"]) {
-    const context = createContext({ URL, Event, localStorage: { getItem: () => language },
+    const context = createContext({ URL, Event, AbortController, localStorage: { getItem: () => language },
       addEventListener() {}, dispatchEvent() {}, document: { readyState: "loading", addEventListener() {}, querySelector: () => null },
     });
     context.window = context;

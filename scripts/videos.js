@@ -12,6 +12,7 @@ const englishVideoPlaylists = {
   masters: "PLV6VtM_2dBXAuGgZA8STtDg-PyjI4T9bR",
 };
 const videoCategoryKeys = ["guides", "tournaments", "updates", "trailers", "developers", "masters"];
+const videoPlatformKey = "aowVideoPlatform";
 
 const getYoutubeId = (value) => {
   try {
@@ -22,20 +23,26 @@ const getYoutubeId = (value) => {
   return "";
 };
 
-const loadRutubeCatalog = async () => {
-  if (AOW.language !== "ru" || !AOW.videoRegionUrl) return null;
+const loadRutubeCatalog = async (preference, signal) => {
+  if (AOW.language !== "ru" || preference === "youtube") return null;
   try {
-    const region = await fetch(AOW.videoRegionUrl, { signal: AbortSignal.timeout(2500), cache: "no-store" });
-    if (!region.ok || (await region.json()).useRutube !== true) return null;
-    const response = await fetch("data/rutube-playlists.json", { signal: AbortSignal.timeout(3000) });
+    if (preference !== "rutube") {
+      if (!AOW.videoRegionUrl) return null;
+      const region = await fetch(AOW.videoRegionUrl, { signal: AbortSignal.any([signal, AbortSignal.timeout(2500)]), cache: "no-store" });
+      if (!region.ok || (await region.json()).useRutube !== true) return null;
+    }
+    const response = await fetch("data/rutube-playlists.json", { signal: AbortSignal.any([signal, AbortSignal.timeout(3000)]) });
     if (!response.ok) return null;
     const catalog = await response.json();
-    return videoCategoryKeys.every((key) => /^\d+$/.test(catalog[key]?.id) && catalog[key]?.items?.length > 0) ? catalog : null;
+    return videoCategoryKeys.every((key) => /^\d+$/.test(catalog[key]?.id) && Array.isArray(catalog[key]?.items) && catalog[key].items.length > 0)
+      ? catalog : null;
   } catch {
     return null;
   }
 };
 
+const videoScope = document.querySelector("[data-videos]");
+let currentCategory;
 const initializeVideoCatalog = (rutube) => {
   const russian = AOW.language === "ru";
   const videoData = Object.fromEntries(videoCategoryKeys.map((key) => [key, { title: AOW.categoryTitle(key), items: [] }]));
@@ -43,12 +50,12 @@ const initializeVideoCatalog = (rutube) => {
     for (const key of videoCategoryKeys) videoData[key].items = rutube[key].items;
   } else {
     AOW.getPublishedVideos().forEach((item) => {
-    const category = AOW.categoryKey(item.category);
-    const youtubeId = getYoutubeId(item.video);
-    if (!videoCategoryKeys.includes(category) || !youtubeId) return;
-    const playlist = (russian ? russianVideoPlaylists : englishVideoPlaylists)[category];
-    if ((playlist && item.playlistId !== playlist) || (russian && category === "guides" && youtubeId === "1fTAc2w6eWI")) return;
-    videoData[category].items.push({ ...item, youtubeId, publishedAt: Date.parse(item.publishedAt || item.date) || 0 });
+      const category = AOW.categoryKey(item.category);
+      const youtubeId = getYoutubeId(item.video);
+      if (!videoCategoryKeys.includes(category) || !youtubeId) return;
+      const playlist = (russian ? russianVideoPlaylists : englishVideoPlaylists)[category];
+      if ((playlist && item.playlistId !== playlist) || (russian && category === "guides" && youtubeId === "1fTAc2w6eWI")) return;
+      videoData[category].items.push({ ...item, youtubeId, publishedAt: Date.parse(item.publishedAt || item.date) || 0 });
     });
     Object.values(videoData).forEach(({ items }) => items.sort((a, b) => b.publishedAt - a.publishedAt));
   }
@@ -60,7 +67,6 @@ const initializeVideoCatalog = (rutube) => {
       section: AOW.t("Видео")
   })));
 
-  const videoScope = document.querySelector("[data-videos]");
   window.dispatchEvent(new Event("aow:videos-ready"));
   if (!videoScope) return;
   const player = document.querySelector("#video-player");
@@ -70,13 +76,13 @@ const initializeVideoCatalog = (rutube) => {
   const playVideo = (item) => {
     player.src = rutube ? `https://rutube.ru/play/embed/${item.id}` : `https://www.youtube.com/embed/${item.youtubeId}`;
   };
-  if (rutube) player.title = "Видеоплеер RUTUBE";
+  player.title = rutube ? "Видеоплеер RUTUBE" : "YouTube video player";
+  playlistLink.parentElement.hidden = !rutube;
   const renderVideos = (category, selectedId) => {
     const data = videoData[category];
     title.textContent = data.title;
     if (rutube) {
       playlistLink.href = `https://rutube.ru/plst/${rutube[category].id}/`;
-      playlistLink.parentElement.hidden = false;
     }
     list.innerHTML = "";
     if (!data.items.length) {
@@ -113,6 +119,7 @@ const initializeVideoCatalog = (rutube) => {
   };
   const buttons = [...videoScope.querySelectorAll("[data-video-category]")];
   const selectCategory = (category, selectedId) => {
+    currentCategory = category;
     buttons.forEach((button) => button.classList.toggle("active", button.dataset.videoCategory === category));
     renderVideos(category, selectedId);
   };
@@ -121,16 +128,47 @@ const initializeVideoCatalog = (rutube) => {
     button.hidden = !videoCategoryKeys.includes(category);
     if (button.hidden) return;
     button.textContent = videoData[category].title;
-    button.addEventListener("click", () => {
-      selectCategory(category);
-    });
+    button.onclick = () => selectCategory(category);
   });
+  if (currentCategory) {
+    selectCategory(currentCategory);
+    return;
+  }
   const params = new URLSearchParams(window.location.search);
   const category = params.get("category");
   selectCategory(videoCategoryKeys.includes(category) ? category : "guides", params.get("video"));
 };
 
-loadRutubeCatalog().then(async (rutube) => {
-  if (!rutube) await AOW.readyPublishedContent;
+const switcher = AOW.language === "ru" ? document.querySelector("#video-platform-switcher") : null;
+const platformButtons = [...(switcher?.querySelectorAll("[data-video-platform]") || [])];
+const platformStatus = switcher?.querySelector("[role=status]");
+let videoLoad;
+const selectVideoPlatform = async (preference) => {
+  videoLoad?.abort();
+  const { signal } = videoLoad = new AbortController();
+  if (platformStatus) platformStatus.textContent = "";
+  const rutube = await loadRutubeCatalog(preference, signal);
+  if (!rutube && !signal.aborted) await AOW.readyPublishedContent;
+  if (signal.aborted) return;
   initializeVideoCatalog(rutube);
-});
+  for (const button of platformButtons) {
+    button.setAttribute("aria-pressed", String(button.dataset.videoPlatform === (rutube ? "rutube" : "youtube")));
+  }
+  if (!rutube && preference === "rutube" && platformStatus) {
+    platformStatus.textContent = "Не удалось загрузить каталог RUTUBE. Попробуйте ещё раз.";
+  }
+};
+
+if (switcher) switcher.hidden = false;
+for (const button of platformButtons) {
+  button.addEventListener("click", () => {
+    const platform = button.dataset.videoPlatform;
+    try { localStorage.setItem(videoPlatformKey, platform); } catch {}
+    selectVideoPlatform(platform);
+  });
+}
+let videoPreference;
+if (AOW.language === "ru") {
+  try { videoPreference = localStorage.getItem(videoPlatformKey); } catch {}
+}
+selectVideoPlatform(videoPreference);

@@ -1306,6 +1306,29 @@ h3 {
     linear-gradient(135deg, rgba(64, 52, 18, 0.58), rgba(18, 26, 27, 0.9));
 }
 
+.video-platform {
+  margin-bottom: 12px;
+}
+
+.video-platform-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.video-platform-buttons [aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.video-platform [role="status"] {
+  margin: 0;
+}
+
+.video-platform [role="status"]:not(:empty) {
+  margin-top: 8px;
+}
+
 .video-embed {
   position: relative;
   overflow: hidden;
