@@ -233,6 +233,9 @@ test("Russian playlist titles remain useful after removing the YouTube suffix", 
 
 test("video search uses the same categories in both languages without sharing Russian playlist entries", async () => {
   const source = await readFile(new URL("../scripts/videos.js", import.meta.url), "utf8");
+  const page = await readFile(new URL("../videos.html", import.meta.url), "utf8");
+  const tournamentsLabel = page.match(/data-video-category="tournaments">([^<]+)</)?.[1];
+  assert.equal(tournamentsLabel, "Турниры");
   for (const language of ["ru", "en"]) {
     const context = createContext({ URL, Event, AbortController, localStorage: { getItem: () => language },
       addEventListener() {}, dispatchEvent() {}, document: { readyState: "loading", addEventListener() {}, querySelector: () => null },
@@ -268,6 +271,8 @@ test("video search uses the same categories in both languages without sharing Ru
       }
     }
     assert.equal(context.AOW.categoryTitle("trailers"), language === "ru" ? "Игровые события" : "Game Events");
+    assert.equal(context.AOW.categoryTitle("tournaments"), context.AOW.t(tournamentsLabel));
+    assert.equal(context.AOW.categoryTitle("tournaments"), language === "ru" ? "Турниры" : "Tournaments");
     assert.equal(context.AOW.categoryTitle("heroes"), language === "ru" ? "Герои" : "Heroes");
   }
 });
