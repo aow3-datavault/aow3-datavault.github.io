@@ -85,6 +85,17 @@ test("removes the obsolete training-lobby Wiki article", () => {
   assert.equal(content.wiki.some((item) => item.id === "wiki-ru-c059"), false);
 });
 
+test("English Wiki guides based on Facebook posts have locally hosted WebP covers", async () => {
+  const guides = content.wiki.filter(({ id }) => /^wiki-en-c\d+$/.test(id));
+  assert.equal(guides.length, 13);
+  for (const { id, image } of guides) {
+    assert.equal(image, `source materials/images/wiki/facebook-en/${id.split("-").at(-1)}.webp`);
+    const cover = await readFile(new URL(image, root));
+    assert.equal(cover.toString("ascii", 0, 4), "RIFF");
+    assert.equal(cover.toString("ascii", 8, 12), "WEBP");
+  }
+});
+
 test("renames the balance article without deleting its source date", () => {
   const article = content.wiki.find((item) => item.id === "wiki-ru-c061");
   assert.equal(article.title, "Как разработчики балансируют игру?");
